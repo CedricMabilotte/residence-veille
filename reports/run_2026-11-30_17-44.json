@@ -1,0 +1,559 @@
+{
+  "started_at": "2026-11-30T17:44:17.336296+00:00",
+  "ended_at": "2026-11-30T17:49:45.636896+00:00",
+  "duration_sec": 328.3006,
+  "dry_run": false,
+  "claude_session_limit_hit": false,
+  "n_sources": 82,
+  "n_items_total": 94,
+  "n_promoted_total": 0,
+  "n_new_items": 34,
+  "n_seen_skipped": 60,
+  "budget_minutes": 60,
+  "budget_hit": false,
+  "sources_not_reached": [],
+  "sources_stats": [
+    {
+      "label": "TransArtists — Open calls (EN)",
+      "items": 4,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Res Artis — Open calls (EN)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "On-the-Move — Funding (EN/FR/ES)",
+      "items": 15,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "e-flux — Announcements (EN)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "CNAP — soutien à la création",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "CNAP — flux RSS appels à projet (tous types)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "CNAP — annonces filtrées « Résidence d'artiste »",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Cité internationale des arts — appels à candidature ouverts",
+      "items": 4,
+      "new_items": 1,
+      "promoted": 0
+    },
+    {
+      "label": "Hangar Barcelona — convocatòries",
+      "items": 1,
+      "new_items": 1,
+      "promoted": 0
+    },
+    {
+      "label": "MATADERO Madrid — convocatorias",
+      "items": 8,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Curator Space — opportunities (EN)",
+      "items": 20,
+      "new_items": 11,
+      "promoted": 0
+    },
+    {
+      "label": "TransArtists — Open Calls (blog, EN)",
+      "items": 4,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Ministère de la Culture — catalogue des appels à projets (national)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Devenir.art — appels à candidature (agrégateur FR)",
+      "items": 15,
+      "new_items": 10,
+      "promoted": 0
+    },
+    {
+      "label": "Réseau Astre — appels Nouvelle-Aquitaine (agrégateur régional)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Alternatif-Art — appels à candidature (FR)",
+      "items": 20,
+      "new_items": 11,
+      "promoted": 0
+    },
+    {
+      "label": "CIPAC — annonces d'appels (réseau pro art contemporain FR)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    }
+  ],
+  "logs": [
+    {
+      "url": "https://www.citeinternationaledesarts.fr/appels-a-candidature/villa-arson-x-cite-internationale-des-arts",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://hangar.org/en/avis-legal",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/childrens-and-young-peoples-art-opportunity/10238",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/visions--online-photography-exhibition--open-call/11293",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/zozobra-iii/11083",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-the-inner-city--exhibition-in-shanghai-china-december---small-formats/11339",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/architecture-of-thought--jewellery--silversmithing-exhibition/11118",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/international-photography-open-call-lumen/11149",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/artzogra-magazine--open-call-for-artists--free-submissions/11183",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/off-my-chest/11246",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/landrover-shed-call-for-artists-delamore-arts--x-artizan-collective/11297",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-for-artists--th-community-art-exhibition-in-virtual-reality/11312",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/profiles/ZhenYi",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/coco-texedre",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=1)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/joan-serra",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=1)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/jeremie-lenoir",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=1)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/christian-renonciat-festival-artchipel",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=1)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/temps-convivial-de-fin-dannee-inauguration-de-la-revue-laura-n38",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "prix",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée. | garde-fou candidature ouverte : confidence 0.67→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.6666666666666666,
+          "exposition": 0.3333333333333333
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/george-sand-et-pauline-viardot-en-avant-la-musique",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 1.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/visite-commentee-%c2%b7-debre-1990-les-peintures-potentielles-2",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/finissage-dexposition-performance-danna-byskov",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.75, marge 0.50). | garde-fou candidature ouverte : confidence 0.75→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.25,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.75
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/conference-deleonore-cheneau",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/projection-%c2%b7-rever-de-bric-de-broc",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/exposition-collective-2027-2028-folklore-la-memoire-ancestrale-a-loeuvre-aujourdhui-a-draguignan",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée. | garde-fou candidature ouverte : confidence 0.60→0.50 (signal=0.27, verbe=False, rétro_hits=1)",
+        "scores": {
+          "residence": 0.06666666666666667,
+          "bourse": 0.06666666666666667,
+          "prix": 0.26666666666666666,
+          "exposition": 0.6
+        },
+        "open_call_signal": {
+          "score": 0.27,
+          "has_verb": false,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/cinq-residences-mission-artistiques-2027-2028-dans-lagglomeration-de-lens-lievin-clea",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/residence-de-recherche-et-de-creation-ceramique-2027-ieac",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6428571428571429,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6428571428571429,
+          "bourse": 0.25,
+          "prix": 0.0,
+          "exposition": 0.10714285714285714
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": false,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/residence-de-recherche-et-de-creation-2027-la-menuiserie-2-dans-loise",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/residence-artistique-fan-2027-a-nantes-3-000-e-dallocation-et-atelier-au-lieu-unique",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/bourse-traversees-2027-soutien-de-2-500-e-aux-femmes-artistes-de-40-ans-et-plus-travaillant-limage-en-mouvement",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/residence-artistique-2027-arts-technologies-et-ecologies-a-nantes-bourse-de-7-000-e",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/appel-a-candidatures-2027-presentation-publique-dune-pratique-artistique-a-la-maison-lens",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/exposition-collective-2027-tombe-du-camion-poids-lourd-format-leger-a-roubaix",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/prix-de-la-jeune-creation-photographique-2027-residence-et-exposition-a-deauville",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "prix",
+        "confidence": 0.36,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.32,
+          "bourse": 0.0,
+          "prix": 0.36,
+          "exposition": 0.32
+        },
+        "open_call_signal": {
+          "score": 0.77,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/villa-albertine-residences-dexploration-2028-aux-etats-unis-arts-visuels-litterature-et-creation-contemporaine",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    }
+  ]
+}

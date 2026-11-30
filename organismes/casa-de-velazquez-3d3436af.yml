@@ -31,7 +31,12 @@ opportunites_liees:
 - uid: b137aba7
   type: residence
   nom: Artistes en résidence de la Casa de Velázquez 2027-2028
-track_record: {}
+track_record:
+  residence:
+    editions:
+    - '2027'
+    fiabilite_cycle: 0.5
+    fenetre_annuelle: 2027-09-28 → 2028-01-26
 partenaires_mentionnes:
 - organisme_uid: ville-de-valence
   occurrences: 1
@@ -45,7 +50,7 @@ partenaires_mentionnes:
 pages_surveillees: []
 _meta:
   first_seen: '2026-05-22'
-  last_updated: '2026-11-18'
+  last_updated: '2026-11-30'
   status: actif
   nouveaux_entrants: true
   enrich_attempted_at: '2026-11-18'

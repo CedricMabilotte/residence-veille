@@ -3,7 +3,7 @@ type: residence
 source_url: https://www.alternatif-art.com/appel-a-candidature/residence-dartiste-lab-101-2027-fondation-renaud
 fetched_at: '2026-11-18T18:16:25+00:00'
 score: 7
-status: bientot-fermee
+status: expiree
 opportunite:
   nom: Résidence d'artiste LAB 10+1 2027
   organisme: Fondation Renaud
@@ -70,7 +70,7 @@ _meta:
   detection_confidence: 0.98
   detection_method: claude
   source_label: Alternatif-Art — appels à candidature (FR)
-  last_status_check: '2026-11-24'
+  last_status_check: '2026-11-30'
 analyse:
   synthese: La Fondation Renaud propose une résidence artistique de 12 semaines à
     partir de mi-avril 2027 au Fort de Vaise à Lyon, ouverte aux artistes plasticiens

@@ -13,7 +13,12 @@ opportunites_liees:
 - uid: 3fdff05e
   type: residence
   nom: Aviário Studio Ceramics Residency - Winter/Spring 2027
-track_record: {}
+track_record:
+  residence:
+    editions:
+    - '2027'
+    fiabilite_cycle: 0.5
+    fenetre_annuelle: 2027-09-27 → 2028-01-25
 partenaires_mentionnes:
 - organisme_uid: artist-communities-alliance
   occurrences: 1
@@ -21,7 +26,7 @@ partenaires_mentionnes:
 pages_surveillees: []
 _meta:
   first_seen: '2026-11-18'
-  last_updated: '2026-11-18'
+  last_updated: '2026-11-30'
   status: actif
   nouveaux_entrants: true
   enrich_attempted_at: '2026-11-18'

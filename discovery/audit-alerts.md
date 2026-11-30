@@ -1,4 +1,4 @@
-# Audit auto-promotion — 2026-11-24
+# Audit auto-promotion — 2026-11-30
 
 Échantillon : 20 entrées.
 

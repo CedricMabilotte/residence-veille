@@ -19,12 +19,17 @@ opportunites_liees:
 - uid: 56a23acc
   type: residence
   nom: PATAGONIA ARGENTINA – 2027 multidisciplinary program
-track_record: {}
+track_record:
+  residence:
+    editions:
+    - '2027'
+    fiabilite_cycle: 0.5
+    fenetre_annuelle: 2027-09-25 → 2028-01-23
 partenaires_mentionnes: []
 pages_surveillees: []
 _meta:
   first_seen: '2026-08-05'
-  last_updated: '2026-08-05'
+  last_updated: '2026-11-30'
   status: actif
   nouveaux_entrants: true
 ville: Bariloche

@@ -3,7 +3,7 @@ type: residence
 source_url: https://resartis.org/open-call/patagonia-argentina-2027-multidisciplinary-program-2
 fetched_at: '2026-08-05T08:22:32+00:00'
 score: 7
-status: bientot-fermee
+status: expiree
 opportunite:
   nom: PATAGONIA ARGENTINA – 2027 multidisciplinary program
   organisme: Res Artis
@@ -74,7 +74,7 @@ _meta:
   detection_confidence: 0.7857142857142857
   detection_method: heuristic
   source_label: Res Artis — Open calls (EN)
-  last_status_check: '2026-11-24'
+  last_status_check: '2026-11-30'
   recherche_dates:
     at: '2026-11-18'
     by: agents de recherche (9 agents, 2 vagues)
