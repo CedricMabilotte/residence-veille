@@ -58,7 +58,7 @@ details.tbc p.note { font-size:.85rem; color:var(--faint); font-family:-apple-sy
 .flag.ok { background:#e6f4ea; color:#1e6b3a; } .flag.ko { background:#fdecec; color:#8a1f1a; }
 .flag.warn { background:#fbf3e7; color:#7a5a12; }
 p.etat { padding:.8rem 1.1rem; border-radius:7px; font-family:-apple-system,system-ui,sans-serif; }
-p.etat.ok { background:#e6f4ea; } p.etat.ko { background:#fdecec; }
+p.etat.ok { background:#e6f4ea; } p.etat.ko { background:#fdecec; } p.etat.warn { background:#fbf3e7; }
 p.note { font-size:.85rem; color:var(--faint); font-family:-apple-system,system-ui,sans-serif; }
 .toolbar { display:flex; gap:.8rem; flex-wrap:wrap; align-items:center; margin:1.4rem 0;
   font-family:-apple-system,system-ui,sans-serif; }
@@ -215,22 +215,33 @@ footer { margin-top:4rem; padding-top:1.4rem; border-top:1px solid var(--line); 
           msg.style.color = 'var(--ok, #2e7d32)';
           msg.textContent = 'Merci — votre suggestion a bien été transmise.';
         } else {
-          msg.style.color = 'var(--accent)';
-          msg.textContent = 'Échec : ' + ((d && d.error) || 'réessayez plus tard') + '.';
-          btn.disabled = false;
+          fallback('Échec : ' + ((d && d.error) || 'réessayez plus tard') + '.');
         }
       })
       .catch(function () {
-        msg.style.color = 'var(--accent)';
-        msg.textContent = 'Erreur réseau — réessayez plus tard.';
-        btn.disabled = false;
+        fallback('Erreur réseau.');
       });
   });
+  // Repli : si le relais est à terre, la suggestion part par e-mail, préremplie.
+  function fallback(why) {
+    var u = f.querySelector('#url').value, ty = f.querySelector('#type').value,
+        no = f.querySelector('#note').value;
+    var body = 'URL : ' + u + '\nType : ' + (ty || 'indifférent') + (no ? '\nRemarque : ' + no : '');
+    var href = 'mailto:' + "cedric.mabilotte@gmail.com" + '?subject=' + encodeURIComponent('Suggestion de source — ' + u)
+             + '&body=' + encodeURIComponent(body);
+    msg.style.color = 'var(--accent)';
+    msg.innerHTML = '';
+    msg.appendChild(document.createTextNode(why + ' Votre suggestion n\'est pas perdue : '));
+    var a = document.createElement('a'); a.href = href; a.textContent = 'envoyez-la par e-mail';
+    msg.appendChild(a);
+    msg.appendChild(document.createTextNode(' (message prérempli).'));
+    btn.disabled = false;
+  }
 })();
 </script>
 
 <footer>
-  <p>Site généré le 30 novembre 2026 · dernière veille complète le 30 novembre 2026
+  <p>Site généré le 4 décembre 2026 · dernière veille complète le 30 novembre 2026
      (veille hebdomadaire, le lundi) — sources FR / EN / ES, interface FR.
      <a href="/flux.html">Flux RSS</a> · <a href="/calendar.ics">Calendrier .ics</a> ·
      <a href="/data.json">Données JSON</a></p>

@@ -58,7 +58,7 @@ details.tbc p.note { font-size:.85rem; color:var(--faint); font-family:-apple-sy
 .flag.ok { background:#e6f4ea; color:#1e6b3a; } .flag.ko { background:#fdecec; color:#8a1f1a; }
 .flag.warn { background:#fbf3e7; color:#7a5a12; }
 p.etat { padding:.8rem 1.1rem; border-radius:7px; font-family:-apple-system,system-ui,sans-serif; }
-p.etat.ok { background:#e6f4ea; } p.etat.ko { background:#fdecec; }
+p.etat.ok { background:#e6f4ea; } p.etat.ko { background:#fdecec; } p.etat.warn { background:#fbf3e7; }
 p.note { font-size:.85rem; color:var(--faint); font-family:-apple-system,system-ui,sans-serif; }
 .toolbar { display:flex; gap:.8rem; flex-wrap:wrap; align-items:center; margin:1.4rem 0;
   font-family:-apple-system,system-ui,sans-serif; }
@@ -170,11 +170,12 @@ footer { margin-top:4rem; padding-top:1.4rem; border-top:1px solid var(--line); 
 <a class="backlink" href="/">← Catalogue</a>
 <h2 class="sec">Santé de la veille</h2>
 <div class="prose">
-<p class="etat ok">Dernière veille complète : <b>30 novembre 2026</b> (0 jours) · dernier run (même dégradé) : 30 novembre 2026 · site généré le 30 novembre 2026.</p>
+<p class="etat ok">Dernière veille complète : <b>30 novembre 2026</b> (4 jours) · dernier run (même dégradé) : 30 novembre 2026 · site généré le 4 décembre 2026.</p>
 <p>Cette page est générée à chaque run, sans intervention humaine. Elle existe pour qu'un
    catalogue qui ne se met plus à jour se voie — depuis cette page comme depuis le bandeau
    du site. Cadence : hebdomadaire (lundi 6h UTC), budget 60 minutes par run.</p>
 </div>
+<p class="etat" id="relais">Relais de suggestion (formulaire « Suggérer ») : <span id="relais-etat">vérification…</span></p>
 <h3 class="sec">Derniers runs</h3>
 <table class='tbl'><thead><tr><th>Run</th><th>Durée</th><th>Sources traitées</th><th>Items vus</th><th>Nouveaux</th><th>Fiches promues</th><th>État</th></tr></thead><tbody><tr><td>30 novembre 2026</td><td>5 min 28 s</td><td>17/82</td><td>94</td><td>34</td><td>0</td><td><span class="flag ok">complet</span></td></tr><tr><td>24 novembre 2026</td><td>0 s</td><td>0/82</td><td>0</td><td>0</td><td>0</td><td><span class="flag ok">complet</span></td></tr><tr><td>23 novembre 2026</td><td>29 s</td><td>2/82</td><td>1</td><td>0</td><td>0</td><td><span class="flag ok">complet</span></td></tr><tr><td>18 novembre 2026</td><td>47 min 56 s</td><td>5/83</td><td>71</td><td>70</td><td>4</td><td><span class="flag ok">complet</span></td></tr><tr><td>18 novembre 2026</td><td>60 min 09 s</td><td>7/83</td><td>95</td><td>74</td><td>11</td><td><span class="flag warn">budget atteint (4 sources reportées)</span></td></tr><tr><td>18 novembre 2026</td><td>0 s</td><td>0/72</td><td>0</td><td>0</td><td>0</td><td><span class="flag ok">complet</span></td></tr><tr><td>18 novembre 2026</td><td>56 min 32 s</td><td>17/72</td><td>123</td><td>67</td><td>19</td><td><span class="flag ok">complet</span></td></tr><tr><td>18 novembre 2026</td><td>60 min 28 s</td><td>55/72</td><td>261</td><td>84</td><td>11</td><td><span class="flag warn">budget atteint (17 sources reportées)</span></td></tr><tr><td>2 octobre 2026</td><td>13 min 35 s</td><td>72/72</td><td>378</td><td>—</td><td>0</td><td><span class="flag ko">limite Claude</span></td></tr><tr><td>11 septembre 2026</td><td>13 min 02 s</td><td>72/72</td><td>383</td><td>—</td><td>0</td><td><span class="flag ko">limite Claude</span></td></tr><tr><td>10 septembre 2026</td><td>14 min 31 s</td><td>72/72</td><td>381</td><td>—</td><td>0</td><td><span class="flag ko">limite Claude</span></td></tr><tr><td>9 septembre 2026</td><td>14 min 07 s</td><td>72/72</td><td>380</td><td>—</td><td>0</td><td><span class="flag ko">limite Claude</span></td></tr></tbody></table>
 <p class="note">« Limite Claude » : le modèle d'extraction n'était plus disponible (quota de la
@@ -189,8 +190,25 @@ footer { margin-top:4rem; padding-top:1.4rem; border-top:1px solid var(--line); 
 <p>Données brutes : <a href="https://github.com/CedricMabilotte/residence-veille/tree/main/reports">rapports de run</a> ·
    <a href="https://github.com/CedricMabilotte/residence-veille/blob/main/config/sources.yml">liste des sources</a>.</p></div>
 
+<script>
+(function () {
+  var el = document.getElementById('relais'), st = document.getElementById('relais-etat');
+  if (!el) return;
+  function set(cls, txt) { el.classList.add(cls); st.textContent = txt; }
+  fetch("https://residence-suggest.cedric-mabilotte.workers.dev/sante", { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (d && d.ok) set('ok', 'opérationnel — les suggestions arrivent bien sur GitHub.');
+      else if (d && d.github_status === 401) set('ko', 'jeton GitHub du relais invalide — les suggestions sont refusées (repli e-mail actif sur le formulaire).');
+      else if (d && d.github_status) set('ko', 'en panne (GitHub répond ' + d.github_status + ') — repli e-mail actif sur le formulaire.');
+      else set('warn', 'sonde absente (version du relais sans /sante) — état inconnu, repli e-mail actif sur le formulaire.');
+    })
+    .catch(function () { set('ko', 'injoignable ou sonde absente — repli e-mail actif sur le formulaire.'); });
+})();
+</script>
+
 <footer>
-  <p>Site généré le 30 novembre 2026 · dernière veille complète le 30 novembre 2026
+  <p>Site généré le 4 décembre 2026 · dernière veille complète le 30 novembre 2026
      (veille hebdomadaire, le lundi) — sources FR / EN / ES, interface FR.
      <a href="/flux.html">Flux RSS</a> · <a href="/calendar.ics">Calendrier .ics</a> ·
      <a href="/data.json">Données JSON</a></p>
