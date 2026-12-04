@@ -31,13 +31,28 @@ Sur <https://github.com/settings/tokens?type=beta> → **Generate new token**.
 
 Copier le token généré (`github_pat_…`). Il ne sera plus affiché ensuite.
 
-### 2. Créer le Worker
+### 2. Créer le Worker — voie recommandée : wrangler (ligne de commande)
+Depuis le dossier `worker/` du projet, une fois pour toutes :
+```
+npx wrangler login      # ouvre le navigateur, cliquer « Allow »
+```
+puis, à chaque modification de `suggest-worker.js` :
+```
+npx wrangler deploy     # lit wrangler.toml : nom, point d'entrée, compatibilité
+```
+Le Worker est créé s'il n'existe pas, mis à jour sinon ; les secrets sont
+conservés. Le dépôt est ainsi la source de vérité du code déployé.
+Pourquoi pas l'éditeur en ligne : le 2026-12-04, l'éditeur du tableau de bord
+affichait `worker.js` verrouillé et acceptait d'ajouter un second fichier sans
+l'exécuter — déploiement silencieusement inopérant. Le tableau de bord reste
+utile pour les secrets (§3) et la lecture des logs.
+### 2 bis. Créer le Worker — voie historique : tableau de bord
 
 Sur <https://dash.cloudflare.com> (créer un compte gratuit si besoin) :
 
 1. **Workers & Pages** → **Create** → **Create Worker**.
 2. Nom : `residence-suggest` → **Deploy** (déploie un Worker vide).
-3. **Edit code** → coller intégralement le contenu de `suggest-worker.js` → **Deploy**.
+3. **Edit code** → remplacer tout le contenu de `worker.js` (le point d'entrée) par celui de `suggest-worker.js` → **Deploy**.
 
 ### 3. Renseigner le token comme secret
 

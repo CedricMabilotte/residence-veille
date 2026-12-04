@@ -1,0 +1,8 @@
+# Configuration wrangler du relais « Suggérer une source ».
+# Déployer depuis ce dossier : npx wrangler deploy
+# (une fois connecté avec : npx wrangler login)
+# Les secrets (GITHUB_TOKEN) vivent dans Cloudflare et survivent aux déploiements.
+name = "residence-suggest"
+main = "suggest-worker.js"
+compatibility_date = "2025-01-01"
+preview_urls = false
