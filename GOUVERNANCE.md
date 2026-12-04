@@ -41,8 +41,16 @@ l'ancienne mention `ANTHROPIC_API_KEY` ne correspondait pas au workflow) :
   60 min par run. Si la limite est atteinte, `claude_guard.py` passe le run en
   mode dégradé (aucune fiche promue) et le signale dans le rapport.
 - `RESIDENCE_PUBLISH_TOKEN` — PAT GitHub (scope `repo`) pour pousser le site
-  vers `residence-actitude-org`. Jamais renouvelé depuis mai 2026 : rotation à
-  demander à @neo.
+  vers `residence-actitude-org`. Expiré le 2026-11-18 (401), refait par Ced le
+  2026-11-24 (runs verts depuis).
+Secret hors GitHub — Cloudflare Worker `residence-suggest` (relais du formulaire
+« Suggérer une source », voir `worker/README.md`) :
+- `GITHUB_TOKEN` (variable secrète du Worker) — PAT fine-grained limité au dépôt
+  `residence-veille`, permission Issues : Read and write. Expiré vers le
+  2026-11-21 (401 silencieux : le site affichait « GitHub a refusé la création
+  (401) »), régénéré par Ced le 2026-12-04 **sans expiration** (fil COD08.003).
+  Il ne tombera plus seul ; en cas de fuite, le révoquer sur GitHub puis
+  régénérer et redéployer le secret dans le Worker.
 
 Cadence : hebdomadaire. Un run complet re-traite uniquement les items absents de
 `discovery/seen_items.json` (index versionné) ; `discovery/throttle_state.json`

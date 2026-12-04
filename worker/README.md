@@ -87,6 +87,15 @@ L'API GitHub refuse une issue dont le label n'existe pas. Créer le label une fo
   **Issues : Read and write** sur `residence-veille`, sinon le triage ne pourra
   ni lister ni commenter les issues.
 
+## Sonde de santé
+`GET https://residence-suggest.<sous-domaine>.workers.dev/sante` répond
+`{"ok":true,"github_status":200}` tant que le jeton est accepté par GitHub ;
+`"github_status":401` signifie que le secret `GITHUB_TOKEN` du Worker est à
+régénérer (§1 puis §3). La page publique `/sante.html` interroge cette route à
+chaque affichage et affiche la ligne « Relais de suggestion ».
+Historique : le jeton de mai 2026 a expiré vers le 2026-11-21 sans signal
+(le formulaire répondait « GitHub a refusé la création (401) ») ; régénéré le
+2026-12-04 sans expiration.
 ## Test rapide
 
 Une fois tout en place, soumettre une URL via la page « Suggérer ». Une issue

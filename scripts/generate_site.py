@@ -89,7 +89,7 @@ details.tbc p.note { font-size:.85rem; color:var(--faint); font-family:-apple-sy
 .flag.ok { background:#e6f4ea; color:#1e6b3a; } .flag.ko { background:#fdecec; color:#8a1f1a; }
 .flag.warn { background:#fbf3e7; color:#7a5a12; }
 p.etat { padding:.8rem 1.1rem; border-radius:7px; font-family:-apple-system,system-ui,sans-serif; }
-p.etat.ok { background:#e6f4ea; } p.etat.ko { background:#fdecec; }
+p.etat.ok { background:#e6f4ea; } p.etat.ko { background:#fdecec; } p.etat.warn { background:#fbf3e7; }
 p.note { font-size:.85rem; color:var(--faint); font-family:-apple-system,system-ui,sans-serif; }
 .toolbar { display:flex; gap:.8rem; flex-wrap:wrap; align-items:center; margin:1.4rem 0;
   font-family:-apple-system,system-ui,sans-serif; }
@@ -1015,6 +1015,7 @@ def render_sante(ouvertes: list[dict], archivees: list[dict]) -> str:
    catalogue qui ne se met plus à jour se voie — depuis cette page comme depuis le bandeau
    du site. Cadence : hebdomadaire (lundi 6h UTC), budget 60 minutes par run.</p>
 </div>
+<p class="etat" id="relais">Relais de suggestion (formulaire « Suggérer ») : <span id="relais-etat">vérification…</span></p>
 <h3 class="sec">Derniers runs</h3>
 {runs_html}
 <p class="note">« Limite Claude » : le modèle d'extraction n'était plus disponible (quota de la
@@ -1029,6 +1030,27 @@ def render_sante(ouvertes: list[dict], archivees: list[dict]) -> str:
 <p>Données brutes : <a href="https://github.com/{REPO}/tree/main/reports">rapports de run</a> ·
    <a href="https://github.com/{REPO}/blob/main/config/sources.yml">liste des sources</a>.</p></div>
 '''
+    if WORKER_URL and WORKER_URL != "VOTRE_URL_WORKER":
+        # Sonde du relais Cloudflare (GET /sante, voir worker/README.md), côté
+        # navigateur : l'état est vivant, pas figé au dernier run.
+        body += ('''
+<script>
+(function () {
+  var el = document.getElementById('relais'), st = document.getElementById('relais-etat');
+  if (!el) return;
+  function set(cls, txt) { el.classList.add(cls); st.textContent = txt; }
+  fetch(__SANTE_URL__, { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (d && d.ok) set('ok', 'opérationnel — les suggestions arrivent bien sur GitHub.');
+      else if (d && d.github_status === 401) set('ko', 'jeton GitHub du relais invalide — les suggestions sont refusées (repli e-mail actif sur le formulaire).');
+      else if (d && d.github_status) set('ko', 'en panne (GitHub répond ' + d.github_status + ') — repli e-mail actif sur le formulaire.');
+      else set('warn', 'sonde absente (version du relais sans /sante) — état inconnu, repli e-mail actif sur le formulaire.');
+    })
+    .catch(function () { set('ko', 'injoignable ou sonde absente — repli e-mail actif sur le formulaire.'); });
+})();
+</script>
+'''.replace("__SANTE_URL__", json.dumps(WORKER_URL.rstrip("/") + "/sante")))
     return page_shell("Santé de la veille — Résidence", body, active="sante")
 
 
@@ -1132,20 +1154,31 @@ def render_suggest() -> str:
           msg.style.color = 'var(--ok, #2e7d32)';
           msg.textContent = 'Merci — votre suggestion a bien été transmise.';
         } else {
-          msg.style.color = 'var(--accent)';
-          msg.textContent = 'Échec : ' + ((d && d.error) || 'réessayez plus tard') + '.';
-          btn.disabled = false;
+          fallback('Échec : ' + ((d && d.error) || 'réessayez plus tard') + '.');
         }
       })
       .catch(function () {
-        msg.style.color = 'var(--accent)';
-        msg.textContent = 'Erreur réseau — réessayez plus tard.';
-        btn.disabled = false;
+        fallback('Erreur réseau.');
       });
   });
+  // Repli : si le relais est à terre, la suggestion part par e-mail, préremplie.
+  function fallback(why) {
+    var u = f.querySelector('#url').value, ty = f.querySelector('#type').value,
+        no = f.querySelector('#note').value;
+    var body = 'URL : ' + u + '\\nType : ' + (ty || 'indifférent') + (no ? '\\nRemarque : ' + no : '');
+    var href = 'mailto:' + __CONTACT_MAIL__ + '?subject=' + encodeURIComponent('Suggestion de source — ' + u)
+             + '&body=' + encodeURIComponent(body);
+    msg.style.color = 'var(--accent)';
+    msg.innerHTML = '';
+    msg.appendChild(document.createTextNode(why + ' Votre suggestion n\\'est pas perdue : '));
+    var a = document.createElement('a'); a.href = href; a.textContent = 'envoyez-la par e-mail';
+    msg.appendChild(a);
+    msg.appendChild(document.createTextNode(' (message prérempli).'));
+    btn.disabled = false;
+  }
 })();
 </script>
-""".replace("__WORKER_URL__", json.dumps(WORKER_URL))
+""".replace("__WORKER_URL__", json.dumps(WORKER_URL)).replace("__CONTACT_MAIL__", json.dumps(CONTACT_MAIL))
     return page_shell("Suggérer une source — Résidence", body, active="suggerer")
 
 

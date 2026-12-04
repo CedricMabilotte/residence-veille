@@ -27,6 +27,29 @@ export default {
     if (request.method === "OPTIONS") {
       return new Response(null, { headers: cors });
     }
+    // Sonde de santé : GET /sante vérifie que le jeton est encore accepté par
+    // GitHub sans rien créer (lecture du dépôt). Lue par la page /sante.html
+    // du site. Ajoutée le 2026-12-04 après un 401 silencieux (COD08.003).
+    if (request.method === "GET" && new URL(request.url).pathname === "/sante") {
+      let status = 0;
+      try {
+        const r = await fetch(`https://api.github.com/repos/${REPO}`, {
+          headers: {
+            Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+            Accept: "application/vnd.github+json",
+            "User-Agent": "residence-suggest-worker",
+          },
+        });
+        status = r.status;
+      } catch {
+        status = 0;
+      }
+      return json(
+        { ok: status === 200, github_status: status, checked_at: new Date().toISOString() },
+        200,
+        { ...cors, "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Cache-Control": "no-store" }
+      );
+    }
     if (request.method !== "POST") {
       return json({ ok: false, error: "Méthode non autorisée" }, 405, cors);
     }
@@ -90,12 +113,13 @@ export default {
     );
 
     if (!ghResp.ok) {
-      // 422 = label inexistant le plus souvent (voir README §5).
-      return json(
-        { ok: false, error: `GitHub a refusé la création (${ghResp.status})` },
-        502,
-        cors
-      );
+      // 401 = jeton du relais invalide (secret GITHUB_TOKEN à régénérer, README §1 et §3) ;
+      // 422 = label inexistant le plus souvent (README §5).
+      const why =
+        ghResp.status === 401
+          ? "le relais n'est plus autorisé à écrire sur GitHub (jeton à renouveler par l'administrateur)"
+          : `GitHub a refusé la création (${ghResp.status})`;
+      return json({ ok: false, error: why, github_status: ghResp.status }, 502, cors);
     }
 
     return json({ ok: true }, 200, cors);
