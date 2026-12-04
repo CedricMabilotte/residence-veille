@@ -43,8 +43,7 @@ conditions_residence:
     semaines: null
     dates: mai-juin 2027, avec disponibilité jusqu'en septembre 2027 pour démontage
   hebergement: true
-  atelier: Mise à disposition d'un espace de travail, notamment l'Atelier Bédard,
-    et éventuellement matériel complémentaire
+  atelier: Mise à disposition d'un espace de travail, notamment l'Atelier Bédard, et éventuellement matériel complémentaire
   remuneration:
     montant: 8500
     devise: EUR
@@ -53,13 +52,12 @@ conditions_residence:
     pris_en_charge: true
     plafond: null
     devise: EUR
-  restitution: Présentation de l'installation dans le centre-ville de juin à septembre
-    2027, communication municipale
+  restitution: Présentation de l'installation dans le centre-ville de juin à septembre 2027, communication municipale
 partenaires: []
 _meta:
   extracted_confidence: 0.9
-  extracted_notes: Appel bien structuré. Budget 8500€ couvre honoraires, production,
-    déplacements, médiation. Paiement après réalisation sur facture.
+  extracted_notes: Appel bien structuré. Budget 8500€ couvre honoraires, production, déplacements, médiation. Paiement après
+    réalisation sur facture.
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-11-18T18:10:32+00:00'
   source_lang: fr
@@ -68,29 +66,24 @@ _meta:
   source_label: Alternatif-Art — appels à candidature (FR)
   last_status_check: '2026-11-30'
 analyse:
-  synthese: La Ville de Questembert lance un appel à projets artistiques pour une
-    installation participative et temporaire dans l'espace public en 2027. Budget
-    maximal de 8500 €, couvrant honoraires, production, déplacements et médiation.
-    L'artiste doit intégrer les habitants du quartier des Halles au processus créatif,
-    privilégier matériaux durables et réemploi. Disponibilité requise mai-juin 2027
-    pour résidence et actions participatives, puis septembre 2027 pour démontage.
-    Hébergement et atelier fournis.
-  pour_qui: Artistes plasticiens ou visuels professionnels (individuels ou collectifs)
-    et étudiants en art soucieux de création participative et de transformation urbaine
-    inclusive.
+  synthese: La Ville de Questembert lance un appel à projets artistiques pour une installation participative et temporaire
+    dans l'espace public en 2027. Budget maximal de 8500 €, couvrant honoraires, production, déplacements et médiation. L'artiste
+    doit intégrer les habitants du quartier des Halles au processus créatif, privilégier matériaux durables et réemploi. Disponibilité
+    requise mai-juin 2027 pour résidence et actions participatives, puis septembre 2027 pour démontage. Hébergement et atelier
+    fournis.
+  pour_qui: Artistes plasticiens ou visuels professionnels (individuels ou collectifs) et étudiants en art soucieux de création
+    participative et de transformation urbaine inclusive.
+  accroche: 'Résidence de la Ville de Questembert pour artistes visuels, offre : mai-juin 2027 à Questembert, hébergement
+    et atelier, 8500 € forfait, voyage.'
 a_savoir:
-- 'Enveloppe de 8500 € couvrant TOUS les frais (honoraires, production, déplacements,
-  médiation) : exige un budget détaillé et priorisation des postes'
-- 'Paiement effectué APRÈS montage de l''œuvre, sur facture : anticiper besoins de
-  trésorerie'
-- Participation/médiation des habitants est centrale aux critères de sélection, non
-  facultative
-- 'Disponibilité obligatoire sur plusieurs mois : mai-juin résidence participative,
-  septembre démontage'
+- 'Enveloppe de 8500 € couvrant TOUS les frais (honoraires, production, déplacements, médiation) : exige un budget détaillé
+  et priorisation des postes'
+- 'Paiement effectué APRÈS montage de l''œuvre, sur facture : anticiper besoins de trésorerie'
+- Participation/médiation des habitants est centrale aux critères de sélection, non facultative
+- 'Disponibilité obligatoire sur plusieurs mois : mai-juin résidence participative, septembre démontage'
 - Droits de reproduction cédés gratuitement à la commune pour promotion de l'opération
 - 'Disciplines exclues : fresques murales, installations sonores en diffusion libre'
-- 'Candidature en deux étapes : formulaire en ligne + dossier email, puis audition
-  (trois finalistes)'
+- 'Candidature en deux étapes : formulaire en ligne + dossier email, puis audition (trois finalistes)'
 - Indemnisation de 300 € offerte aux deux finalistes auditionnés mais non retenus
 organisme_details:
   site_web: null
@@ -100,8 +93,7 @@ organisme_details:
 criteres_programme:
 - id: retribution
   rempli: oui
-  justification: '"remuneration": {"montant": 8500, "devise": "EUR", "periodicite":
-    "forfait"}'
+  justification: '"remuneration": {"montant": 8500, "devise": "EUR", "periodicite": "forfait"}'
   poids: 3
   famille: conditions_materielles
 - id: hebergement
@@ -111,65 +103,60 @@ criteres_programme:
   famille: conditions_materielles
 - id: atelier
   rempli: oui
-  justification: '"atelier": "Mise à disposition d''un espace de travail, notamment
-    l''Atelier Bédard, et éventuellement matériel complémentaire"'
+  justification: '"atelier": "Mise à disposition d''un espace de travail, notamment l''Atelier Bédard, et éventuellement matériel
+    complémentaire"'
   poids: 2
   famille: conditions_materielles
 - id: frais_pris_en_charge
   rempli: oui
-  justification: '"voyage": {"pris_en_charge": true} et "Enveloppe de 8500 € couvrant
-    TOUS les frais (honoraires, production, déplacements, médiation)"'
+  justification: '"voyage": {"pris_en_charge": true} et "Enveloppe de 8500 € couvrant TOUS les frais (honoraires, production,
+    déplacements, médiation)"'
   poids: 2
   famille: conditions_materielles
 - id: ratio_dotation_cout_vie
   rempli: inconnu
-  justification: '"montant": 8500 "EUR" sur mai-juin 2027 + septembre 2027 (durée
-    totale non précisée en semaines) ; aucune comparaison avec coût de vie local documentée'
+  justification: '"montant": 8500 "EUR" sur mai-juin 2027 + septembre 2027 (durée totale non précisée en semaines) ; aucune
+    comparaison avec coût de vie local documentée'
   poids: 2
   famille: conditions_materielles
 - id: criteres_selection_publies
   rempli: oui
-  justification: 'synthèse: "L''artiste doit intégrer les habitants du quartier des
-    Halles au processus créatif, privilégier matériaux durables et réemploi" et a_savoir:
-    "Participation/médiation des habitants est centrale aux critères de sélection"'
+  justification: 'synthèse: "L''artiste doit intégrer les habitants du quartier des Halles au processus créatif, privilégier
+    matériaux durables et réemploi" et a_savoir: "Participation/médiation des habitants est centrale aux critères de sélection"'
   poids: 2
   famille: transparence_administrative
 - id: delai_reponse_annonce
   rempli: non
-  justification: '"date_limite": "2026-12-13" (deadline candidature) ; aucune date
-    de notification des résultats mentionnée'
+  justification: '"date_limite": "2026-12-13" (deadline candidature) ; aucune date de notification des résultats mentionnée'
   poids: 1
   famille: transparence_administrative
 - id: retour_individualise
   rempli: partiel
-  justification: '"Indemnisation de 300 € offerte aux deux finalistes auditionnés
-    mais non retenus" ; silence sur retour aux autres candidats'
+  justification: '"Indemnisation de 300 € offerte aux deux finalistes auditionnés mais non retenus" ; silence sur retour aux
+    autres candidats'
   poids: 1
   famille: transparence_administrative
 - id: production_libre
   rempli: partiel
-  justification: '"L''artiste doit intégrer les habitants du quartier des Halles au
-    processus créatif" et a_savoir: "Participation/médiation des habitants est centrale
-    aux critères de sélection, non facultative"'
+  justification: '"L''artiste doit intégrer les habitants du quartier des Halles au processus créatif" et a_savoir: "Participation/médiation
+    des habitants est centrale aux critères de sélection, non facultative"'
   poids: 2
   famille: qualite_temps
 - id: calendrier_flexible
   rempli: non
-  justification: '"duree": {"dates": "mai-juin 2027, avec disponibilité jusqu''en
-    septembre 2027 pour démontage"}" et a_savoir: "Disponibilité obligatoire sur plusieurs
-    mois"'
+  justification: '"duree": {"dates": "mai-juin 2027, avec disponibilité jusqu''en septembre 2027 pour démontage"}" et a_savoir:
+    "Disponibilité obligatoire sur plusieurs mois"'
   poids: 1
   famille: qualite_temps
 - id: visibilite_restitution
   rempli: oui
-  justification: '"restitution": "Présentation de l''installation dans le centre-ville
-    de juin à septembre 2027, communication municipale"'
+  justification: '"restitution": "Présentation de l''installation dans le centre-ville de juin à septembre 2027, communication
+    municipale"'
   poids: 2
   famille: debouche
 - id: suivi_apres_programme
   rempli: non
-  justification: Aucune mention de réseau alumni, suivi post-programme ou accompagnement
-    documenté
+  justification: Aucune mention de réseau alumni, suivi post-programme ou accompagnement documenté
   poids: 1
   famille: debouche
 _interne_affinite:

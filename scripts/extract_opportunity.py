@@ -237,7 +237,14 @@ EN PLUS du schéma ci-dessus, ajoute ces trois champs au MÊME niveau (racine du
   "synthese": "3 à 5 phrases factuelles : ce que propose ce programme, à qui il
                s'adresse, ses conditions principales. Aucun jugement de valeur,
                aucune emphase. Cite les chiffres littéralement.",
-  "pour_qui": "1 phrase : le profil d'artiste visé par ce programme."
+  "pour_qui": "1 phrase : le profil d'artiste visé par ce programme.",
+  "accroche": "1 ligne (≤ 200 caractères), sans verbe en tête, sur ce modèle exact :
+               « <Nature du dispositif> de <organisme> pour <public visé>, offre :
+               <ce qu'on obtient : durée, lieu, hébergement, bourse ou dotation> ».
+               Exemple : « Dispositif d'aide à la mobilité de la Cité internationale
+               des arts pour artistes basés hors Île-de-France, offre : résidence à
+               Paris de 3 mois (sept.-nov. 2027) avec hébergement et bourse de
+               2 000 € par mois. » Chiffres littéraux, aucun adjectif."
 }},
 
 "a_savoir": [

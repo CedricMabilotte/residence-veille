@@ -12,8 +12,7 @@ opportunite:
     pays: Guatemala
     territoire: null
   nom_fr: 'Casa Ceiba : Formulaire d''Intérêt Hiver/Printemps 2027'
-  affichage_titre: 'Casa Ceiba: 2027 Winter/Spring Interest Form [Casa Ceiba : Formulaire
-    d''Intérêt Hiver/Printemps 2027]'
+  affichage_titre: 'Casa Ceiba: 2027 Winter/Spring Interest Form [Casa Ceiba : Formulaire d''Intérêt Hiver/Printemps 2027]'
 candidature:
   date_limite: '2026-11-30'
   date_limite_precision: day
@@ -76,39 +75,33 @@ partenaires:
 - ACA
 _meta:
   extracted_confidence: 0.85
-  extracted_notes: Programme bien documenté avec détails clairs sur les coûts et durée.
-    Critères de sélection, délai de réponse et suivi post-programme non mentionnés.
-    URL d'application tronquée.
+  extracted_notes: Programme bien documenté avec détails clairs sur les coûts et durée. Critères de sélection, délai de réponse
+    et suivi post-programme non mentionnés. URL d'application tronquée.
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-11-18T18:42:07+00:00'
   source_lang: en
-  resume_fr: 'Casa Ceiba est un programme de résidence artistique basé à Santiago
-    Atitlán, destiné aux artistes autochtones, noirs, centraméricains et de la diaspora
-    globale. Les résidences durent 4 semaines et incluent le logement, la nourriture,
-    l''accès aux studios partagés et aux matériaux. Les coûts estimés varient selon
-    la piste sélectionnée : Root et Bloom coûtent 1,150–2,000 USD par semaine, Dream
-    coûte 840–900 USD par semaine. Casa Ceiba propose des tarifs variables, des échanges
-    de travail et un soutien collaboratif pour améliorer l''accès. La date limite
-    de candidature est le 30 novembre 2026.'
+  resume_fr: 'Casa Ceiba est un programme de résidence artistique basé à Santiago Atitlán, destiné aux artistes autochtones,
+    noirs, centraméricains et de la diaspora globale. Les résidences durent 4 semaines et incluent le logement, la nourriture,
+    l''accès aux studios partagés et aux matériaux. Les coûts estimés varient selon la piste sélectionnée : Root et Bloom
+    coûtent 1,150–2,000 USD par semaine, Dream coûte 840–900 USD par semaine. Casa Ceiba propose des tarifs variables, des
+    échanges de travail et un soutien collaboratif pour améliorer l''accès. La date limite de candidature est le 30 novembre
+    2026.'
   detection_confidence: 0.98
   detection_method: claude
   source_label: Artist Communities Alliance — Open Calls (international)
   last_status_check: '2026-11-30'
 analyse:
-  synthese: Casa Ceiba est une résidence culturelle petite échelle et centrée sur
-    la guérison à Santiago Atitlán, Guatemala, fondée sur la cosmologie maya et les
-    soins collectifs. Elle accueille les artistes, créateurs et praticiens culturels
-    autochtones, noirs, centraméricains et en diaspora pour des séjours de 4 semaines
-    avec logement partagé, studio équipé, repas et échange culturel avec praticiens
-    locaux. Tous les stades de carrière sont acceptés. Les tarifs varient de 840 à
-    2 000 USD par semaine selon le track sélectionné; travail d'échange et tarifs
-    à l'échelle mobile sont offerts.
-  pour_qui: Artistes, créateurs et praticiens culturels autochtones, noirs, centraméricains
-    et en diaspora de la majorité mondiale, particulièrement 2Spirit, Indigiqueer,
-    queer, trans, femmes et jeunes adultes.
+  synthese: Casa Ceiba est une résidence culturelle petite échelle et centrée sur la guérison à Santiago Atitlán, Guatemala,
+    fondée sur la cosmologie maya et les soins collectifs. Elle accueille les artistes, créateurs et praticiens culturels
+    autochtones, noirs, centraméricains et en diaspora pour des séjours de 4 semaines avec logement partagé, studio équipé,
+    repas et échange culturel avec praticiens locaux. Tous les stades de carrière sont acceptés. Les tarifs varient de 840
+    à 2 000 USD par semaine selon le track sélectionné; travail d'échange et tarifs à l'échelle mobile sont offerts.
+  pour_qui: Artistes, créateurs et praticiens culturels autochtones, noirs, centraméricains et en diaspora de la majorité
+    mondiale, particulièrement 2Spirit, Indigiqueer, queer, trans, femmes et jeunes adultes.
+  accroche: 'Résidence de Ceiba Futures pour artistes autochtones, noirs, centraméricains et en diaspora, offre : 4 semaines
+    à Santiago Atitlán, Guatemala avec hébergement et repas inclus.'
 a_savoir:
-- Prix élevé (840–2 000 USD par semaine, sans vol inclus) nécessitant une capacité
-  financière significative.
+- Prix élevé (840–2 000 USD par semaine, sans vol inclus) nécessitant une capacité financière significative.
 - Aucun stipend artistique; les candidats doivent financer leur participation.
 - Obligation de conduire un atelier public pour la communauté locale.
 - Échange de travail disponible de manière limitée (maximum la moitié du coût de base).
@@ -122,32 +115,30 @@ organisme_details:
 criteres_programme:
 - id: retribution
   rempli: partiel
-  justification: '"remuneration": {"montant": 0, "devise": "USD"}; "Tarifs à l''échelle
-    mobile, échange de travail et soutien au financement collaboratif offerts."'
+  justification: '"remuneration": {"montant": 0, "devise": "USD"}; "Tarifs à l''échelle mobile, échange de travail et soutien
+    au financement collaboratif offerts."'
   poids: 3
   famille: conditions_materielles
 - id: hebergement
   rempli: oui
-  justification: '"hebergement": true; "Private bedroom in a shared housing facility
-    on campus. Groceries fournis pour préparer ses repas."'
+  justification: '"hebergement": true; "Private bedroom in a shared housing facility on campus. Groceries fournis pour préparer
+    ses repas."'
   poids: 2
   famille: conditions_materielles
 - id: atelier
   rempli: oui
-  justification: '"atelier": "Shared Studios, Dye Area"; "Studio space along with
-    materials inclus."'
+  justification: '"atelier": "Shared Studios, Dye Area"; "Studio space along with materials inclus."'
   poids: 2
   famille: conditions_materielles
 - id: frais_pris_en_charge
   rempli: non
-  justification: '"voyage": {"pris_en_charge": false}; "Flights to/from Guatemala
-    not included."'
+  justification: '"voyage": {"pris_en_charge": false}; "Flights to/from Guatemala not included."'
   poids: 2
   famille: conditions_materielles
 - id: ratio_dotation_cout_vie
   rempli: inconnu
-  justification: '"Coût de la vie à Santiago Atitlán non spécifié; impossible d''évaluer
-    si les tarifs permettent de vivre sans déficit net."'
+  justification: '"Coût de la vie à Santiago Atitlán non spécifié; impossible d''évaluer si les tarifs permettent de vivre
+    sans déficit net."'
   poids: 2
   famille: conditions_materielles
 - id: criteres_selection_publies
@@ -157,8 +148,7 @@ criteres_programme:
   famille: transparence_administrative
 - id: delai_reponse_annonce
   rempli: non
-  justification: Aucun délai ou date de notification des résultats communiqué dans
-    la fiche.
+  justification: Aucun délai ou date de notification des résultats communiqué dans la fiche.
   poids: 1
   famille: transparence_administrative
 - id: retour_individualise
@@ -168,26 +158,23 @@ criteres_programme:
   famille: transparence_administrative
 - id: production_libre
   rempli: partiel
-  justification: '"restitution": "Lead workshop for the public"; "Obligation de conduire
-    un atelier public pour la communauté locale."'
+  justification: '"restitution": "Lead workshop for the public"; "Obligation de conduire un atelier public pour la communauté
+    locale."'
   poids: 2
   famille: qualite_temps
 - id: calendrier_flexible
   rempli: oui
-  justification: '"Every stay is co-designed with you"; "duree": {"semaines": 4, "dates":
-    null}'
+  justification: '"Every stay is co-designed with you"; "duree": {"semaines": 4, "dates": null}'
   poids: 1
   famille: qualite_temps
 - id: visibilite_restitution
   rempli: partiel
-  justification: '"Lead workshop for the public"; "pas de mention de diffusion presse,
-    exposition ou édition au-delà de l''organisme."'
+  justification: '"Lead workshop for the public"; "pas de mention de diffusion presse, exposition ou édition au-delà de l''organisme."'
   poids: 2
   famille: debouche
 - id: suivi_apres_programme
   rempli: non
-  justification: '"Aucune mention de réseau alumni, suivi documenté ou accompagnement
-    post-programme."'
+  justification: '"Aucune mention de réseau alumni, suivi documenté ou accompagnement post-programme."'
   poids: 1
   famille: debouche
 _interne_affinite:

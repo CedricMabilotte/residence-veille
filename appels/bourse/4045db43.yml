@@ -42,41 +42,35 @@ partenaires:
 - ASEAN countries
 _meta:
   extracted_confidence: 0.6
-  extracted_notes: Umbrella program with multiple sub-programs. Specific funding amounts
-    and detailed eligibility criteria not disclosed. Strong focus on Japan-ASEAN exchange.
+  extracted_notes: Umbrella program with multiple sub-programs. Specific funding amounts and detailed eligibility criteria
+    not disclosed. Strong focus on Japan-ASEAN exchange.
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-11-18T20:41:55+00:00'
   source_lang: en
-  resume_fr: La Fondation du Japon propose plusieurs appels à candidatures pour soutenir
-    l'internationalisation des arts japonais par des organisations nationales et internationales.
-    Elle offre des programmes de financement pour le dispatching d'artistes et de
-    spécialistes, les créations performatives internationales, les échanges culturels
-    en Asie, les bourses pour recherche artistique, les expositions et les traductions
-    de publications. Dans le cadre du 50e anniversaire de la coopération ASEAN-Japon
-    (2023), elle met en place le « WA Project 2.0 » visant à promouvoir les échanges
-    de la prochaine génération entre le Japon et l'ASEAN. Les candidatures doivent
-    être soumises avant le 1 décembre 2026.
+  resume_fr: La Fondation du Japon propose plusieurs appels à candidatures pour soutenir l'internationalisation des arts japonais
+    par des organisations nationales et internationales. Elle offre des programmes de financement pour le dispatching d'artistes
+    et de spécialistes, les créations performatives internationales, les échanges culturels en Asie, les bourses pour recherche
+    artistique, les expositions et les traductions de publications. Dans le cadre du 50e anniversaire de la coopération ASEAN-Japon
+    (2023), elle met en place le « WA Project 2.0 » visant à promouvoir les échanges de la prochaine génération entre le Japon
+    et l'ASEAN. Les candidatures doivent être soumises avant le 1 décembre 2026.
   detection_confidence: 0.8181818181818182
   detection_method: heuristic
   source_label: culture360 [rebond K]
   last_status_check: '2026-11-30'
 analyse:
-  synthese: 'The Japan Foundation grants is a suite of funding programs supporting
-    cultural exchange and collaboration between Japan and ASEAN countries, with international
-    dimensions. It covers dispatching artists and specialists, collaborative performing
-    arts productions, funding for organizations implementing exchange projects, individual
-    fellowships for research and creative work, and support for exhibitions and publications
-    of Japanese culture. Deadline: 1 December 2026. No specific funding amounts are
-    stated in the call.'
-  pour_qui: Artists, cultural specialists, curators, researchers, museums, institutions,
-    and organizations working in performing arts, visual arts, and cultural fields
-    seeking to foster exchange and collaboration with Japan or ASEAN countries.
+  synthese: 'The Japan Foundation grants is a suite of funding programs supporting cultural exchange and collaboration between
+    Japan and ASEAN countries, with international dimensions. It covers dispatching artists and specialists, collaborative
+    performing arts productions, funding for organizations implementing exchange projects, individual fellowships for research
+    and creative work, and support for exhibitions and publications of Japanese culture. Deadline: 1 December 2026. No specific
+    funding amounts are stated in the call.'
+  pour_qui: Artists, cultural specialists, curators, researchers, museums, institutions, and organizations working in performing
+    arts, visual arts, and cultural fields seeking to foster exchange and collaboration with Japan or ASEAN countries.
+  accroche: 'Subventions de la Fondation du Japon pour artistes et organisations internationaux (arts de la scène, visuels,
+    traduction, échanges culturels), offre : financement.'
 a_savoir:
-- Multiple distinct grant programs grouped under one umbrella – applicants must identify
-  their matching program
+- Multiple distinct grant programs grouped under one umbrella – applicants must identify their matching program
 - No specific funding amounts disclosed
-- Emphasis on ASEAN countries for some programs; unclear geographic eligibility for
-  others
+- Emphasis on ASEAN countries for some programs; unclear geographic eligibility for others
 - No published selection criteria or jury composition provided
 - No response timeline or individual feedback mechanism mentioned
 organisme_details:
@@ -87,32 +81,29 @@ organisme_details:
 criteres_programme:
 - id: retribution
   rempli: oui
-  justification: '"To provide financial support for artists and Japanese cultural
-    specialists" (synthèse, obligations_rendu)'
+  justification: '"To provide financial support for artists and Japanese cultural specialists" (synthèse, obligations_rendu)'
   poids: 3
   famille: conditions_materielles
 - id: hebergement
   rempli: non
-  justification: 'Champ absent du JSON: "lieu.ville", "conditions_bourse.hebergement"
-    — aucune mention d''hébergement'
+  justification: 'Champ absent du JSON: "lieu.ville", "conditions_bourse.hebergement" — aucune mention d''hébergement'
   poids: 2
   famille: conditions_materielles
 - id: atelier
   rempli: non
-  justification: 'Champ absent du JSON: aucune mention d''atelier, studio ou espace
-    de travail fourni'
+  justification: 'Champ absent du JSON: aucune mention d''atelier, studio ou espace de travail fourni'
   poids: 2
   famille: conditions_materielles
 - id: frais_pris_en_charge
   rempli: partiel
-  justification: '"partial funding support" (synthèse) — couverts partiellement mais
-    sans détail des postes (voyage, production, matériel)'
+  justification: '"partial funding support" (synthèse) — couverts partiellement mais sans détail des postes (voyage, production,
+    matériel)'
   poids: 2
   famille: conditions_materielles
 - id: ratio_dotation_cout_vie
   rempli: inconnu
-  justification: '"montant": null, "devise": null — aucun montant spécifié, impossible
-    d''évaluer l''adéquation au coût de la vie local'
+  justification: '"montant": null, "devise": null — aucun montant spécifié, impossible d''évaluer l''adéquation au coût de
+    la vie local'
   poids: 2
   famille: conditions_materielles
 - id: criteres_selection_publies
@@ -122,39 +113,35 @@ criteres_programme:
   famille: transparence_administrative
 - id: delai_reponse_annonce
   rempli: non
-  justification: '"No response timeline or individual feedback mechanism mentioned"
-    (a_savoir)'
+  justification: '"No response timeline or individual feedback mechanism mentioned" (a_savoir)'
   poids: 1
   famille: transparence_administrative
 - id: retour_individualise
   rempli: non
-  justification: '"No response timeline or individual feedback mechanism mentioned"
-    (a_savoir)'
+  justification: '"No response timeline or individual feedback mechanism mentioned" (a_savoir)'
   poids: 1
   famille: transparence_administrative
 - id: production_libre
   rempli: partiel
-  justification: '"research, creative activities" (synthèse) mais aussi "Participation
-    in cultural events, Exhibition or publication results" (obligations_rendu) — mixte
-    entre production libre et obligations'
+  justification: '"research, creative activities" (synthèse) mais aussi "Participation in cultural events, Exhibition or publication
+    results" (obligations_rendu) — mixte entre production libre et obligations'
   poids: 2
   famille: qualite_temps
 - id: calendrier_flexible
   rempli: inconnu
-  justification: '"calendrier_usage": null — aucun détail sur la flexibilité ou rigidité
-    des dates'
+  justification: '"calendrier_usage": null — aucun détail sur la flexibilité ou rigidité des dates'
   poids: 1
   famille: qualite_temps
 - id: visibilite_restitution
   rempli: partiel
-  justification: '"Exhibition or publication results" (obligations_rendu) — publications
-    et exhibitions mentionnées, mais portée au-delà de la Fondation non garantie'
+  justification: '"Exhibition or publication results" (obligations_rendu) — publications et exhibitions mentionnées, mais
+    portée au-delà de la Fondation non garantie'
   poids: 2
   famille: debouche
 - id: suivi_apres_programme
   rempli: non
-  justification: Absence totale de mention d'alumni network, documentation post-programme
-    ou suivi — aucun champ correspondant dans la fiche
+  justification: Absence totale de mention d'alumni network, documentation post-programme ou suivi — aucun champ correspondant
+    dans la fiche
   poids: 1
   famille: debouche
 _interne_affinite:

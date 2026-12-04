@@ -160,6 +160,7 @@ table.crit th { color:var(--faint); font-weight:600; font-size:.82rem;
 .cal-body a { text-decoration:none; color:var(--ink); font-weight:600; }
 .cal-body a:hover { color:var(--accent); }
 .cal-body .cal-meta { color:var(--muted); font-size:.85rem; }
+.cal-body .cal-sum { color:var(--ink); font-size:.92rem; margin:.15rem 0 .2rem; line-height:1.4; }
 .icslink { font-family:-apple-system,system-ui,sans-serif; font-size:.85rem; color:var(--muted); margin-top:2rem; }
 form.suggest { background:var(--card); border:1px solid var(--line); border-radius:7px;
   padding:1.3rem; max-width:540px; font-family:-apple-system,system-ui,sans-serif; }
@@ -706,6 +707,18 @@ def render_catalogue(fiches: list[dict]) -> str:
 
 
 # ── Calendrier ───────────────────────────────────────────────────────────────
+def _une_ligne(text: str, max_len: int = 180) -> str:
+    """Première phrase d'un texte, coupée sur un mot si elle dépasse max_len."""
+    s = " ".join((text or "").split())
+    if not s:
+        return ""
+    import re as _re
+    m = _re.search(r"[.!?](\s|$)", s)
+    first = s[:m.start() + 1] if m else s
+    if len(first) <= max_len:
+        return first
+    cut = first[:max_len].rsplit(" ", 1)[0].rstrip(",;:")
+    return cut + "…"
 def render_calendar(fiches: list[dict]) -> str:
     ffs = [fiche_fields(f) for f in fiches]
     dated, undated = [], []
@@ -718,8 +731,12 @@ def render_calendar(fiches: list[dict]) -> str:
     def line(d, ff):
         lieu = ", ".join(v for v in [ff["ville"], ff["pays"]] if v)
         day = f"{d.day:02d}" if d else "—"
+        an = ff["analyse"] or {}
+        resume = an.get("accroche") or _une_ligne(an.get("synthese", ""))
+        resume_html = f'<div class="cal-sum">{_esc(resume)}</div>' if resume else ""
         return (f'<li class="cal-item"><span class="cal-date">{day}</span>'
                 f'<span class="cal-body"><a href="/o/{_esc(ff["uid"])}.html">{_esc(ff["affichage"])}</a>'
+                f'{resume_html}'
                 f'<div class="cal-meta"><span class="tag {_esc(ff["type"])}">'
                 f'{_esc(TYPE_LABEL_FR.get(ff["type"], ff["type"]))}</span>&nbsp;'
                 f'{_esc(ff["organisme"])}{" — " if ff["organisme"] and lieu else ""}{_esc(lieu)}'
@@ -1197,6 +1214,8 @@ def render_rss(fiches: list[dict], title: str) -> str:
             f'<description>{xml_escape(title)}</description><language>fr</language>\n{items}</channel></rss>')
 
 
+def _ics_escape(s: str) -> str:
+    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 def render_ics(fiches: list[dict]) -> str:
     now = _dt.datetime.now(_dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     ev = ""
@@ -1209,6 +1228,9 @@ def render_ics(fiches: list[dict]) -> str:
                f"DTSTART;VALUE=DATE:{d.strftime('%Y%m%d')}\n"
                f"DTEND;VALUE=DATE:{(d + _dt.timedelta(days=1)).strftime('%Y%m%d')}\n"
                f"SUMMARY:[{TYPE_LABEL_FR.get(ff['type'], '')}] {ff['affichage'][:180]}\n"
+               + (f"DESCRIPTION:{_ics_escape((ff['analyse'] or {}).get('accroche') or _une_ligne((ff['analyse'] or {}).get('synthese', ''), 300))}\n"
+                  if (ff['analyse'] or {}).get('synthese') or (ff['analyse'] or {}).get('accroche') else "")
+               +
                f"URL:https://residence.actitude.org/o/{ff['uid']}.html\nEND:VEVENT\n")
     return f"BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//Residence//actitude.org//FR\n{ev}END:VCALENDAR\n"
 

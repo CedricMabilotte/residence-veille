@@ -36,8 +36,7 @@ eligibilite:
 conditions_residence:
   duree:
     semaines: null
-    dates: 7 working days + opening of the mural to the public, 12 days stay in the
-      city
+    dates: 7 working days + opening of the mural to the public, 12 days stay in the city
   hebergement: null
   atelier: shared terrace for mural painting
   remuneration:
@@ -52,21 +51,17 @@ conditions_residence:
 partenaires: []
 _meta:
   extracted_confidence: 0.62
-  extracted_notes: 'Concept and location clearly stated; critical details missing:
-    no remuneration, accommodation not specified, selection criteria not published,
-    response timeline not indicated'
+  extracted_notes: 'Concept and location clearly stated; critical details missing: no remuneration, accommodation not specified,
+    selection criteria not published, response timeline not indicated'
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-11-18T17:24:11+00:00'
   source_lang: en
-  resume_fr: 'Le Palimpsest Project propose une résidence murale à Buenos Aires où
-    les artistes créent des fresques en dialoguant avec les œuvres existantes. La
-    résidence dure 7 jours de travail plus 12 jours de séjour en ville, s''adresse
-    aux artistes visuels en groupes de jusqu''à 2 personnes, avec inscription gratuite
-    et candidatures ouvertes toute l''année. Deux formats sont disponibles : résidences
-    d''exploration (4 semaines) et micro-résidences (2 semaines, 10 jours de travail).
-    Les résidences encouragent la collaboration avec d''autres résidents et artistes
-    locaux, notamment dans les festivals de peinture murale et les espaces publics
-    de Buenos Aires.'
+  resume_fr: 'Le Palimpsest Project propose une résidence murale à Buenos Aires où les artistes créent des fresques en dialoguant
+    avec les œuvres existantes. La résidence dure 7 jours de travail plus 12 jours de séjour en ville, s''adresse aux artistes
+    visuels en groupes de jusqu''à 2 personnes, avec inscription gratuite et candidatures ouvertes toute l''année. Deux formats
+    sont disponibles : résidences d''exploration (4 semaines) et micro-résidences (2 semaines, 10 jours de travail). Les résidences
+    encouragent la collaboration avec d''autres résidents et artistes locaux, notamment dans les festivals de peinture murale
+    et les espaces publics de Buenos Aires.'
   detection_confidence: 0.8333333333333334
   detection_method: heuristic
   source_label: Proyecto'ACE — résidences de production (Buenos Aires)
@@ -78,24 +73,21 @@ _meta:
     confiance: 0.9
     preuve:
       url: https://www.proyectoace.org/en/faq/
-      citation: the call is open year-round and applications can be submitted without
-        a closing date.
-    notes: 'La FAQ précise que pour la Micro-Residency et le Palimpsest Mural Painting
-      l''appel est ouvert toute l''année ; la page du programme dit aussi « Ongoing
-      applications all year around ». La bannière « Open Call #4 — Deadline October
-      31, 2026 » concerne les résidences Production/Exploration (4 appels par an :
-      31 janv., 30 avr., 31 juil., 31 oct.). Résidence payante (frais d''inscription),
-      pas de rémunération.'
+      citation: the call is open year-round and applications can be submitted without a closing date.
+    notes: 'La FAQ précise que pour la Micro-Residency et le Palimpsest Mural Painting l''appel est ouvert toute l''année
+      ; la page du programme dit aussi « Ongoing applications all year around ». La bannière « Open Call #4 — Deadline October
+      31, 2026 » concerne les résidences Production/Exploration (4 appels par an : 31 janv., 30 avr., 31 juil., 31 oct.).
+      Résidence payante (frais d''inscription), pas de rémunération.'
 analyse:
-  synthese: The Palimpsest Project is a mural painting residency in Buenos Aires for
-    emerging or career visual artists interested in muralism and/or urban art. Artists
-    work on a shared terrace creating murals by dialoguing, intervening, or overlapping
-    with previous works. Registration is free and applications are ongoing year-round.
-    The residency comprises 7 working days of creation plus 12 days total stay in
-    the city, with opportunities to collaborate with other residents and participate
+  synthese: The Palimpsest Project is a mural painting residency in Buenos Aires for emerging or career visual artists interested
+    in muralism and/or urban art. Artists work on a shared terrace creating murals by dialoguing, intervening, or overlapping
+    with previous works. Registration is free and applications are ongoing year-round. The residency comprises 7 working days
+    of creation plus 12 days total stay in the city, with opportunities to collaborate with other residents and participate
     in mural festivals in Buenos Aires.
-  pour_qui: Emerging or career visual artists with interest in mural painting and/or
-    urban art, working individually or in groups of up to 2 members.
+  pour_qui: Emerging or career visual artists with interest in mural painting and/or urban art, working individually or in
+    groups of up to 2 members.
+  accroche: 'Résidence de peinture murale de Proyecto Ace pour artistes visuels, offre : 7 jours de travail et 12 jours de
+    séjour à Buenos Aires avec terrasse partagée'
 a_savoir:
 - Candidatures ouvertes toute l'année, sans deadline spécifique
 - Aucune rémunération, dotation ou per diem mentionné
@@ -150,14 +142,12 @@ criteres_programme:
   famille: transparence_administrative
 - id: production_libre
   rempli: oui
-  justification: 'synthèse: "Artists work on a shared terrace creating murals by dialoguing,
-    intervening"'
+  justification: 'synthèse: "Artists work on a shared terrace creating murals by dialoguing, intervening"'
   poids: 2
   famille: qualite_temps
 - id: calendrier_flexible
   rempli: partiel
-  justification: 'date_limite: null (candidatures ouvertes toute l''année) mais duree:
-    "7 working days" (rigide)'
+  justification: 'date_limite: null (candidatures ouvertes toute l''année) mais duree: "7 working days" (rigide)'
   poids: 1
   famille: qualite_temps
 - id: visibilite_restitution

@@ -156,6 +156,16 @@ jobs:
           RECHECK_DATES_MAX: ${{ steps.params.outputs.recheck_dates_max }}
         run: python scripts/recheck_dates.py
 
+      - name: "Accroches manquantes (résumé d'une ligne pour le calendrier)"
+        # 2026-12-04 (COD08) : les fiches extraites avant cette date n'ont pas
+        # `analyse.accroche` ; l'extraction le produit désormais. Ce filet
+        # rattrape les oublis (0 appel Claude quand rien ne manque).
+        if: ${{ steps.params.outputs.dry_run != 'true' }}
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: python scripts/accroche.py --max 20
       - name: Tri par échéance (deadline_tracker)
         if: ${{ steps.params.outputs.dry_run != 'true' }}
         run: python scripts/deadline_tracker.py
