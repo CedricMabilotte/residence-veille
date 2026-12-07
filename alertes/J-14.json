@@ -1,50 +1,34 @@
 [
   {
-    "path": "appels/residence/34c26deb.yml",
-    "status": "bientot-fermee",
-    "days_to_deadline": 13,
-    "type": "residence",
-    "uid": "34c26deb",
-    "nom": "Résidence de création artistique 2027 « Si nos murs pouvaient parler »"
-  },
-  {
-    "path": "appels/residence/66247f3d.yml",
+    "path": "appels/residence/710d4dae.yml",
     "status": "bientot-fermee",
     "days_to_deadline": 9,
     "type": "residence",
-    "uid": "66247f3d",
-    "nom": "IN SITU Platform Programme 3rd call"
+    "uid": "710d4dae",
+    "nom": "Résidence Elles & Cité 2027"
   },
   {
-    "path": "appels/residence/bac8ec7d.yml",
+    "path": "appels/residence/9dfe385b.yml",
     "status": "bientot-fermee",
-    "days_to_deadline": 13,
+    "days_to_deadline": 9,
     "type": "residence",
-    "uid": "bac8ec7d",
-    "nom": "Création artistique participative dans l'espace public 2027 – Ville de Questembert"
+    "uid": "9dfe385b",
+    "nom": "Elles & Cité"
   },
   {
-    "path": "appels/residence/d07f84d5.yml",
-    "status": "bientot-fermee",
-    "days_to_deadline": 14,
-    "type": "residence",
-    "uid": "d07f84d5",
-    "nom": "Make Eindhoven Residency 2027"
-  },
-  {
-    "path": "appels/bourse/94804ece.yml",
-    "status": "bientot-fermee",
-    "days_to_deadline": 10,
-    "type": "bourse",
-    "uid": "94804ece",
-    "nom": "Call for Chapters: One Stitch at a Time: Telling Stories, Archiving Histories, and Threading Narratives of Resistance and Rebellion through Embroidered Art and Needlecraft"
-  },
-  {
-    "path": "appels/prix/3daba854.yml",
+    "path": "appels/residence/b773b6c1.yml",
     "status": "bientot-fermee",
     "days_to_deadline": 11,
-    "type": "prix",
-    "uid": "3daba854",
-    "nom": "Cove Park Awarded Residencies 2027 & 2028"
+    "type": "residence",
+    "uid": "b773b6c1",
+    "nom": "Prix Occitanie – Médicis 2027 (Résidence Médicis arts plastiques Occitanie)"
+  },
+  {
+    "path": "appels/exposition/626815e6.yml",
+    "status": "bientot-fermee",
+    "days_to_deadline": 8,
+    "type": "exposition",
+    "uid": "626815e6",
+    "nom": "Sentier d'art 2027 - Création d'œuvres temporaires à Brionne, Livet-sur-Authou et au Bec-Hellouin"
   }
 ]

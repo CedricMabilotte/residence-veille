@@ -5,7 +5,8 @@ fetched_at: '2026-05-21T10:47:11+00:00'
 score: 4
 status: edition-a-venir
 opportunite:
-  nom: Aides à la production d'œuvres d'art - Commission mécénat de la Fondation des Artistes
+  nom: Aides à la production d'œuvres d'art - Commission mécénat de la Fondation des
+    Artistes
   organisme: Fondation des Artistes
   lieu:
     ville: Nogent-sur-Marne
@@ -34,9 +35,10 @@ eligibilite:
   - arts plastiques
   niveau_carriere: null
   age_max: null
-  nationalite: français ou étrangers résidant en France (résidence fiscale attestée) ou projet réalisé en France minimum 6
-    mois
-  residence_administrative: résidant ou non en France pour artistes français ; résidant en France pour artistes étrangers
+  nationalite: français ou étrangers résidant en France (résidence fiscale attestée)
+    ou projet réalisé en France minimum 6 mois
+  residence_administrative: résidant ou non en France pour artistes français ; résidant
+    en France pour artistes étrangers
 conditions_prix:
   dotation:
     montant:
@@ -52,15 +54,16 @@ partenaires:
 - Ministère de la Culture
 _meta:
   extracted_confidence: 0.4
-  extracted_notes: 'Document réglementaire interne, non appel à candidature complet. Dates limites renvoyées au site. Montants
-    non spécifiés. Jury : dirigeants Fondation + représentants Ministère Culture + 4 personnalités nommées (non identifiées).'
+  extracted_notes: 'Document réglementaire interne, non appel à candidature complet.
+    Dates limites renvoyées au site. Montants non spécifiés. Jury : dirigeants Fondation
+    + représentants Ministère Culture + 4 personnalités nommées (non identifiées).'
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-05-21T10:47:11+00:00'
   source_lang: fr
   detection_confidence: 0.8
   detection_method: heuristic
   source_label: Fondation des Artistes
-  last_status_check: '2026-11-30'
+  last_status_check: '2026-12-07'
   date_recheck:
     at: '2026-11-18'
     by: recheck_dates.py
@@ -72,25 +75,34 @@ _meta:
     confiance: 0.7
     preuve:
       url: https://www.fondationdesartistes.fr/missions/aider-a-la-production-doeuvres-dart/
-      citation: entre le 10 août et le 11 septembre 2026 inclus (jusqu'à 23h59 – délai de rigueur)
-    notes: 'Le PDF source est le règlement intérieur (pas de dates, renvoi au site). La page officielle de la mission donne
-      la session d''automne 2026 : dépôt dématérialisé du 10 août au 11 septembre 2026, donc close au 18/11/2026. La commission
-      se réunit deux fois par an ; le rythme observé (préinscription à compter du 2 mars 2026 pour le printemps 2026, selon
-      le CP automne 2025) laisse attendre une session de printemps 2027 avec ouverture vers début mars 2027, non encore annoncée.
+      citation: entre le 10 août et le 11 septembre 2026 inclus (jusqu'à 23h59 – délai
+        de rigueur)
+    notes: 'Le PDF source est le règlement intérieur (pas de dates, renvoi au site).
+      La page officielle de la mission donne la session d''automne 2026 : dépôt dématérialisé
+      du 10 août au 11 septembre 2026, donc close au 18/11/2026. La commission se
+      réunit deux fois par an ; le rythme observé (préinscription à compter du 2 mars
+      2026 pour le printemps 2026, selon le CP automne 2025) laisse attendre une session
+      de printemps 2027 avec ouverture vers début mars 2027, non encore annoncée.
       Plateforme de dépôt : https://artistes.fondationdesartistes.fr/.'
 analyse:
-  synthese: La Fondation des Artistes propose des aides à la production d'œuvres d'art via une commission mécénat se réunissant
-    deux fois par an (printemps et automne). Le programme s'adresse à tous les artistes plasticiens sans limite d'âge, français
-    ou étrangers résidant en France, pour financer les phases de préparation, recherche et production de projets ambitieux
-    et innovants. L'aide ne finance que la production et la résidence, jamais la post-production ou la diffusion. Candidature
-    uniquement en ligne.
-  pour_qui: Artistes plasticiens français ou étrangers résidant en France, à tous les stades de leur carrière, avec des projets
-    ambitieux et innovants en phase de préparation ou production.
-  accroche: 'Aide à la production d''œuvres d''art de la Fondation des Artistes pour artistes plasticiens français ou étrangers
-    résidant en France, offre : financement de la production.'
+  synthese: La Fondation des Artistes propose des aides à la production d'œuvres d'art
+    via une commission mécénat se réunissant deux fois par an (printemps et automne).
+    Le programme s'adresse à tous les artistes plasticiens sans limite d'âge, français
+    ou étrangers résidant en France, pour financer les phases de préparation, recherche
+    et production de projets ambitieux et innovants. L'aide ne finance que la production
+    et la résidence, jamais la post-production ou la diffusion. Candidature uniquement
+    en ligne.
+  pour_qui: Artistes plasticiens français ou étrangers résidant en France, à tous
+    les stades de leur carrière, avec des projets ambitieux et innovants en phase
+    de préparation ou production.
+  accroche: 'Aide à la production d''œuvres d''art de la Fondation des Artistes pour
+    artistes plasticiens français ou étrangers résidant en France, offre : financement
+    de la production.'
 a_savoir:
-- Dates limites et montants d'aide non spécifiés dans ce document réglementaire ; consultez le site
-- Artistes ayant reçu une aide ne peuvent présenter un nouveau dossier que 3 ans après (6 commissions)
+- Dates limites et montants d'aide non spécifiés dans ce document réglementaire ;
+  consultez le site
+- Artistes ayant reçu une aide ne peuvent présenter un nouveau dossier que 3 ans après
+  (6 commissions)
 - Artistes refusés doivent attendre 1 an (2 commissions) avant une nouvelle candidature
 - Un seul dossier par artiste et par session de commission
 - Dépôt exclusivement en ligne et dématérialisé

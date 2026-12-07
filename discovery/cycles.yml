@@ -155,3 +155,45 @@ cycles:
   prochain_estimee: '2027-11-27'
   fenetre_surveillance: 2027-09-28 → 2028-01-26
   url_a_surveiller: https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/appel-artistes-en-residence-2027-2028
+- organisme_uid: ceiba-futures-118ffe0a
+  type: residence
+  millesime_archive: 2027
+  prochain_estimee: '2027-11-30'
+  fenetre_surveillance: 2027-10-01 → 2028-01-29
+  url_a_surveiller: https://www.artistcommunities.org/directory/open-calls/casa-ceiba-2027-winterspring-interest-form
+- organisme_uid: la-maldita-estampa-4a292d90
+  type: residence
+  millesime_archive: 2027
+  prochain_estimee: '2027-11-30'
+  fenetre_surveillance: 2027-10-01 → 2028-01-29
+  url_a_surveiller: https://www.artistcommunities.org/directory/open-calls/print-residency-winter-spring-barcelona-2027-la-maldita-estampa-0
+- organisme_uid: la-porte-peinte-centre-pour-les-arts-cde5755a
+  type: residence
+  millesime_archive: 2027
+  prochain_estimee: '2027-11-30'
+  fenetre_surveillance: 2027-10-01 → 2028-01-29
+  url_a_surveiller: https://www.artistcommunities.org/directory/open-calls/la-porte-peinte-open-call-july-2027
+- organisme_uid: chateau-de-bonaban-54288454
+  type: residence
+  millesime_archive: 2027
+  prochain_estimee: '2027-11-30'
+  fenetre_surveillance: 2027-10-01 → 2028-01-29
+  url_a_surveiller: https://www.alternatif-art.com/appel-a-candidature/commande-de-creation-contemporaine-2027-art-design-au-chateau-de-bonaban
+- organisme_uid: les-factotum-les-petites-ecuries-a22607a1
+  type: residence
+  millesime_archive: 2027
+  prochain_estimee: '2027-12-01'
+  fenetre_surveillance: 2027-10-02 → 2028-01-30
+  url_a_surveiller: https://www.alternatif-art.com/appel-a-candidature/residence-de-recherche-et-de-creation-2027-les-factotum-et-les-petites-ecuries-a-nantes
+- organisme_uid: seqens-groupe-action-logement-9a7947bc
+  type: residence
+  millesime_archive: 2027
+  prochain_estimee: '2027-11-30'
+  fenetre_surveillance: 2027-10-01 → 2028-01-29
+  url_a_surveiller: https://www.alternatif-art.com/appel-a-candidature/commande-artistique-2027-creation-de-deux-sculptures-perennes-a-maurepas-seqens
+- organisme_uid: la-caennaise-societe-caennaise-de-developpement-immobilier-s-306c5e0c
+  type: prix
+  millesime_archive: 2027
+  prochain_estimee: '2027-11-30'
+  fenetre_surveillance: 2027-10-01 → 2028-01-29
+  url_a_surveiller: https://www.alternatif-art.com/appel-a-candidature/commande-artistique-2027-creation-dune-oeuvre-pour-deux-residences-du-science-park-epopea-a-caen

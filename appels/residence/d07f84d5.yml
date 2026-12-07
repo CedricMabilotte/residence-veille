@@ -40,8 +40,8 @@ conditions_residence:
     semaines: 12
     dates: 2027-03-01 to 2027-05-28
   hebergement: true
-  atelier: 24/7 access to Make Eindhoven workshops featuring metal casting, kiln-formed glass, graphic techniques, and CAD/CAM
-    technology with technical advice
+  atelier: 24/7 access to Make Eindhoven workshops featuring metal casting, kiln-formed
+    glass, graphic techniques, and CAD/CAM technology with technical advice
   remuneration:
     montant: 3500
     devise: EUR
@@ -56,38 +56,45 @@ partenaires:
 - Acción Cultural Española
 _meta:
   extracted_confidence: 0.9
-  extracted_notes: Toutes les informations essentielles sont présentes et claires. Critères de sélection du jury, délai de
-    notification des résultats et modalités de retour individualisé aux candidat·es non retenus·es non mentionnés.
+  extracted_notes: Toutes les informations essentielles sont présentes et claires.
+    Critères de sélection du jury, délai de notification des résultats et modalités
+    de retour individualisé aux candidat·es non retenus·es non mentionnés.
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-11-18T20:05:26+00:00'
   source_lang: en
-  resume_fr: Acción Cultural Española collabore avec Make Eindhoven pour sélectionner un professionnel (artiste, designer
-    ou architecte) de nationalité espagnole pour une résidence de 12 semaines (1er mars au 28 mai 2027) centrée sur la recherche
-    matérielle et l'innovation technique. Le programme offre un logement équipé, un accès 24/7 aux ateliers, 1 000 € pour
-    l'utilisation des équipements et matériaux, et une allocation de 2 500 € (plus TVA) pour le voyage et la subsistence.
-    Les candidatures doivent être soumises avant le 14 décembre 2026 avec un formulaire, une description de projet (maximum
-    1 page A4), un CV (maximum 2 pages A4) et un portfolio (maximum 10 pages/images) en PDF.
+  resume_fr: Acción Cultural Española collabore avec Make Eindhoven pour sélectionner
+    un professionnel (artiste, designer ou architecte) de nationalité espagnole pour
+    une résidence de 12 semaines (1er mars au 28 mai 2027) centrée sur la recherche
+    matérielle et l'innovation technique. Le programme offre un logement équipé, un
+    accès 24/7 aux ateliers, 1 000 € pour l'utilisation des équipements et matériaux,
+    et une allocation de 2 500 € (plus TVA) pour le voyage et la subsistence. Les
+    candidatures doivent être soumises avant le 14 décembre 2026 avec un formulaire,
+    une description de projet (maximum 1 page A4), un CV (maximum 2 pages A4) et un
+    portfolio (maximum 10 pages/images) en PDF.
   detection_confidence: 0.9
   detection_method: heuristic
   source_label: Semences manuelles (discovery/seeds.yml)
-  last_status_check: '2026-11-30'
+  last_status_check: '2026-12-07'
 analyse:
-  synthese: Ce programme propose une résidence de 12 semaines (1er mars au 28 mai 2027) à Eindhoven pour un artiste, designer
-    ou architecte professionnel de nationalité espagnole. Make Eindhoven met à disposition un accès 24/7 à ses ateliers spécialisés
-    (fonderie, verre formé au four, techniques graphiques, CAD/CAM), un logement équipé avec cuisine, une bicyclette, et jusqu'à
-    1 000 € de budget matériaux. Acción Cultural Española verse 2 500 € pour voyage, subsistence et production. L'appel est
-    ouvert du 10 novembre au 14 décembre 2026.
-  pour_qui: Artistes, designers et architectes professionnels de nationalité espagnole intéressés par la recherche matérielle,
-    l'expérimentation et l'innovation technique.
-  accroche: 'Résidence de Make Eindhoven pour artistes de nationalité espagnole, offre : Eindhoven, 12 semaines (1er mars-28
-    mai 2027) avec hébergement, 3500 € et voyage pris en charge.'
+  synthese: Ce programme propose une résidence de 12 semaines (1er mars au 28 mai
+    2027) à Eindhoven pour un artiste, designer ou architecte professionnel de nationalité
+    espagnole. Make Eindhoven met à disposition un accès 24/7 à ses ateliers spécialisés
+    (fonderie, verre formé au four, techniques graphiques, CAD/CAM), un logement équipé
+    avec cuisine, une bicyclette, et jusqu'à 1 000 € de budget matériaux. Acción Cultural
+    Española verse 2 500 € pour voyage, subsistence et production. L'appel est ouvert
+    du 10 novembre au 14 décembre 2026.
+  pour_qui: Artistes, designers et architectes professionnels de nationalité espagnole
+    intéressés par la recherche matérielle, l'expérimentation et l'innovation technique.
+  accroche: 'Résidence de Make Eindhoven pour artistes de nationalité espagnole, offre
+    : Eindhoven, 12 semaines (1er mars-28 mai 2027) avec hébergement, 3500 € et voyage
+    pris en charge.'
 a_savoir:
 - Éligibilité restreinte strictement à la nationalité espagnole
 - Aucun critère de sélection explicite du jury publié
 - Aucun délai ou date annoncés pour la notification des résultats
 - Calendrier rigide imposé sans flexibilité possible (1er mars au 28 mai 2027)
-- Rémunération totale de 3 500 € (2 500 € subsistence/voyage + 1 000 € matériaux) pour 12 semaines, soit ~292 €/semaine hors
-  logement
+- Rémunération totale de 3 500 € (2 500 € subsistence/voyage + 1 000 € matériaux)
+  pour 12 semaines, soit ~292 €/semaine hors logement
 organisme_details:
   site_web: null
   adresse: null
@@ -106,8 +113,8 @@ criteres_programme:
   famille: conditions_materielles
 - id: atelier
   rempli: oui
-  justification: 'atelier: 24/7 access to Make Eindhoven workshops featuring metal casting, kiln-formed glass, graphic techniques,
-    and CAD/CAM technology'
+  justification: 'atelier: 24/7 access to Make Eindhoven workshops featuring metal
+    casting, kiln-formed glass, graphic techniques, and CAD/CAM technology'
   poids: 2
   famille: conditions_materielles
 - id: frais_pris_en_charge
@@ -117,8 +124,8 @@ criteres_programme:
   famille: conditions_materielles
 - id: ratio_dotation_cout_vie
   rempli: partiel
-  justification: 'a_savoir: Rémunération totale de 3 500 € pour 12 semaines, soit ~292 €/semaine hors logement — correctif
-    mais sans marge'
+  justification: 'a_savoir: Rémunération totale de 3 500 € pour 12 semaines, soit
+    ~292 €/semaine hors logement — correctif mais sans marge'
   poids: 2
   famille: conditions_materielles
 - id: criteres_selection_publies
@@ -128,7 +135,8 @@ criteres_programme:
   famille: transparence_administrative
 - id: delai_reponse_annonce
   rempli: non
-  justification: 'a_savoir: Aucun délai ou date annoncés pour la notification des résultats'
+  justification: 'a_savoir: Aucun délai ou date annoncés pour la notification des
+    résultats'
   poids: 1
   famille: transparence_administrative
 - id: retour_individualise
@@ -138,13 +146,14 @@ criteres_programme:
   famille: transparence_administrative
 - id: production_libre
   rempli: oui
-  justification: 'pour_qui: recherche matérielle, l''expérimentation et l''innovation technique (aucune obligation de médiation
-    mentionnée)'
+  justification: 'pour_qui: recherche matérielle, l''expérimentation et l''innovation
+    technique (aucune obligation de médiation mentionnée)'
   poids: 2
   famille: qualite_temps
 - id: calendrier_flexible
   rempli: non
-  justification: 'a_savoir: Calendrier rigide imposé sans flexibilité possible (1er mars au 28 mai 2027)'
+  justification: 'a_savoir: Calendrier rigide imposé sans flexibilité possible (1er
+    mars au 28 mai 2027)'
   poids: 1
   famille: qualite_temps
 - id: visibilite_restitution

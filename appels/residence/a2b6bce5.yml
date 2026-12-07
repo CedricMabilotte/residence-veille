@@ -34,46 +34,54 @@ conditions_residence:
     semaines: null
     dates: null
   hebergement: null
-  atelier: Espaces de travail dans des ateliers individuels ou ateliers-logements gérés par la Fondation
+  atelier: Espaces de travail dans des ateliers individuels ou ateliers-logements
+    gérés par la Fondation
   remuneration: null
   voyage: null
   restitution: null
 partenaires: []
 _meta:
   extracted_confidence: 0.3
-  extracted_notes: Ce n'est pas une résidence artistique classique avec calendrier de candidature fixe, mais un programme
-    permanent d'attribution d'ateliers. Pas de date limite, pas de rémunération, pas de durée définie. L'attribution dépend
-    de la disponibilité d'ateliers vacants. Des ateliers sont également situés à Nogent-sur-Marne (71 ateliers) et Paris (20
-    ateliers). Le formulaire de candidature doit être téléchargé mais aucune URL spécifique n'est fournie dans le texte.
+  extracted_notes: Ce n'est pas une résidence artistique classique avec calendrier
+    de candidature fixe, mais un programme permanent d'attribution d'ateliers. Pas
+    de date limite, pas de rémunération, pas de durée définie. L'attribution dépend
+    de la disponibilité d'ateliers vacants. Des ateliers sont également situés à Nogent-sur-Marne
+    (71 ateliers) et Paris (20 ateliers). Le formulaire de candidature doit être téléchargé
+    mais aucune URL spécifique n'est fournie dans le texte.
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-05-22T14:03:35+00:00'
   source_lang: fr
   detection_confidence: 0.99
   detection_method: claude
   source_label: Fondation des Artistes
-  last_status_check: '2026-11-30'
+  last_status_check: '2026-12-07'
   date_recheck:
     at: '2026-11-18'
     by: recheck_dates.py
     confiance: 0.95
-    indice: Chaque dossier est enregistré à la date de réception à la Fondation ; il lui est attribué un numéro de classement.
-      Lorsqu'un atelier est déclaré vacant – et seulement à cette étape -, la Fondation des Artistes reprend contact avec
+    indice: Chaque dossier est enregistré à la date de réception à la Fondation ;
+      il lui est attribué un numéro de classement. Lorsqu'un atelier est déclaré vacant
+      – et seulement à cette étape -, la Fondation des Artistes reprend contact avec
       les candidats, dans leur ordre d'inscription
 analyse:
-  synthese: La Fondation des Artistes gère un programme permanent d'attribution d'ateliers et d'ateliers-logements aux artistes
-    plasticiens en activité. Le parc comprend 91 ateliers répartis entre Nogent-sur-Marne (36 ateliers du Hameau, 35 ateliers-logements
-    de la Cité Guy-Loë) et Paris (4 ateliers de l'Impasse Savart, 16 ateliers-logements du Faubourg Poissonnière). L'attribution
-    se fait sans critère d'âge ni de nationalité sur présentation d'un dossier artistique et administratif. L'obtention d'un
-    atelier s'accompagne de la signature d'un bail fixant un loyer mensuel.
-  pour_qui: Artistes plasticiens en activité justifiant de leur appartenance au régime social des artistes.
-  accroche: 'Attribution d''ateliers de la Fondation des Artistes pour artistes plasticiens en activité, offre : ateliers
-    et ateliers-logements à Paris et Nogent-sur-Marne.'
+  synthese: La Fondation des Artistes gère un programme permanent d'attribution d'ateliers
+    et d'ateliers-logements aux artistes plasticiens en activité. Le parc comprend
+    91 ateliers répartis entre Nogent-sur-Marne (36 ateliers du Hameau, 35 ateliers-logements
+    de la Cité Guy-Loë) et Paris (4 ateliers de l'Impasse Savart, 16 ateliers-logements
+    du Faubourg Poissonnière). L'attribution se fait sans critère d'âge ni de nationalité
+    sur présentation d'un dossier artistique et administratif. L'obtention d'un atelier
+    s'accompagne de la signature d'un bail fixant un loyer mensuel.
+  pour_qui: Artistes plasticiens en activité justifiant de leur appartenance au régime
+    social des artistes.
+  accroche: 'Attribution d''ateliers de la Fondation des Artistes pour artistes plasticiens
+    en activité, offre : ateliers et ateliers-logements à Paris et Nogent-sur-Marne.'
 a_savoir:
 - Programme permanent sans date limite de candidature fixe
 - Aucune rémunération, bourse ou aide financière proposée
 - Attribution dépendante de la disponibilité d'ateliers vacants
 - Loyer mensuel obligatoire à payer après attribution
-- Hébergement fourni uniquement avec certains ateliers-logements, pas avec tous les ateliers
+- Hébergement fourni uniquement avec certains ateliers-logements, pas avec tous les
+  ateliers
 organisme_details:
   site_web: https://www.fondationdesartistes.fr
   adresse: Hôtel Salomon de Rothschild, 9-11 rue Berryer, 75008 Paris

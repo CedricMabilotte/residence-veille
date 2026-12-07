@@ -44,8 +44,9 @@ partenaires:
 - Chanel
 _meta:
   extracted_confidence: 0.65
-  extracted_notes: Page descriptive du programme sans informations techniques de candidature (date limite, montants spécifiques
-    par projet, formulaire). Le texte présente l'historique et les trois volets du programme (subventions institutions, bourses
+  extracted_notes: Page descriptive du programme sans informations techniques de candidature
+    (date limite, montants spécifiques par projet, formulaire). Le texte présente
+    l'historique et les trois volets du programme (subventions institutions, bourses
     conservateurs, résidences artistes).
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-05-22T15:51:10+00:00'
@@ -53,25 +54,30 @@ _meta:
   detection_confidence: 0.95
   detection_method: claude
   source_label: Villa Albertine — appels résidences (USA)
-  last_status_check: '2026-11-30'
+  last_status_check: '2026-12-07'
   date_recheck:
     at: '2026-11-18'
     by: recheck_dates.py
     confiance: 0.85
-    indice: 'Cet appel à candidatures est désormais clôturé. Prochain appel à candidatures : 1er décembre 2026'
+    indice: 'Cet appel à candidatures est désormais clôturé. Prochain appel à candidatures
+      : 1er décembre 2026'
 analyse:
-  synthese: 'Etant donnés pour l''Art contemporain, créé en 1994 par Villa Albertine, l''Institut français et le Ministère
-    de la Culture, soutient la circulation artistique entre la France et les États-Unis selon trois axes : subventions aux
-    institutions américaines à but non lucratif pour expositions/recherche, bourses aux conservateurs américains, résidences
-    de 2 à 4 mois pour artistes français. Le programme embrasse les arts visuels, le design, l''architecture et la performance.
-    Depuis sa création, 3 millions de dollars ont financé plus de 300 projets.'
-  pour_qui: Artistes visuels français ou basés en France (tous niveaux de carrière), conservateurs américains indépendants
-    ou affiliés, institutions américaines à but non lucratif.
-  accroche: 'Résidence de Villa Albertine pour artistes français ou basés en France en arts visuels, design, architecture,
-    performance, offre : 2 à 4 mois à Paris.'
+  synthese: 'Etant donnés pour l''Art contemporain, créé en 1994 par Villa Albertine,
+    l''Institut français et le Ministère de la Culture, soutient la circulation artistique
+    entre la France et les États-Unis selon trois axes : subventions aux institutions
+    américaines à but non lucratif pour expositions/recherche, bourses aux conservateurs
+    américains, résidences de 2 à 4 mois pour artistes français. Le programme embrasse
+    les arts visuels, le design, l''architecture et la performance. Depuis sa création,
+    3 millions de dollars ont financé plus de 300 projets.'
+  pour_qui: Artistes visuels français ou basés en France (tous niveaux de carrière),
+    conservateurs américains indépendants ou affiliés, institutions américaines à
+    but non lucratif.
+  accroche: 'Résidence de Villa Albertine pour artistes français ou basés en France
+    en arts visuels, design, architecture, performance, offre : 2 à 4 mois à Paris.'
 a_savoir:
 - Aucune date limite de candidature mentionnée sur cette page
-- 'Montant spécifique par bourse/projet non précisé : seul le total historique de 3 millions de dollars est indiqué'
+- 'Montant spécifique par bourse/projet non précisé : seul le total historique de
+  3 millions de dollars est indiqué'
 - Trois profils de candidats distincts avec trois types de soutien
 - Priorité accordée aux coproductions dans plusieurs villes des États-Unis
 - 'Durée des résidences : 2 à 4 mois'

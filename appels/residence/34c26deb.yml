@@ -54,33 +54,38 @@ conditions_residence:
     pris_en_charge: false
     plafond: null
     devise: EUR
-  restitution: Projet de création artistique associant les élèves, développement et valorisation avec l'équipe pédagogique
+  restitution: Projet de création artistique associant les élèves, développement et
+    valorisation avec l'équipe pédagogique
 partenaires:
 - École Françoise d'Amboise
 _meta:
   extracted_confidence: 0.9
-  extracted_notes: Appel bien structuré et détaillé. Tous les critères essentiels explicitement mentionnés. Absence notable
-    de délai de réponse et suivi post-programme.
+  extracted_notes: Appel bien structuré et détaillé. Tous les critères essentiels
+    explicitement mentionnés. Absence notable de délai de réponse et suivi post-programme.
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-11-18T18:07:23+00:00'
   source_lang: fr
   detection_confidence: 0.8260869565217391
   detection_method: heuristic
   source_label: Alternatif-Art — appels à candidature (FR)
-  last_status_check: '2026-11-30'
+  last_status_check: '2026-12-07'
 analyse:
-  synthese: La Ville de Vannes propose une résidence de création artistique de un mois à l'école Françoise d'Amboise entre
-    février et juin 2027. Elle s'adresse aux artistes professionnels dans les disciplines visuelles, graphiques, photographiques,
-    numériques ou sonores. Les artistes reçoivent 3 500 € TTC couvrant honoraires, matériaux, déplacements, hébergement et
-    repas, bénéficient d'un atelier de 60 m² et doivent intégrer les élèves au processus créatif autour des thématiques de
-    langues, cultures et identités territoriales.
-  pour_qui: Artistes visuels professionnels ayant une expérience ou une appétence pour la pédagogie et prêts à co-créer avec
-    les enfants dans un contexte scolaire.
-  accroche: 'Résidence de création artistique de Ville de Vannes pour artistes confirmés, offre : 1 mois à Vannes (février-juin
-    2027) avec hébergement et bourse de 3500 EUR'
+  synthese: La Ville de Vannes propose une résidence de création artistique de un
+    mois à l'école Françoise d'Amboise entre février et juin 2027. Elle s'adresse
+    aux artistes professionnels dans les disciplines visuelles, graphiques, photographiques,
+    numériques ou sonores. Les artistes reçoivent 3 500 € TTC couvrant honoraires,
+    matériaux, déplacements, hébergement et repas, bénéficient d'un atelier de 60
+    m² et doivent intégrer les élèves au processus créatif autour des thématiques
+    de langues, cultures et identités territoriales.
+  pour_qui: Artistes visuels professionnels ayant une expérience ou une appétence
+    pour la pédagogie et prêts à co-créer avec les enfants dans un contexte scolaire.
+  accroche: 'Résidence de création artistique de Ville de Vannes pour artistes confirmés,
+    offre : 1 mois à Vannes (février-juin 2027) avec hébergement et bourse de 3500
+    EUR'
 a_savoir:
 - Budget global très limité (3 500 € TTC tout inclus pour ~1 mois)
-- Travail fortement orienté vers la médiation pédagogique avec 20 heures minimum obligatoires avec la classe
+- Travail fortement orienté vers la médiation pédagogique avec 20 heures minimum obligatoires
+  avec la classe
 - Calendrier imposé (février-juin 2027), pas de flexibilité sur les dates
 - Aucun financement complémentaire prévu au-delà des 3 500 €
 organisme_details:
@@ -101,51 +106,57 @@ criteres_programme:
   famille: conditions_materielles
 - id: atelier
   rempli: oui
-  justification: 'conditions_residence.atelier: Espace de travail fermé d''environ 60 m²'
+  justification: 'conditions_residence.atelier: Espace de travail fermé d''environ
+    60 m²'
   poids: 2
   famille: conditions_materielles
 - id: frais_pris_en_charge
   rempli: partiel
-  justification: 'voyage.pris_en_charge: false ; analyse synthese: 3 500 € TTC couvrant honoraires, matériaux, déplacements,
-    hébergement et repas'
+  justification: 'voyage.pris_en_charge: false ; analyse synthese: 3 500 € TTC couvrant
+    honoraires, matériaux, déplacements, hébergement et repas'
   poids: 2
   famille: conditions_materielles
 - id: ratio_dotation_cout_vie
   rempli: partiel
-  justification: 'a_savoir: Budget global très limité (3 500 € TTC tout inclus pour ~1 mois) = ~115 €/jour tous frais compris'
+  justification: 'a_savoir: Budget global très limité (3 500 € TTC tout inclus pour
+    ~1 mois) = ~115 €/jour tous frais compris'
   poids: 2
   famille: conditions_materielles
 - id: criteres_selection_publies
   rempli: partiel
-  justification: 'eligibilite: niveau_carriere confirmé·e, disciplines listées ; mais critères de jury non détaillés au-delà
-    de l''admissibilité'
+  justification: 'eligibilite: niveau_carriere confirmé·e, disciplines listées ; mais
+    critères de jury non détaillés au-delà de l''admissibilité'
   poids: 2
   famille: transparence_administrative
 - id: delai_reponse_annonce
   rempli: non
-  justification: 'candidature.date_limite: 2026-12-13 ; aucune mention de délai de notification des résultats'
+  justification: 'candidature.date_limite: 2026-12-13 ; aucune mention de délai de
+    notification des résultats'
   poids: 1
   famille: transparence_administrative
 - id: retour_individualise
   rempli: non
-  justification: Aucune mention de notification individuelle aux candidat·es non retenu·es dans la fiche
+  justification: Aucune mention de notification individuelle aux candidat·es non retenu·es
+    dans la fiche
   poids: 1
   famille: transparence_administrative
 - id: production_libre
   rempli: non
-  justification: 'a_savoir: Travail fortement orienté vers la médiation pédagogique avec 20 heures minimum obligatoires avec
-    la classe'
+  justification: 'a_savoir: Travail fortement orienté vers la médiation pédagogique
+    avec 20 heures minimum obligatoires avec la classe'
   poids: 2
   famille: qualite_temps
 - id: calendrier_flexible
   rempli: non
-  justification: 'a_savoir: Calendrier imposé (février-juin 2027), pas de flexibilité sur les dates'
+  justification: 'a_savoir: Calendrier imposé (février-juin 2027), pas de flexibilité
+    sur les dates'
   poids: 1
   famille: qualite_temps
 - id: visibilite_restitution
   rempli: non
-  justification: 'conditions_residence.restitution: Projet de création artistique associant les élèves [...] avec l''équipe
-    pédagogique ; aucune exposition ou visibilité externe documentée'
+  justification: 'conditions_residence.restitution: Projet de création artistique
+    associant les élèves [...] avec l''équipe pédagogique ; aucune exposition ou visibilité
+    externe documentée'
   poids: 2
   famille: debouche
 - id: suivi_apres_programme

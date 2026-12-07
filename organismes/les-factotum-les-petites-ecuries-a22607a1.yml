@@ -13,7 +13,12 @@ opportunites_liees:
 - uid: d271441c
   type: residence
   nom: Résidence de recherche et de création 2027 – Les Factotum et Les Petites Écuries à Nantes
-track_record: {}
+track_record:
+  residence:
+    editions:
+    - '2027'
+    fiabilite_cycle: 0.5
+    fenetre_annuelle: 2027-10-02 → 2028-01-30
 partenaires_mentionnes:
 - organisme_uid: les-factotum
   occurrences: 1
@@ -27,7 +32,7 @@ partenaires_mentionnes:
 pages_surveillees: []
 _meta:
   first_seen: '2026-11-18'
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-07'
   status: actif
   nouveaux_entrants: true
 ville: Nantes

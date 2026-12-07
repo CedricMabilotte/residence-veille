@@ -2,17 +2,8 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Residence//actitude.org//FR
 BEGIN:VEVENT
-UID:10daf613@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Résidence] Prisme
-DESCRIPTION:Résidence Prisme de la Cité internationale des arts pour artistes des arts visuels basés hors Île-de-France\, offre : 3 mois à Paris (3 sept. - 29 nov. 2027) avec hébergement et bourse de 2 000 € par mois.
-URL:https://residence.actitude.org/o/10daf613.html
-END:VEVENT
-BEGIN:VEVENT
 UID:23509e2e@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[Résidence] Résidence Tiny Spaces
@@ -21,7 +12,7 @@ URL:https://residence.actitude.org/o/23509e2e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:239df4ec@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:[Résidence] KIAR Textile India Residency [KIAR Résidence Textile Inde]
@@ -29,17 +20,8 @@ DESCRIPTION:Résidence textile de KIAR pour artistes et designers textiles\, off
 URL:https://residence.actitude.org/o/239df4ec.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2d5ff03c@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Résidence] Spring Pops - April in Tennessee [Spring Pops - Avril au Tennessee]
-DESCRIPTION:Résidence de Sarasvati Creative Space pour artistes\, offre : 8 semaines en avril 2027 en Tennessee avec hébergement.
-URL:https://residence.actitude.org/o/2d5ff03c.html
-END:VEVENT
-BEGIN:VEVENT
 UID:34c26deb@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[Résidence] Résidence de création artistique 2027 « Si nos murs pouvaient parler »
@@ -47,17 +29,8 @@ DESCRIPTION:Résidence de création artistique de Ville de Vannes pour artistes 
 URL:https://residence.actitude.org/o/34c26deb.html
 END:VEVENT
 BEGIN:VEVENT
-UID:4595463f@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Résidence] Casa Ceiba: 2027 Winter/Spring Interest Form [Casa Ceiba : Formulaire d'Intérêt Hiver/Printemps 2027]
-DESCRIPTION:Résidence de Ceiba Futures pour artistes autochtones\, noirs\, centraméricains et en diaspora\, offre : 4 semaines à Santiago Atitlán\, Guatemala avec hébergement et repas inclus.
-URL:https://residence.actitude.org/o/4595463f.html
-END:VEVENT
-BEGIN:VEVENT
 UID:66247f3d@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[Résidence] IN SITU Platform Programme 3rd call [3e appel à candidatures du programme IN SITU Platform]
@@ -65,17 +38,8 @@ DESCRIPTION:Programme IN SITU Platform de l'Asia-Europe Foundation (ASEF) pour a
 URL:https://residence.actitude.org/o/66247f3d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:671c5331@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Résidence] Résidences DARKOUM 2027 au Maroc
-DESCRIPTION:Résidence de l'Institut français du Maroc pour artistes confirmés (France/Maroc/Afrique francophone)\, offre : 1 mois à Rabat 2027\, hébergement\, 1000 EUR\, voyage 400 EUR
-URL:https://residence.actitude.org/o/671c5331.html
-END:VEVENT
-BEGIN:VEVENT
 UID:710d4dae@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[Résidence] Résidence Elles & Cité 2027
@@ -83,26 +47,8 @@ DESCRIPTION:Résidence de Cité internationale des arts pour femmes photographes
 URL:https://residence.actitude.org/o/710d4dae.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7c45ed7c@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Résidence] Print Residency - Winter & Spring - Barcelona 2027 - La maldita Estampa. [Résidence d'estampe - Hiver et Printemps - Barcelone 2027 - La maldita Estampa]
-DESCRIPTION:Résidence d'estampe de La Maldita Estampa pour artistes en estampe et techniques graphiques\, offre : 8 semaines à Barcelona\, atelier\, participation à présentations et expositions.
-URL:https://residence.actitude.org/o/7c45ed7c.html
-END:VEVENT
-BEGIN:VEVENT
-UID:85649e51@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Résidence] La Porte Peinte: Open Call for July 2027 [La Porte Peinte: Appel à candidatures pour juillet 2027]
-DESCRIPTION:Résidence de La Porte Peinte Centre pour les Arts pour tous artistes\, offre : 26 semaines à Noyers sur Serein (juillet 2027) avec hébergement et studio privé.
-URL:https://residence.actitude.org/o/85649e51.html
-END:VEVENT
-BEGIN:VEVENT
 UID:9dfe385b@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[Résidence] Elles & Cité
@@ -110,17 +56,8 @@ DESCRIPTION:Résidence de Cité internationale des arts pour photographes femmes
 URL:https://residence.actitude.org/o/9dfe385b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:b42481f7@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Résidence] Commande de création contemporaine 2027 – Art & Design au Château de Bonaban
-DESCRIPTION:Commande de création du Château de Bonaban pour artistes plasticiens et designers confirmés\, offre : 30 000 € forfait\, intégration au parc de La Gouesnière (Bretagne)\, livraison 30 avril 2027.
-URL:https://residence.actitude.org/o/b42481f7.html
-END:VEVENT
-BEGIN:VEVENT
 UID:b773b6c1@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[Résidence] Prix Occitanie – Médicis 2027 (Résidence Médicis arts plastiques Occitanie)
@@ -129,7 +66,7 @@ URL:https://residence.actitude.org/o/b773b6c1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:bac8ec7d@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[Résidence] Création artistique participative dans l'espace public 2027 – Ville de Questembert
@@ -138,7 +75,7 @@ URL:https://residence.actitude.org/o/bac8ec7d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:d07f84d5@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[Résidence] Make Eindhoven Residency 2027 [Résidence Make Eindhoven 2027]
@@ -146,17 +83,8 @@ DESCRIPTION:Résidence de Make Eindhoven pour artistes de nationalité espagnole
 URL:https://residence.actitude.org/o/d07f84d5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:d271441c@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:[Résidence] Résidence de recherche et de création 2027 – Les Factotum et Les Petites Écuries à Nantes
-DESCRIPTION:Résidence de recherche et de création de Les Factotum - Les Petites Écuries pour artistes plasticien·nes\, offre : 4 semaines (mai-juillet 2027) à Nantes\, hébergement\, atelier 20 m²\, bourse de 2 500 €\, exposition.
-URL:https://residence.actitude.org/o/d271441c.html
-END:VEVENT
-BEGIN:VEVENT
 UID:d6cc1040@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[Résidence] Espacio Workshop More information [Atelier Espacio Plus d'informations]
@@ -165,7 +93,7 @@ URL:https://residence.actitude.org/o/d6cc1040.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dca1c773@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[Résidence] China | Swatch Art Peace Hotel artist residency [Chine | Résidence d'artiste Swatch Art Peace Hotel]
@@ -173,26 +101,8 @@ DESCRIPTION:Résidence de Swatch Art Peace Hotel pour artistes\, offre : 3 à 6 
 URL:https://residence.actitude.org/o/dca1c773.html
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b0d67f@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Résidence] Commande artistique 2027 – Création de deux sculptures pérennes à Maurepas
-DESCRIPTION:Commande artistique de Seqens - Groupe Action Logement pour artistes plasticiens ou sculpteurs\, offre : deux sculptures pérennes à Maurepas (Yvelines)\, dotation 59 000 €.
-URL:https://residence.actitude.org/o/e2b0d67f.html
-END:VEVENT
-BEGIN:VEVENT
-UID:4045db43@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:[Bourse] Japan Foundation grants [Subventions de la Fondation du Japon]
-DESCRIPTION:Subventions de la Fondation du Japon pour artistes et organisations internationaux (arts de la scène\, visuels\, traduction\, échanges culturels)\, offre : financement.
-URL:https://residence.actitude.org/o/4045db43.html
-END:VEVENT
-BEGIN:VEVENT
 UID:94804ece@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[Bourse] View More [Un point à la fois : Raconter des histoires, archiver les histoires et entrelacer les récits de résistance et de rébellion à travers l'art de la broderie et l'artisanat 
@@ -201,7 +111,7 @@ URL:https://residence.actitude.org/o/94804ece.html
 END:VEVENT
 BEGIN:VEVENT
 UID:3daba854@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[Prix] Cove Park Awarded Residencies 2027 & 2028 [Résidences Attribuées à Cove Park 2027 & 2028]
@@ -209,17 +119,8 @@ DESCRIPTION:Résidences de Cove Park pour artistes\, offre : 2 semaines à 3 moi
 URL:https://residence.actitude.org/o/3daba854.html
 END:VEVENT
 BEGIN:VEVENT
-UID:57868eb1@residence.actitude.org
-DTSTAMP:20261204T214007Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[Prix] Commande artistique 2027 – Création d'une œuvre pour deux résidences du Science Park EPOPEA à Caen
-DESCRIPTION:Commande artistique de La Caennaise pour artistes visuels\, offre : réalisation d'œuvre à Caen avec 10 500 € pour le lauréat et 1 000 € pour trois présélectionnés.
-URL:https://residence.actitude.org/o/57868eb1.html
-END:VEVENT
-BEGIN:VEVENT
 UID:95c03a7f@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[Prix] International Visual Arts Prize IDEA — Vila d'Amer (1re édition) [Prix International des Arts Visuels IDEA — Vila d'Amer (1re édition)]
@@ -228,7 +129,7 @@ URL:https://residence.actitude.org/o/95c03a7f.html
 END:VEVENT
 BEGIN:VEVENT
 UID:f7e1688b@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[Prix] Prix Utrillo 2027 - Exposition collective « Mémoire(s) et territoire »
@@ -237,7 +138,7 @@ URL:https://residence.actitude.org/o/f7e1688b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:42063e77@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:[Appel à exposition] Call for Applications: International Triennial of Textile Arts 2027 Cultural Foundation for the Textile Arts, Budapest, HU Deadline: 08.02.2027 competitions [Appel à candidatures :
@@ -246,7 +147,7 @@ URL:https://residence.actitude.org/o/42063e77.html
 END:VEVENT
 BEGIN:VEVENT
 UID:626815e6@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[Appel à exposition] Sentier d'art 2027 - Création d'œuvres temporaires à Brionne, Livet-sur-Authou et au Bec-Hellouin
@@ -255,7 +156,7 @@ URL:https://residence.actitude.org/o/626815e6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:b6a5485d@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:[Appel à exposition] International Textile and Fibre Art Exhibition « Scythia » (micro-textile et fibre) [Exposition internationale d'art textile et de fibres « Scythia » (micro-textile et fibre)]
@@ -264,7 +165,7 @@ URL:https://residence.actitude.org/o/b6a5485d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:de475b08@residence.actitude.org
-DTSTAMP:20261204T214007Z
+DTSTAMP:20261207T183537Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:[Appel à exposition] Appel aux artistes de la relève — exposition « Mécaniques » (BILP 2027) [Appel aux artistes de la relève — exposition « Mécaniques » (BILP 2027)]

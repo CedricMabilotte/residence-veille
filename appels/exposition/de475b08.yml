@@ -11,8 +11,8 @@ opportunite:
     ville: Deschambault-Grondines
     pays: Canada
   nom_fr: Appel aux artistes de la relève — exposition « Mécaniques » (BILP 2027)
-  affichage_titre: Appel aux artistes de la relève — exposition « Mécaniques » (BILP 2027) [Appel aux artistes de la relève
-    — exposition « Mécaniques » (BILP 2027)]
+  affichage_titre: Appel aux artistes de la relève — exposition « Mécaniques » (BILP
+    2027) [Appel aux artistes de la relève — exposition « Mécaniques » (BILP 2027)]
 candidature:
   date_limite: '2027-03-31'
   langue_dossier: null
@@ -48,28 +48,33 @@ conditions_exposition:
 partenaires: []
 _meta:
   extracted_confidence: 0.8
-  extracted_notes: 'Information synthétique : certains détails absents (dates exposition, modalités candidature en ligne,
-    critères jury).'
+  extracted_notes: 'Information synthétique : certains détails absents (dates exposition,
+    modalités candidature en ligne, critères jury).'
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-11-18T20:19:28+00:00'
   source_lang: es
-  resume_fr: 'Appel à candidatures pour la Biennale internationale du lin de Portneuf (BILP 2027), exposition « Mécaniques
-    » à Deschambault-Grondines, Québec. Date limite : 31 mars 2027. Artistes ayant cinq années de pratique ou moins, incluant
-    les étudiants. Les œuvres doivent contenir au moins 50 % de lin, avec dimensions de 40 × 40 cm (format 2D) ou 50 × 50
-    × 50 cm (format 3D). Livraison à charge de l''artiste, retour assuré par la BILP, cachet d''exposition de 450 $.'
+  resume_fr: 'Appel à candidatures pour la Biennale internationale du lin de Portneuf
+    (BILP 2027), exposition « Mécaniques » à Deschambault-Grondines, Québec. Date
+    limite : 31 mars 2027. Artistes ayant cinq années de pratique ou moins, incluant
+    les étudiants. Les œuvres doivent contenir au moins 50 % de lin, avec dimensions
+    de 40 × 40 cm (format 2D) ou 50 × 50 × 50 cm (format 3D). Livraison à charge de
+    l''artiste, retour assuré par la BILP, cachet d''exposition de 450 $.'
   detection_confidence: 0.95
   detection_method: heuristic
   source_label: Semences manuelles (discovery/seeds.yml)
-  last_status_check: '2026-11-30'
+  last_status_check: '2026-12-07'
 analyse:
-  synthese: 'La Biennale internationale du lin de Portneuf (BILP) propose une exposition collective « Mécaniques » pour artistes
-    de la relève (5 ans de pratique maximum). Les œuvres doivent contenir au moins 50 % de lin et respecter les minima dimensionnels
-    : 40 × 40 cm (2D) ou 50 × 50 × 50 cm (3D). Un cachet d''exposition de 450 $ CAD est versé. Pas de frais d''inscription.
-    La BILP assure le retour des œuvres ; la livraison reste aux frais de l''artiste. Deadline : 31 mars 2027.'
-  pour_qui: Artistes émergents (formation ou début de carrière, jusqu'à 5 ans de pratique inclus) travaillant le lin comme
-    matériau principal ou significatif.
-  accroche: 'Exposition de Biennale internationale du lin de Portneuf pour artistes de la relève (5 ans de pratique max.),
-    offre : 450 $ CAD à Deschambault-Grondines, Canada'
+  synthese: 'La Biennale internationale du lin de Portneuf (BILP) propose une exposition
+    collective « Mécaniques » pour artistes de la relève (5 ans de pratique maximum).
+    Les œuvres doivent contenir au moins 50 % de lin et respecter les minima dimensionnels
+    : 40 × 40 cm (2D) ou 50 × 50 × 50 cm (3D). Un cachet d''exposition de 450 $ CAD
+    est versé. Pas de frais d''inscription. La BILP assure le retour des œuvres ;
+    la livraison reste aux frais de l''artiste. Deadline : 31 mars 2027.'
+  pour_qui: Artistes émergents (formation ou début de carrière, jusqu'à 5 ans de pratique
+    inclus) travaillant le lin comme matériau principal ou significatif.
+  accroche: 'Exposition de Biennale internationale du lin de Portneuf pour artistes
+    de la relève (5 ans de pratique max.), offre : 450 $ CAD à Deschambault-Grondines,
+    Canada'
 a_savoir:
 - 'Frais de livraison à charge de l''artiste (asymétrie : retour payé par BILP)'
 - Cachet modeste (450 $ CAD) pour une exposition
@@ -99,14 +104,14 @@ criteres_programme:
   famille: conditions_materielles
 - id: frais_pris_en_charge
   rempli: partiel
-  justification: 'prise_en_charge: ''transport.pris_en_charge: true, details: Retour assuré par la BILP ; livraison à charge
-    de l''artiste'', production: false'
+  justification: 'prise_en_charge: ''transport.pris_en_charge: true, details: Retour
+    assuré par la BILP ; livraison à charge de l''artiste'', production: false'
   poids: 2
   famille: conditions_materielles
 - id: ratio_dotation_cout_vie
   rempli: inconnu
-  justification: 'a_savoir: ''Cachet modeste (450 $ CAD) pour une exposition'' — coût de la vie local non fourni, durée de
-    présence non précisée'
+  justification: 'a_savoir: ''Cachet modeste (450 $ CAD) pour une exposition'' — coût
+    de la vie local non fourni, durée de présence non précisée'
   poids: 2
   famille: conditions_materielles
 - id: criteres_selection_publies
@@ -126,8 +131,8 @@ criteres_programme:
   famille: transparence_administrative
 - id: visibilite_restitution
   rempli: partiel
-  justification: 'organisme: ''Biennale internationale du lin de Portneuf'', a_savoir: ''Visibilité et rayonnement de la restitution
-    non détaillés'''
+  justification: 'organisme: ''Biennale internationale du lin de Portneuf'', a_savoir:
+    ''Visibilité et rayonnement de la restitution non détaillés'''
   poids: 2
   famille: debouche
 - id: suivi_apres_programme

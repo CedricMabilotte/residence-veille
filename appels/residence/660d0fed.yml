@@ -65,15 +65,16 @@ partenaires:
 - Institut français du Japon
 _meta:
   extracted_confidence: 0.65
-  extracted_notes: Page de présentation avec informations sur structure et lauréats, mais manque données sur processus de
-    candidature, conditions financières et matérielles, date limite.
+  extracted_notes: Page de présentation avec informations sur structure et lauréats,
+    mais manque données sur processus de candidature, conditions financières et matérielles,
+    date limite.
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-08-06T09:29:10+00:00'
   source_lang: fr
   detection_confidence: 0.98
   detection_method: claude
   source_label: Institut français — résidences internationales
-  last_status_check: '2026-11-30'
+  last_status_check: '2026-12-07'
   recherche_dates:
     at: '2026-11-18'
     by: agents de recherche (9 agents, 2 vagues)
@@ -81,25 +82,33 @@ _meta:
     confiance: 0.85
     preuve:
       url: https://villakujoyama.jp/programme-de-residence/
-      citation: Le prochain appel à candidatures pour les résidences en 2028 sera ouvert en 2027.
-    notes: L'appel pour les résidences 2027 est clos (lauréats 2027 annoncés le 18/09/2026 sur institutfrancais.com). Le site
-      de la Villa annonce que l'appel pour les résidences 2028 ouvrira en 2027, sans mois précis ; les éditions précédentes
-      ouvraient mi-janvier et fermaient mi/fin février (ex. 17 janvier – 19 février 2024 pour 2025, sur IFprog). Candidature
-      via la plateforme IFprog (ifprog.emundus.fr) ; l'URL exacte de la campagne 2028 n'existe pas encore.
+      citation: Le prochain appel à candidatures pour les résidences en 2028 sera
+        ouvert en 2027.
+    notes: L'appel pour les résidences 2027 est clos (lauréats 2027 annoncés le 18/09/2026
+      sur institutfrancais.com). Le site de la Villa annonce que l'appel pour les
+      résidences 2028 ouvrira en 2027, sans mois précis ; les éditions précédentes
+      ouvraient mi-janvier et fermaient mi/fin février (ex. 17 janvier – 19 février
+      2024 pour 2025, sur IFprog). Candidature via la plateforme IFprog (ifprog.emundus.fr)
+      ; l'URL exacte de la campagne 2028 n'existe pas encore.
 analyse:
-  synthese: La Villa Kujoyama est une résidence artistique française pluridisciplinaire implantée à Kyoto, Japon, accueillant
-    environ 15 lauréats par an pour des séjours de 4 à 6 mois. Elle s'adresse à des artistes, créateurs et scientifiques confirmés
-    porteurs de projets de recherche originaux en lien avec les enjeux du territoire. Les résidents bénéficient d'un appui
-    de l'équipe de la Villa et d'accès au réseau français au Japon constitué de 5 antennes de l'Institut français, 4 Alliances
+  synthese: La Villa Kujoyama est une résidence artistique française pluridisciplinaire
+    implantée à Kyoto, Japon, accueillant environ 15 lauréats par an pour des séjours
+    de 4 à 6 mois. Elle s'adresse à des artistes, créateurs et scientifiques confirmés
+    porteurs de projets de recherche originaux en lien avec les enjeux du territoire.
+    Les résidents bénéficient d'un appui de l'équipe de la Villa et d'accès au réseau
+    français au Japon constitué de 5 antennes de l'Institut français, 4 Alliances
     françaises, et d'un institut de recherche.
-  pour_qui: Artistes, créateurs et créatrices confirmés, scientifiques en binôme ou duo franco-japonais avec des artistes,
-    portant des projets de recherche singuliers nécessitant une immersion au Japon.
-  accroche: 'Résidence de l''Institut français pour artistes confirmés, offre : 4 à 6 mois à Kyoto, Japon.'
+  pour_qui: Artistes, créateurs et créatrices confirmés, scientifiques en binôme ou
+    duo franco-japonais avec des artistes, portant des projets de recherche singuliers
+    nécessitant une immersion au Japon.
+  accroche: 'Résidence de l''Institut français pour artistes confirmés, offre : 4
+    à 6 mois à Kyoto, Japon.'
 a_savoir:
 - Pas de date limite de candidature mentionnée sur cette page
 - Pas de rémunération, dotation ou per diem mentionné
 - Pas de frais de candidature mentionnés
-- Pas de détails sur conditions matérielles (hébergement, allocations, équipements fournis)
+- Pas de détails sur conditions matérielles (hébergement, allocations, équipements
+  fournis)
 - Page présente les résultats de sélections (2026, 2027) plutôt qu'un appel ouvert
 organisme_details:
   site_web: null
@@ -109,18 +118,20 @@ organisme_details:
 criteres_programme:
 - id: retribution
   rempli: non
-  justification: 'remuneration: null; a_savoir: ''Pas de rémunération, dotation ou per diem mentionné'''
+  justification: 'remuneration: null; a_savoir: ''Pas de rémunération, dotation ou
+    per diem mentionné'''
   poids: 3
   famille: conditions_materielles
 - id: hebergement
   rempli: inconnu
-  justification: 'hebergement: null (fiche: résidence artistique, mais logement non explicité)'
+  justification: 'hebergement: null (fiche: résidence artistique, mais logement non
+    explicité)'
   poids: 2
   famille: conditions_materielles
 - id: atelier
   rempli: inconnu
-  justification: 'atelier: null; a_savoir: ''Pas de détails sur conditions matérielles (hébergement, allocations, équipements
-    fournis)'''
+  justification: 'atelier: null; a_savoir: ''Pas de détails sur conditions matérielles
+    (hébergement, allocations, équipements fournis)'''
   poids: 2
   famille: conditions_materielles
 - id: frais_pris_en_charge
@@ -130,45 +141,52 @@ criteres_programme:
   famille: conditions_materielles
 - id: ratio_dotation_cout_vie
   rempli: non
-  justification: 'remuneration: null + lieu: Kyoto (coût de la vie élevé) → évaluation impossible, aucune dotation'
+  justification: 'remuneration: null + lieu: Kyoto (coût de la vie élevé) → évaluation
+    impossible, aucune dotation'
   poids: 2
   famille: conditions_materielles
 - id: criteres_selection_publies
   rempli: partiel
-  justification: 'disciplines: [liste complète] + niveau_carriere: ''confirmé·e'' ; mais a_savoir: ''critères précis de sélection
-    appliqués ne sont pas énoncés explicitement'''
+  justification: 'disciplines: [liste complète] + niveau_carriere: ''confirmé·e''
+    ; mais a_savoir: ''critères précis de sélection appliqués ne sont pas énoncés
+    explicitement'''
   poids: 2
   famille: transparence_administrative
 - id: delai_reponse_annonce
   rempli: non
-  justification: 'date_limite: null; a_savoir: ''Pas de date limite de candidature mentionnée sur cette page'''
+  justification: 'date_limite: null; a_savoir: ''Pas de date limite de candidature
+    mentionnée sur cette page'''
   poids: 1
   famille: transparence_administrative
 - id: retour_individualise
   rempli: non
-  justification: Aucune mention de notification aux candidats non retenus dans la fiche
+  justification: Aucune mention de notification aux candidats non retenus dans la
+    fiche
   poids: 1
   famille: transparence_administrative
 - id: production_libre
   rempli: oui
-  justification: 'pour_qui: ''projets de recherche singuliers nécessitant une immersion'' ; synthese: pas d''obligations de
-    médiation ou d''ateliers publics énumérées'
+  justification: 'pour_qui: ''projets de recherche singuliers nécessitant une immersion''
+    ; synthese: pas d''obligations de médiation ou d''ateliers publics énumérées'
   poids: 2
   famille: qualite_temps
 - id: calendrier_flexible
   rempli: partiel
-  justification: 'duree.dates: ''4 à 6 mois'' (plage suggère flexibilité, mais dates précises non clarifiées comme négociables)'
+  justification: 'duree.dates: ''4 à 6 mois'' (plage suggère flexibilité, mais dates
+    précises non clarifiées comme négociables)'
   poids: 1
   famille: qualite_temps
 - id: visibilite_restitution
   rempli: inconnu
-  justification: 'restitution: null; a_savoir: ''Pas de détails sur conditions matérielles [ou visibilité de la restitution]'''
+  justification: 'restitution: null; a_savoir: ''Pas de détails sur conditions matérielles
+    [ou visibilité de la restitution]'''
   poids: 2
   famille: debouche
 - id: suivi_apres_programme
   rempli: partiel
-  justification: 'synthese: ''bénéficient d''un appui de l''équipe de la Villa et d''accès au réseau français au Japon'' ;
-    mais pas de programme alumni explicite documenté'
+  justification: 'synthese: ''bénéficient d''un appui de l''équipe de la Villa et
+    d''accès au réseau français au Japon'' ; mais pas de programme alumni explicite
+    documenté'
   poids: 1
   famille: debouche
 _interne_affinite:

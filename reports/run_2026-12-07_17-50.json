@@ -1,0 +1,3054 @@
+{
+  "started_at": "2026-12-07T17:50:53.196645+00:00",
+  "ended_at": "2026-12-07T18:07:59.242941+00:00",
+  "duration_sec": 1026.046296,
+  "dry_run": false,
+  "claude_session_limit_hit": false,
+  "n_sources": 82,
+  "n_items_total": 426,
+  "n_promoted_total": 0,
+  "n_new_items": 151,
+  "n_seen_skipped": 275,
+  "budget_minutes": 60,
+  "budget_hit": false,
+  "sources_not_reached": [],
+  "sources_stats": [
+    {
+      "label": "TransArtists — Open calls (EN)",
+      "items": 4,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Res Artis — Open calls (EN)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "On-the-Move — Funding (EN/FR/ES)",
+      "items": 15,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "e-flux — Announcements (EN)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "CNAP — soutien à la création",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "CNAP — flux RSS appels à projet (tous types)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "CNAP — annonces filtrées « Résidence d'artiste »",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Fondation des Artistes",
+      "items": 10,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Institut français — résidences internationales",
+      "items": 15,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Salon de Montrouge — accueil",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Cité internationale des arts — appels à candidature ouverts",
+      "items": 2,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Pollen — résidence (Monflanquin)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Rurart — centre d'art / programmation",
+      "items": 16,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Hangar Barcelona — convocatòries",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "MATADERO Madrid — convocatorias",
+      "items": 8,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Curator Space — opportunities (EN)",
+      "items": 20,
+      "new_items": 12,
+      "promoted": 0
+    },
+    {
+      "label": "Casa de Velázquez — Académie de France à Madrid",
+      "items": 20,
+      "new_items": 11,
+      "promoted": 0
+    },
+    {
+      "label": "ADAGP — actualités (appels, bourses, prix)",
+      "items": 12,
+      "new_items": 4,
+      "promoted": 0
+    },
+    {
+      "label": "Documents d'Artistes PACA",
+      "items": 11,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "FRAC Île-de-France",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Villa Albertine — appels résidences (USA)",
+      "items": 12,
+      "new_items": 3,
+      "promoted": 0
+    },
+    {
+      "label": "Moly-Sabata — résidence (Sablons)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "TransArtists — Open Calls (blog, EN)",
+      "items": 4,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "O Castro Art Village — résidences (Galice, ES)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC Nouvelle-Aquitaine — arts plastiques (AIC/AIA)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Ministère de la Culture — catalogue des appels à projets (national)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Réseau d.c.a — association des centres d'art contemporain",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Devenir.art — appels à candidature (agrégateur FR)",
+      "items": 15,
+      "new_items": 8,
+      "promoted": 0
+    },
+    {
+      "label": "Triangle France — Astérides (Marseille)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Fondation Camargo (Cassis)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "LAINAMAC — résidences laine (Felletin)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "La Métive — résidence pluridisciplinaire (Moutier-d'Ahun)",
+      "items": 8,
+      "new_items": 6,
+      "promoted": 0
+    },
+    {
+      "label": "MAGCP (Cajarc) — résidence en milieu agricole",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Réseau Astre — appels Nouvelle-Aquitaine (agrégateur régional)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Projet COAL — Prix Art & Environnement",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Fiber Art Fever — agrégateur d'appels textile/fibre",
+      "items": 12,
+      "new_items": 1,
+      "promoted": 0
+    },
+    {
+      "label": "Proyecto'ACE — résidences de production (Buenos Aires)",
+      "items": 5,
+      "new_items": 2,
+      "promoted": 0
+    },
+    {
+      "label": "La Wayaka Current — résidence Atacama (Chili)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Alternatif-Art — appels à candidature (FR)",
+      "items": 20,
+      "new_items": 6,
+      "promoted": 0
+    },
+    {
+      "label": "CIPAC — annonces d'appels (réseau pro art contemporain FR)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Réseau DDA — Documents d'Artistes (national, calls)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Artist Communities Alliance — Open Calls (international)",
+      "items": 20,
+      "new_items": 20,
+      "promoted": 0
+    },
+    {
+      "label": "Residency Unlimited — Open Calls (international)",
+      "items": 8,
+      "new_items": 2,
+      "promoted": 0
+    },
+    {
+      "label": "Textile Art Insider — appels textile (digest international)",
+      "items": 5,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Artenda — agrégateur international (filtrable par pays)",
+      "items": 12,
+      "new_items": 2,
+      "promoted": 0
+    },
+    {
+      "label": "Contemporanéités de l'art — appels et auteurs (FR)",
+      "items": 15,
+      "new_items": 15,
+      "promoted": 0
+    },
+    {
+      "label": "La Maison des Artistes — petites annonces (appels FR)",
+      "items": 20,
+      "new_items": 3,
+      "promoted": 0
+    },
+    {
+      "label": "Recursos Culturales [rebond K]",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Artquest [rebond K]",
+      "items": 15,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "mesh (themesh.art) [rebond K]",
+      "items": 20,
+      "new_items": 20,
+      "promoted": 0
+    },
+    {
+      "label": "culture360 [rebond K]",
+      "items": 15,
+      "new_items": 14,
+      "promoted": 0
+    },
+    {
+      "label": "Textile Society of America – Opportunities [rebond K]",
+      "items": 12,
+      "new_items": 6,
+      "promoted": 0
+    },
+    {
+      "label": "Villa Médicis [rebond K]",
+      "items": 15,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "European Textile Network (ETN) [rebond K]",
+      "items": 20,
+      "new_items": 3,
+      "promoted": 0
+    },
+    {
+      "label": "Biennial Foundation [rebond K]",
+      "items": 10,
+      "new_items": 10,
+      "promoted": 0
+    },
+    {
+      "label": "HIAP [rebond K]",
+      "items": 20,
+      "new_items": 3,
+      "promoted": 0
+    }
+  ],
+  "logs": [
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/available-temporary-studio-space-doncaster/6025",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/means--future-tripping/11303",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-unravel/11346",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/all-woman--international-group-exhibition/11375",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-nihr-psrc--newcastle-in-july--at-the-xl-gallery-in-newcastle-university/11283",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/a-matter-of-scale/11341",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-roads--bridges-a-curated-photography-exhibition/11321",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-for-artists--rd-community-art-exhibition/11366",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/postcards-exhibition---open-call/11313",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/pages-artists-book-fair/11203",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-for-artists/10776",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/profiles/distantanimals",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": false,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/fronteras-de-la-traduccion",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/el-museo-y-la-representacion-de-las-minorias-sociales",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/journee-detude-argos",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/la-carta-del-usurpador",
+      "status": "skipped",
+      "reason": "empty_body"
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/reinventer-velazquez",
+      "status": "skipped",
+      "reason": "empty_body"
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/appel-a-candidatures-pour-les-jja-2027-memorias-en-plural",
+      "status": "skipped",
+      "reason": "empty_body"
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/appel-laine-et-creation-2027",
+      "status": "skipped",
+      "reason": "empty_body"
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/dispositif-damorcage-de-projets-europeens-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6666666666666666,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6666666666666666,
+          "bourse": 0.0,
+          "prix": 0.3333333333333333,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/attribution-bourses-scientifiques-2027",
+      "status": "skipped",
+      "reason": "empty_body"
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/presentation-saison-artistique-2026-2027-dossier-de-presentation",
+      "status": "skipped",
+      "reason": "empty_body"
+    },
+    {
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/appel-ami-2027",
+      "status": "skipped",
+      "reason": "empty_body"
+    },
+    {
+      "url": "https://www.adagp.fr/fr/actualites/ppl-fraudes-artistiques-ladagp-salue-ladoption-du-texte-lassemblee-et-appelle-les",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5,
+          "bourse": 0.5,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.adagp.fr/fr/actualites/appel-candidature-residence-de-recherche-et-de-production-laine-et-creation-0",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6296296296296297,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6296296296296297,
+          "bourse": 0.18518518518518517,
+          "prix": 0.18518518518518517,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.adagp.fr/fr/actualites/decembre-les-revenus-artistiques",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "prix",
+        "confidence": 0.45454545454545453,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.2727272727272727,
+          "bourse": 0.2727272727272727,
+          "prix": 0.45454545454545453,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.adagp.fr/fr/actualites/lutte-contre-les-faux-ladagp-appelle-les-deputes-soutenir-la-ppl-fraudes-artistiques-en",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "bourse",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée. | garde-fou candidature ouverte : confidence 0.60→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.4,
+          "bourse": 0.6,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://villa-albertine.org/va/fr/professionals/immersive-media-arts-in-the-united-states-un-guide-pour-naviguer-dans-lecosysteme-americain",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5,
+          "bourse": 0.0,
+          "prix": 0.5,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://villa-albertine.org/va/fr/professionals/programme-dimmersion-et-lexposition-oui-design-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "prix",
+        "confidence": 0.5294117647058824,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.5294117647058824,
+          "exposition": 0.47058823529411764
+        },
+        "open_call_signal": {
+          "score": 0.77,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://villa-albertine.org/va/fr/professionals/presentation-des-residences-2028-de-villa-albertine",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/exposition-same-same-_-and-different-ou-comment-relier-des-lieux-sans-les-traverser-meme-meme-_-et-differente",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=1)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/leonor-fini-regarde-on-dirait-des-humains",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/association-ceramique-la-borne-2",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/territoire-exutoire-%c2%b7-thibault-brunet",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.78, marge 0.56). | garde-fou candidature ouverte : confidence 0.78→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.2222222222222222,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.7777777777777778
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/rencontre-avec-yves-marchand-et-romain-meffre",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/merry-fluxus-visite-atelier-en-famille",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/merry-fluxus-micro-visite",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://devenir.art/agenda/evenement/vernissage-lile-o-zone-muemosa",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.2,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.20 (signal=0.00, verbe=False, rétro_hits=3)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 3
+        }
+      }
+    },
+    {
+      "url": "https://lametive.fr/events/marche-dhiver-de-la-metive",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (0.71, marge 0.57). | garde-fou candidature ouverte : confidence 0.71→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.7142857142857143,
+          "bourse": 0.0,
+          "prix": 0.14285714285714285,
+          "exposition": 0.14285714285714285
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://lametive.fr/events/sortie-de-residence-de-rene-e-et-nedjma-benchaib-le-coeur",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (0.82, marge 0.73). | garde-fou candidature ouverte : confidence 0.82→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.8181818181818182,
+          "bourse": 0.0,
+          "prix": 0.09090909090909091,
+          "exposition": 0.09090909090909091
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://lametive.fr/project/meryem-alqamar-ecriture",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée. | garde-fou candidature ouverte : confidence 0.62→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.6153846153846154,
+          "bourse": 0.0,
+          "prix": 0.3076923076923077,
+          "exposition": 0.07692307692307693
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://lametive.fr/project/nedjma-benchaib-le-coeur-et-rene-e-chant-musique-et-dessin-en-live",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (0.89, marge 0.78). | garde-fou candidature ouverte : confidence 0.89→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.8888888888888888,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.1111111111111111
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://lametive.fr/project/marine-lombard-poesie",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (0.89, marge 0.78). | garde-fou candidature ouverte : confidence 0.89→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.8888888888888888,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.1111111111111111
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://lametive.fr/project/stellaecho-creations-musique",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (0.92, marge 0.85). | garde-fou candidature ouverte : confidence 0.92→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.9230769230769231,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.07692307692307693
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.fiberartfever.com/en/news/evenement/10-2",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.proyectoace.org/en/residencies/micro-residencies",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.proyectoace.org/en/available-dates",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/workshop-2027-exploration-artistique-du-verre-et-de-la-lumiere-avec-pauline-kuntz-dans-loise",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/residence-de-creation-2027-pour-illustrateurs-de-litterature-jeunesse-a-digne-les-bains",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/commande-artistique-pour-la-realisation-dune-fresque-murale-au-campus-brabois-sante-de-nancy",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/laine-et-creation-2027-residence-de-recherche-et-de-production-artistique-a-madrid",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/les-ulis-2027-2077-commande-artistique-pour-une-oeuvre-perenne-dans-lespace-public",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5,
+          "bourse": 0.0,
+          "prix": 0.5,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": false,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/residence-mission-photographique-2027-a-amiens-transformation-urbaine-et-sociale-du-quartier-pierre-rollin",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/2027-open-studio-residency-call-applications",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6486486486486487,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6486486486486487,
+          "bourse": 0.32432432432432434,
+          "prix": 0.0,
+          "exposition": 0.02702702702702703
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/2027-open-studio-residency-studio-technician",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6285714285714286,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6285714285714286,
+          "bourse": 0.34285714285714286,
+          "prix": 0.0,
+          "exposition": 0.02857142857142857
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/choral-art-festival-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5555555555555556,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5555555555555556,
+          "bourse": 0.4444444444444444,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/aviario-studio-slab-building-residency",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.625,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.625,
+          "bourse": 0.35,
+          "prix": 0.0,
+          "exposition": 0.025
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/buinho-portugal-air-call-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6410256410256411,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6410256410256411,
+          "bourse": 0.3076923076923077,
+          "prix": 0.0,
+          "exposition": 0.05128205128205128
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/writers-artists-residency-san-miguel-de-allende-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6052631578947368,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6052631578947368,
+          "bourse": 0.3684210526315789,
+          "prix": 0.0,
+          "exposition": 0.02631578947368421
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/international-retreats-artists-and-writers-assisi-italy",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.53125,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.53125,
+          "bourse": 0.40625,
+          "prix": 0.0,
+          "exposition": 0.0625
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/ocean-viii-virtual-art-residency",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5405405405405406,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5405405405405406,
+          "bourse": 0.35135135135135137,
+          "prix": 0.0,
+          "exposition": 0.10810810810810811
+        },
+        "open_call_signal": {
+          "score": 0.53,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 2
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/aviario-studio-relief-printmaking-residency-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6341463414634146,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6341463414634146,
+          "bourse": 0.34146341463414637,
+          "prix": 0.0,
+          "exposition": 0.024390243902439025
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/2028-north-carolina-choreographic-fellowships",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "bourse",
+        "confidence": 0.575,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.325,
+          "bourse": 0.575,
+          "prix": 0.1,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/call-internship-applications",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5,
+          "bourse": 0.5,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/homestead-experience-bootcamp-program-creative-class",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5862068965517241,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5862068965517241,
+          "bourse": 0.41379310344827586,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.53,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 2
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/la-porte-peinte-open-call-september-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5294117647058824,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5294117647058824,
+          "bourse": 0.4117647058823529,
+          "prix": 0.0,
+          "exposition": 0.058823529411764705
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/alchemy-waupoos-island-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6060606060606061,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6060606060606061,
+          "bourse": 0.3939393939393939,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/call-summer-residency-applications",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5116279069767442,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5116279069767442,
+          "bourse": 0.4186046511627907,
+          "prix": 0.046511627906976744,
+          "exposition": 0.023255813953488372
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/indigenous-fashion-creation-residency-embellishments-and-accessories",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5882352941176471,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5882352941176471,
+          "bourse": 0.38235294117647056,
+          "prix": 0.0,
+          "exposition": 0.029411764705882353
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/2027-scholarships-non-toxic-electro-etching-workshop-residency-crujera-gran",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5555555555555556,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5555555555555556,
+          "bourse": 0.4444444444444444,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/end-year-your-time-dorland-mountain-arts-0",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5806451612903226,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5806451612903226,
+          "bourse": 0.41935483870967744,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/raro-barcelona-spring-residency-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6486486486486487,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6486486486486487,
+          "bourse": 0.32432432432432434,
+          "prix": 0.0,
+          "exposition": 0.02702702702702703
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.artistcommunities.org/directory/open-calls/raro-barcelona-spring-2027-multi-residency-program",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.6571428571428571,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.6571428571428571,
+          "bourse": 0.34285714285714286,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://residencyunlimited.org/ru-e-blast-december-3-2026",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 1.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://residencyunlimited.org/2026/12/03",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 1.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://artenda.net/art-open-call-opportunity/project-grant",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://artenda.net/tender-document/D637j7UR65VJ",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 1.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/appels-a-candidatures-residences-de-territoire-et-de-creation-dune-oeuvre-dart-in-situ-montpellier",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5333333333333333,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.4666666666666667,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.5333333333333333
+        },
+        "open_call_signal": {
+          "score": 0.67,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/montpellier/frac-occitanie-montpellier",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.2,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée. | garde-fou candidature ouverte : confidence 0.60→0.20 (signal=0.00, verbe=False, rétro_hits=3)",
+        "scores": {
+          "residence": 0.6,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.4
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 3
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/appel-a-candidature-residence-de-creation-art-visuel-et-photographie-labouheyre",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5882352941176471,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5882352941176471,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.4117647058823529
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/nouvelle-aquitaine/landes/maison-de-la-photographie-des-landes",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.65,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (0.75, marge 0.50). | garde-fou candidature ouverte : confidence 0.75→0.65 (signal=0.30, verbe=True, rétro_hits=4)",
+        "scores": {
+          "residence": 0.75,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.25
+        },
+        "open_call_signal": {
+          "score": 0.3,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 4
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/lancement-de-premier-exemplaire-magazine-papier",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5833333333333334,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.25,
+          "bourse": 0.0,
+          "prix": 0.16666666666666666,
+          "exposition": 0.5833333333333334
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/telle-est-la-question-ou-quelle-est-la-question",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/bialowieza-la-foret-vivante-de-lech-simona-toulouse",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.65,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.75, marge 0.50). | garde-fou candidature ouverte : confidence 0.75→0.65 (signal=0.43, verbe=True, rétro_hits=1)",
+        "scores": {
+          "residence": 0.25,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.75
+        },
+        "open_call_signal": {
+          "score": 0.43,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/salon-de-ledition-photo-2026-toulouse",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/mapie-des-vignes-la-lande-est-belle-toulouse",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.65,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.70, marge 0.40). | garde-fou candidature ouverte : confidence 0.70→0.65 (signal=0.43, verbe=True, rétro_hits=1)",
+        "scores": {
+          "residence": 0.3,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.7
+        },
+        "open_call_signal": {
+          "score": 0.43,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/toulouse/la-palette-des-possibles",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 9
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/mythologies-collective-toulouse",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.65,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.70, marge 0.40). | garde-fou candidature ouverte : confidence 0.70→0.65 (signal=0.43, verbe=True, rétro_hits=1)",
+        "scores": {
+          "residence": 0.3,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.7
+        },
+        "open_call_signal": {
+          "score": 0.43,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/la-galerie-si-invite-estelle-aguelon-etat-de-strates-toulouse",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/toulouse/petit-hall-site-arsenal",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.2,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.20 (signal=0.00, verbe=False, rétro_hits=4)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 4
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/gabriel-hibert-sequences-ineffables-muret",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.65,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.70, marge 0.40). | garde-fou candidature ouverte : confidence 0.70→0.65 (signal=0.43, verbe=True, rétro_hits=1)",
+        "scores": {
+          "residence": 0.3,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.7
+        },
+        "open_call_signal": {
+          "score": 0.43,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://contemporaneitesdelart.fr/daniele-boucon-en-chemin-montauban",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.65,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.70, marge 0.40). | garde-fou candidature ouverte : confidence 0.70→0.65 (signal=0.43, verbe=True, rétro_hits=1)",
+        "scores": {
+          "residence": 0.3,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.7
+        },
+        "open_call_signal": {
+          "score": 0.43,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://www.lamaisondesartistes.fr/site/la-minute-pro-5-revenus-principaux-ou-accessoires",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.lamaisondesartistes.fr/site/precomptes-prescrits-la-maison-des-artistes-et-le-smda-cfdt-appellent-a-lunion-pour-le-vote-dune-loi-pour-la-creation-dun-fonds-solidaire-de-retablissement-des-droits",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.lamaisondesartistes.fr/site/catalogue-de-formations",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://themesh.art/convocatorias/fundacion-de-la-vega-convocatoria-buscamos-profesionales-para-dictar-seminarios/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/limadocs-limadocs/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/mutex-museo-textil-de-antigua-comunicacion-digital-museo-textil-de-antigua/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/mora-grynblat-estudio-ii-residencia-en-escultura-textil/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 1.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/node-center-%f0%9f%93%a3-call-for-applications-exhibition-design-program-2027/",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://themesh.art/convocatorias/rijksakademie-van-beeldende-kunsten-rijksakademie-residency-2028/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 1.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/camino-al-arte-a-c-camino-al-arte-open-residency-2027/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 1.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/creactiva-1er-creactivafest/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/berlin-biennale-14-berlin-biennale/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/highpoint-center-for-printmaking-grants-and-development-associate/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "bourse",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'bourse' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 1.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/zk-u-center-for-art-and-urbanistics-our-narratives-open-call/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/aion-labo-premio-aion-de-arte-digital/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "prix",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'prix' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 1.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/encuesta-para-artistas-jovenes/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/textielmuseum-open-call-experiment-with-digital-weaving-on-the-tc2/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/casa-del-mar-residencia-convocatoria-residencia-dragon-azul-casa-del-mar-edicion-7/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'residence' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 1.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/peru-bienal-peru-biennial-project-exhibitions/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.00, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/ficxilitla-2026/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/plataforma-estudio-convocatoria-abierta-para-realizadores-2027/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.67,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/the-clay-studio-the-2027-resident-artist-application-is-now-open/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://themesh.art/convocatorias/cac-palma-centre-de-creacio-residencia-artistica-cac-palma-a-piramidon-convocatoria-oberta/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": false,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/greece-rebuilt-for-flight-residency-2027",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/austria-air-insilo-2027-residency",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/ties-that-bind-2027-asia-europe-film-co-production-workshop",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": false,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/interwoven-residencies-on-textiles-2027",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/italy-pinocchio-unlimited-indian-award-2027",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/croatia-global-dialogue-2027-cultures-of-conflict",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": false,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/australiaindia-maitri-grants-programme-202627",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/uk-fine-art-postgraduate-programme-20272029",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/uk-china-bookshop-residency-2027",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/norway-art-residency-for-duos-2027",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/next-illust-award-2026-for-comic-artists",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/singapore-uk-digital-playwriting-residency-2027",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/thailand-regional-conference-on-heritage-and-fine-arts-2027",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://culture360.asef.org/opportunities/editor-culture360aseforg",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://textilesocietyofamerica.org/SUBMIT-AN-OPPORTUNITY",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://textilesocietyofamerica.org/opportunities/farm-studio-international-artist-residency-2027-2",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://textilesocietyofamerica.org/opportunities/cobbler-luxury-footwear-restoration-job-in-san-diego",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": false,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://textilesocietyofamerica.org/opportunities/artist-in-residency-air-opportunity",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://textilesocietyofamerica.org/opportunities/decorative-arts-trust-spring-2027-symposium-in-houston-april-15-18-2027",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "bourse",
+        "confidence": 0.6666666666666666,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.6666666666666666,
+          "prix": 0.3333333333333333,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://textilesocietyofamerica.org/opportunities/decorative-arts-trust-study-trip-abroad-to-barcelona-and-valencia-spain-may-8-16-2027",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://etn-net.org/berichte/open-call-international-triennial-of-textile-artscultural-foundation-for-the-textile-arts-budapest-hudeadline-08-02-2027.html",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://etn-net.org/berichte/open-call-scythia-micro-textile-fibre-art-ivano-frankivsk-uadeadline-01-02-2027.html",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.6666666666666666,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.3333333333333333,
+          "exposition": 0.6666666666666666
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://etn-net.org/berichte/open-call-scythia-mini-textile-fibre-artivano-frankivsk-uadeadline-01-02-2027.html",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.6666666666666666,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.3333333333333333,
+          "exposition": 0.6666666666666666
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/12/febre-fever-the-37th-bienal-de-sao-paulo/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.94, marge 0.88). | garde-fou candidature ouverte : confidence 0.94→0.50 (signal=0.00, verbe=False, rétro_hits=1)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.058823529411764705,
+          "prix": 0.0,
+          "exposition": 0.9411764705882353
+        },
+        "open_call_signal": {
+          "score": 0.0,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 1
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/the-long-welcome-bukhara-biennial-2027/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.0,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/bienal-de-yucatan-launches-its-first-edition-vocal-in-merida/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/hoor-al-qasimi-appointed-curator-of-the-venice-biennale-2028/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/saco1-3-biennial-of-contemporary-art-announces-the-tropic-of-the-llama-for-2027/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.375,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.125,
+          "bourse": 0.25,
+          "prix": 0.25,
+          "exposition": 0.375
+        },
+        "open_call_signal": {
+          "score": 0.67,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/skulptur-projekte-munster-2027-announces-further-artists-and-collectives/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée. | garde-fou candidature ouverte : confidence 0.67→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.3333333333333333,
+          "prix": 0.0,
+          "exposition": 0.6666666666666666
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/site-santa-fe-announces-theme-and-artists-for-2027-edition/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/triennale-brugge-presents-artists-and-architects-for-its-fifth-edition/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/rubaiya-qatar-opens-inaugural-edition-with-unruly-waters/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://biennialfoundation.org/2026/11/public-art-abu-dhabi-biennial-opens-second-edition/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (1.00, marge 1.00). | garde-fou candidature ouverte : confidence 0.95→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.0,
+          "exposition": 1.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.hiap.fi/paula-zvane-skin-as-shelter-material-and-mythological-research-during-the-hiap-residency/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.5,
+          "bourse": 0.5,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.hiap.fi/aiste-gaidilionyte-kamile-vasiliauskaite-we-utilize-100-of-the-tree/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.36363636363636365,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.36363636363636365,
+          "bourse": 0.36363636363636365,
+          "prix": 0.0,
+          "exposition": 0.2727272727272727
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.hiap.fi/krisjanis-elviks-the-same-air-notes-from-the-learning-materials-residency/",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "residence",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée. | garde-fou candidature ouverte : confidence 0.67→0.50 (signal=0.17, verbe=False, rétro_hits=0)",
+        "scores": {
+          "residence": 0.6666666666666666,
+          "bourse": 0.3333333333333333,
+          "prix": 0.0,
+          "exposition": 0.0
+        },
+        "open_call_signal": {
+          "score": 0.17,
+          "has_verb": false,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    }
+  ]
+}

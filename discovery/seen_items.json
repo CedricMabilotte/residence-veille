@@ -55,9 +55,15 @@
   "last_seen": "2026-11-18",
   "status": "archived"
  },
+ "adagp.fr/fr/actualites/appel-candidature-residence-de-recherche-et-de-production-laine-et-creation-0": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "ADAGP — actualités (appels, bourses, prix)",
+  "status": "skipped"
+ },
  "adagp.fr/fr/actualites/appel-candidature-residence-elles-cite-2027": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "ADAGP — actualités (appels, bourses, prix)",
   "status": "promoted"
  },
@@ -95,6 +101,12 @@
  "adagp.fr/fr/actualites/bourse-fanzine-2026-20-laureats-pour-la-5e-edition": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
+  "status": "skipped"
+ },
+ "adagp.fr/fr/actualites/decembre-les-revenus-artistiques": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "ADAGP — actualités (appels, bourses, prix)",
   "status": "skipped"
  },
  "adagp.fr/fr/actualites/dysfonctionnement-de-la-plateforme-de-candidature": {
@@ -151,7 +163,13 @@
  },
  "adagp.fr/fr/actualites/le-ciagp-reseau-international-des-societes-dauteurs-se-reunit-stockholm-en-2026": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
+  "source": "ADAGP — actualités (appels, bourses, prix)",
+  "status": "skipped"
+ },
+ "adagp.fr/fr/actualites/lutte-contre-les-faux-ladagp-appelle-les-deputes-soutenir-la-ppl-fraudes-artistiques-en": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "ADAGP — actualités (appels, bourses, prix)",
   "status": "skipped"
  },
@@ -183,7 +201,7 @@
  },
  "adagp.fr/fr/actualites/mickael-vis-et-leo-coquet-laureats-de-la-bourse-transverse-2026": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "ADAGP — actualités (appels, bourses, prix)",
   "status": "skipped"
  },
@@ -198,9 +216,15 @@
   "last_seen": "2026-10-02",
   "status": "skipped"
  },
+ "adagp.fr/fr/actualites/ppl-fraudes-artistiques-ladagp-salue-ladoption-du-texte-lassemblee-et-appelle-les": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "ADAGP — actualités (appels, bourses, prix)",
+  "status": "skipped"
+ },
  "adagp.fr/fr/actualites/questionnaire-destination-des-artistes-et-des-auteurs-de-limage-et-de-lecrit-sur-limpact": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "ADAGP — actualités (appels, bourses, prix)",
   "status": "skipped"
  },
@@ -216,7 +240,7 @@
  },
  "adagp.fr/fr/actualites/tribune-collective-des-acteurs-de-la-culture-et-de-linformation-pour-defendre-la": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "ADAGP — actualités (appels, bourses, prix)",
   "status": "skipped"
  },
@@ -237,17 +261,17 @@
  },
  "adagp.fr/fr/evenement": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "adagp.fr/fr/jutilise-ou-vends-une-oeuvre/ma-boite-outils/calculette-droit-de-suite": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "adagp.fr/fr/repertoire-des-artistes": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "aicafrance.org": {
@@ -262,7 +286,7 @@
  },
  "alternatif-art.com/appel-a-candidature/appel-a-candidatures-2027-presentation-publique-dune-pratique-artistique-a-la-maison-lens": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -279,7 +303,7 @@
  },
  "alternatif-art.com/appel-a-candidature/bourse-traversees-2027-soutien-de-2-500-e-aux-femmes-artistes-de-40-ans-et-plus-travaillant-limage-en-mouvement": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -291,7 +315,7 @@
  },
  "alternatif-art.com/appel-a-candidature/cinq-residences-mission-artistiques-2027-2028-dans-lagglomeration-de-lens-lievin-clea": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -307,6 +331,12 @@
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "promoted"
  },
+ "alternatif-art.com/appel-a-candidature/commande-artistique-pour-la-realisation-dune-fresque-murale-au-campus-brabois-sante-de-nancy": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "error"
+ },
  "alternatif-art.com/appel-a-candidature/commande-de-creation-contemporaine-2027-art-design-au-chateau-de-bonaban": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
@@ -321,13 +351,13 @@
  },
  "alternatif-art.com/appel-a-candidature/exposition-collective-2027-2028-folklore-la-memoire-ancestrale-a-loeuvre-aujourdhui-a-draguignan": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "skipped"
  },
  "alternatif-art.com/appel-a-candidature/exposition-collective-2027-tombe-du-camion-poids-lourd-format-leger-a-roubaix": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -348,9 +378,21 @@
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "skipped"
  },
+ "alternatif-art.com/appel-a-candidature/laine-et-creation-2027-residence-de-recherche-et-de-production-artistique-a-madrid": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "error"
+ },
  "alternatif-art.com/appel-a-candidature/le-6b-appel-a-expositions-collectives-2027": {
   "first_seen": "2026-08-28",
   "last_seen": "2026-08-28",
+  "status": "skipped"
+ },
+ "alternatif-art.com/appel-a-candidature/les-ulis-2027-2077-commande-artistique-pour-une-oeuvre-perenne-dans-lespace-public": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "skipped"
  },
  "alternatif-art.com/appel-a-candidature/prix-de-la-jeune-creation-photographique-2027-residence-et-exposition-a-deauville": {
@@ -367,13 +409,13 @@
  },
  "alternatif-art.com/appel-a-candidature/residence-artistique-2027-arts-technologies-et-ecologies-a-nantes-bourse-de-7-000-e": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
  "alternatif-art.com/appel-a-candidature/residence-artistique-fan-2027-a-nantes-3-000-e-dallocation-et-atelier-au-lieu-unique": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -394,6 +436,12 @@
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "promoted"
  },
+ "alternatif-art.com/appel-a-candidature/residence-de-creation-2027-pour-illustrateurs-de-litterature-jeunesse-a-digne-les-bains": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "error"
+ },
  "alternatif-art.com/appel-a-candidature/residence-de-creation-artistique-2027-si-nos-murs-pouvaient-parler-ville-de-vannes": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
@@ -408,7 +456,7 @@
  },
  "alternatif-art.com/appel-a-candidature/residence-de-recherche-et-de-creation-2027-la-menuiserie-2-dans-loise": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -420,7 +468,7 @@
  },
  "alternatif-art.com/appel-a-candidature/residence-de-recherche-et-de-creation-ceramique-2027-ieac": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "skipped"
  },
@@ -428,6 +476,12 @@
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
   "status": "skipped"
+ },
+ "alternatif-art.com/appel-a-candidature/residence-mission-photographique-2027-a-amiens-transformation-urbaine-et-sociale-du-quartier-pierre-rollin": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "error"
  },
  "alternatif-art.com/appel-a-candidature/residences-artistiques-de-creation-en-colleges-2027-2028-departement-du-pas-de-calais": {
   "first_seen": "2026-09-09",
@@ -462,19 +516,25 @@
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
+ "alternatif-art.com/appel-a-candidature/workshop-2027-exploration-artistique-du-verre-et-de-la-lumiere-avec-pauline-kuntz-dans-loise": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "error"
+ },
  "alternatif-art.com/listing-category/1": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "alternatif-art.com/listing-category/bourse-financement": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "alternatif-art.com/listing-category/concours-prix": {
   "first_seen": "2026-08-06",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "alternatif-art.com/listing-category/direction-artistiques": {
@@ -484,7 +544,7 @@
  },
  "alternatif-art.com/listing-category/festival-salon": {
   "first_seen": "2026-08-06",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "alternatif-art.com/listing-category/toutes-pratiques-artistiques": {
@@ -494,7 +554,7 @@
  },
  "alternatif-art.com/void(0)": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "anca.net.au/callout": {
@@ -511,35 +571,41 @@
  },
  "artenda.net/art-open-call-opportunity/competition": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Artenda — agrégateur international (filtrable par pays)",
   "status": "error"
  },
  "artenda.net/art-open-call-opportunity/exhibition": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
+ },
+ "artenda.net/art-open-call-opportunity/project-grant": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artenda — agrégateur international (filtrable par pays)",
+  "status": "error"
  },
  "artenda.net/art-open-call-opportunity/public-art": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Artenda — agrégateur international (filtrable par pays)",
   "status": "below_threshold"
  },
  "artenda.net/art-open-call-opportunity/residency": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "artenda.net/art-open-call-opportunity/stipend": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Artenda — agrégateur international (filtrable par pays)",
   "status": "promoted"
  },
  "artenda.net/en/agenda": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "artenda.net/en/how-to": {
@@ -549,22 +615,28 @@
  },
  "artenda.net/en/legal-notice": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "artenda.net/en/magazine": {
   "first_seen": "2026-09-10",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "artenda.net/en/online-courses": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "artenda.net/en/register": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
+  "status": "skipped"
+ },
+ "artenda.net/tender-document/d637j7ur65vj": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artenda — agrégateur international (filtrable par pays)",
   "status": "skipped"
  },
  "artenda.net/tender-document/smx9f8d4zqpr": {
@@ -598,6 +670,18 @@
   "last_seen": "2026-08-28",
   "status": "skipped"
  },
+ "artistcommunities.org/directory/open-calls/2027-open-studio-residency-call-applications": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/2027-open-studio-residency-studio-technician": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
  "artistcommunities.org/directory/open-calls/2027-residency-application": {
   "first_seen": "2026-08-04",
   "last_seen": "2026-08-04",
@@ -606,6 +690,12 @@
  "artistcommunities.org/directory/open-calls/2027-residency-open-call": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/2027-scholarships-non-toxic-electro-etching-workshop-residency-crujera-gran": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "skipped"
  },
  "artistcommunities.org/directory/open-calls/2027-session-one-residencies": {
@@ -618,6 +708,12 @@
   "last_seen": "2026-08-28",
   "status": "skipped"
  },
+ "artistcommunities.org/directory/open-calls/2028-north-carolina-choreographic-fellowships": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
  "artistcommunities.org/directory/open-calls/aces-wilderness-residency-toklat": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
@@ -626,6 +722,12 @@
  "artistcommunities.org/directory/open-calls/air-2026-portugal": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/alchemy-waupoos-island-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "skipped"
  },
  "artistcommunities.org/directory/open-calls/amazon-forest-august-2027": {
@@ -714,9 +816,27 @@
   "last_seen": "2026-10-02",
   "status": "skipped"
  },
+ "artistcommunities.org/directory/open-calls/aviario-studio-relief-printmaking-residency-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
  "artistcommunities.org/directory/open-calls/aviario-studio-screen-printing-residency": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/aviario-studio-slab-building-residency": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/buinho-portugal-air-call-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "skipped"
  },
  "artistcommunities.org/directory/open-calls/buinho-residency-program-call-2027-portugal": {
@@ -734,9 +854,21 @@
   "last_seen": "2026-08-02",
   "status": "skipped"
  },
+ "artistcommunities.org/directory/open-calls/call-internship-applications": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
  "artistcommunities.org/directory/open-calls/call-proposals-wvu-air": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/call-summer-residency-applications": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "skipped"
  },
@@ -749,6 +881,12 @@
  "artistcommunities.org/directory/open-calls/china-international-residency-program-expanded-photography": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/choral-art-festival-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "skipped"
  },
  "artistcommunities.org/directory/open-calls/collaborative-printmaking-residency-fallwinter-2026-2027": {
@@ -789,6 +927,12 @@
   "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "promoted"
  },
+ "artistcommunities.org/directory/open-calls/end-year-your-time-dorland-mountain-arts-0": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
  "artistcommunities.org/directory/open-calls/foundation-house-artist-residency-program": {
   "first_seen": "2026-09-01",
   "last_seen": "2026-09-01",
@@ -809,6 +953,12 @@
   "last_seen": "2026-09-05",
   "status": "skipped"
  },
+ "artistcommunities.org/directory/open-calls/homestead-experience-bootcamp-program-creative-class": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
  "artistcommunities.org/directory/open-calls/ilhabela-island-brazil-2026-2027-schedule": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
@@ -827,6 +977,18 @@
  "artistcommunities.org/directory/open-calls/independent-residency-theatre-dance-2027-28": {
   "first_seen": "2026-10-02",
   "last_seen": "2026-10-02",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/indigenous-fashion-creation-residency-embellishments-and-accessories": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/international-retreats-artists-and-writers-assisi-italy": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "skipped"
  },
  "artistcommunities.org/directory/open-calls/james-castle-house-artist-residency-2-month": {
@@ -875,6 +1037,12 @@
   "last_seen": "2026-08-02",
   "status": "skipped"
  },
+ "artistcommunities.org/directory/open-calls/la-porte-peinte-open-call-september-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
  "artistcommunities.org/directory/open-calls/last-minute-call-october-and-november-nes-artist-residency": {
   "first_seen": "2026-09-06",
   "last_seen": "2026-09-06",
@@ -920,6 +1088,12 @@
  "artistcommunities.org/directory/open-calls/neo-future-thematic-2-week-residency-program-finland-dec-2026": {
   "first_seen": "2026-08-28",
   "last_seen": "2026-08-28",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/ocean-viii-virtual-art-residency": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "skipped"
  },
  "artistcommunities.org/directory/open-calls/october-2026-nature-art-residency-thassos-island-greece": {
@@ -978,6 +1152,18 @@
  "artistcommunities.org/directory/open-calls/raro-barcelona-fall-residency-2026": {
   "first_seen": "2026-09-02",
   "last_seen": "2026-09-02",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/raro-barcelona-spring-2027-multi-residency-program": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
+ "artistcommunities.org/directory/open-calls/raro-barcelona-spring-residency-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
   "status": "skipped"
  },
  "artistcommunities.org/directory/open-calls/reimagining-cultural-policy-leading-change-across-governance-systems": {
@@ -1079,6 +1265,12 @@
   "last_seen": "2026-09-11",
   "status": "skipped"
  },
+ "artistcommunities.org/directory/open-calls/writers-artists-residency-san-miguel-de-allende-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Artist Communities Alliance — Open Calls (international)",
+  "status": "skipped"
+ },
  "artistcommunities.org/directory/open-calls/writing-session-workshop-2027-ilhabela-island-brazil": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
@@ -1097,7 +1289,7 @@
  },
  "artquest.org.uk/opportunities": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Artquest [rebond K]",
   "status": "skipped"
  },
@@ -1121,7 +1313,7 @@
  },
  "artquest.org.uk/recommend-an-opportunity": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Artquest [rebond K]",
   "status": "skipped"
  },
@@ -1198,9 +1390,51 @@
   "source": "Biennial Foundation [rebond K]",
   "status": "skipped"
  },
+ "biennialfoundation.org/2026/11/bienal-de-yucatan-launches-its-first-edition-vocal-in-merida": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
+ "biennialfoundation.org/2026/11/hoor-al-qasimi-appointed-curator-of-the-venice-biennale-2028": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
  "biennialfoundation.org/2026/11/liverpool-biennial-2027-announces-the-age-of-magical-thinking": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
+ "biennialfoundation.org/2026/11/public-art-abu-dhabi-biennial-opens-second-edition": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
+ "biennialfoundation.org/2026/11/rubaiya-qatar-opens-inaugural-edition-with-unruly-waters": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
+ "biennialfoundation.org/2026/11/saco1-3-biennial-of-contemporary-art-announces-the-tropic-of-the-llama-for-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
+ "biennialfoundation.org/2026/11/site-santa-fe-announces-theme-and-artists-for-2027-edition": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
+ "biennialfoundation.org/2026/11/skulptur-projekte-munster-2027-announces-further-artists-and-collectives": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "Biennial Foundation [rebond K]",
   "status": "skipped"
  },
@@ -1210,9 +1444,27 @@
   "source": "Biennial Foundation [rebond K]",
   "status": "skipped"
  },
+ "biennialfoundation.org/2026/11/the-long-welcome-bukhara-biennial-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
+ "biennialfoundation.org/2026/11/triennale-brugge-presents-artists-and-architects-for-its-fifth-edition": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
  "biennialfoundation.org/2026/11/yokohama-triennale-announces-9th-edition-concept-whalefall-news-and-rumours-from-the-ocean-floor": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "source": "Biennial Foundation [rebond K]",
+  "status": "skipped"
+ },
+ "biennialfoundation.org/2026/12/febre-fever-the-37th-bienal-de-sao-paulo": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "Biennial Foundation [rebond K]",
   "status": "skipped"
  },
@@ -1223,32 +1475,32 @@
  },
  "casadevelazquez.org/appels-et-candidatures": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "casadevelazquez.org/creation-artistique/en-residence": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "casadevelazquez.org/creation-artistique/presentation": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "casadevelazquez.org/la-casa/presentation": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "casadevelazquez.org/la-casa/reseaux-et-partenaires": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "casadevelazquez.org/que-pasa-en-la-casa/actualites": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/29e-rendez-vous-de-lhistoire": {
@@ -1256,11 +1508,35 @@
   "last_seen": "2026-10-02",
   "status": "skipped"
  },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/appel-a-candidatures-pour-les-jja-2027-memorias-en-plural": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/appel-ami-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
+ },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/appel-artistes-en-residence-2027-2028": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
   "source": "Casa de Velázquez — Académie de France à Madrid",
   "status": "promoted"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/appel-laine-et-creation-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/attribution-bourses-scientifiques-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
  },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/bourses-scientifiques-2027-save-the-date": {
   "first_seen": "2026-08-04",
@@ -1272,9 +1548,21 @@
   "last_seen": "2026-05-22",
   "status": "skipped"
  },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/dispositif-damorcage-de-projets-europeens-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
+ },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/ecole-thematique-travail-en-ville-du-reseau-des-etudes-maghrebines": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/el-museo-y-la-representacion-de-las-minorias-sociales": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "Casa de Velázquez — Académie de France à Madrid",
   "status": "skipped"
  },
@@ -1290,18 +1578,36 @@
  },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/exposition-ensayos-sobre-la-ausencia": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/exposition-la-maison-fleuve-fertilite-ilienne-ancrage-fluvial-au-cneai": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Casa de Velázquez — Académie de France à Madrid",
   "status": "skipped"
  },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/expositions-dans-les-plis-de-lhorizon-de-francois-reau": {
   "first_seen": "2026-10-02",
   "last_seen": "2026-11-18",
+  "status": "skipped"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/fronteras-de-la-traduccion": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/journee-detude-argos": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/la-carta-del-usurpador": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
   "status": "skipped"
  },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/la-casa-de-velazquez-a-la-feria-del-libro-de-madrid-2026": {
@@ -1339,6 +1645,18 @@
  "casadevelazquez.org/que-pasa-en-la-casa/detail/presentation-biografia-de-la-guerra-colegio-de-espana": {
   "first_seen": "2026-10-02",
   "last_seen": "2026-10-02",
+  "status": "skipped"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/presentation-saison-artistique-2026-2027-dossier-de-presentation": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
+  "status": "skipped"
+ },
+ "casadevelazquez.org/que-pasa-en-la-casa/detail/reinventer-velazquez": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Casa de Velázquez — Académie de France à Madrid",
   "status": "skipped"
  },
  "casadevelazquez.org/que-pasa-en-la-casa/detail/reunion-cos-mics": {
@@ -1382,7 +1700,7 @@
  },
  "casadevelazquez.org/que-pasa-en-la-casa/programmation": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "casadevelazquez.org/residents-et-alumni/2024-2025/ada-lasheras-gonzalez": {
@@ -1738,7 +2056,7 @@
  },
  "citeinternationaledesarts.fr/appels-a-candidature/elles-cite": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Cité internationale des arts — appels à candidature ouverts",
   "status": "promoted"
  },
@@ -1826,7 +2144,7 @@
  },
  "citeinternationaledesarts.fr/nos-programmes-de-residence": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "citeinternationaledesarts.fr/programme-de-residence/academie-centrale-des-beaux-arts-x-cite-internationale-des-arts": {
@@ -2372,9 +2690,21 @@
   "last_seen": "2026-09-03",
   "status": "skipped"
  },
+ "contemporaneitesdelart.fr/appel-a-candidature-residence-de-creation-art-visuel-et-photographie-labouheyre": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
+  "status": "skipped"
+ },
  "contemporaneitesdelart.fr/appel-a-projets-residence-labo-2027-sur-le-sentiers-des-lauzes": {
   "first_seen": "2026-09-01",
   "last_seen": "2026-09-01",
+  "status": "skipped"
+ },
+ "contemporaneitesdelart.fr/appels-a-candidatures-residences-de-territoire-et-de-creation-dune-oeuvre-dart-in-situ-montpellier": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
   "status": "skipped"
  },
  "contemporaneitesdelart.fr/apres-le-virage-cest-chez-moi-embrun": {
@@ -2431,6 +2761,12 @@
  "contemporaneitesdelart.fr/benoit-delescluse-lodeve": {
   "first_seen": "2026-09-10",
   "last_seen": "2026-09-10",
+  "status": "skipped"
+ },
+ "contemporaneitesdelart.fr/bialowieza-la-foret-vivante-de-lech-simona-toulouse": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
   "status": "skipped"
  },
  "contemporaneitesdelart.fr/cailhol-lhomme-aux-mille-reves-tayrac": {
@@ -2496,6 +2832,12 @@
   "last_seen": "2026-09-10",
   "status": "skipped"
  },
+ "contemporaneitesdelart.fr/daniele-boucon-en-chemin-montauban": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
+  "status": "skipped"
+ },
  "contemporaneitesdelart.fr/diaphane-une-experience-sensorielle-rabatens": {
   "first_seen": "2026-09-03",
   "last_seen": "2026-09-03",
@@ -2534,6 +2876,12 @@
  "contemporaneitesdelart.fr/frederique-nalbandian-duree-indeterminee-nice": {
   "first_seen": "2026-09-02",
   "last_seen": "2026-09-02",
+  "status": "skipped"
+ },
+ "contemporaneitesdelart.fr/gabriel-hibert-sequences-ineffables-muret": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
   "status": "skipped"
  },
  "contemporaneitesdelart.fr/gerard-alvarez-un-autre-regard-pour-une-autre-aventure-rodez": {
@@ -2577,6 +2925,12 @@
   "source": "Contemporanéités de l'art — appels et auteurs (FR)",
   "status": "skipped"
  },
+ "contemporaneitesdelart.fr/la-galerie-si-invite-estelle-aguelon-etat-de-strates-toulouse": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
+  "status": "error"
+ },
  "contemporaneitesdelart.fr/la-peau-des-rues-tatouages-et-autres-demangeaisons-toulouse": {
   "first_seen": "2026-08-28",
   "last_seen": "2026-08-28",
@@ -2590,6 +2944,12 @@
  "contemporaneitesdelart.fr/lalbum-de-famille-portrait-des-habitants-donatien-rousseau-cavagnac": {
   "first_seen": "2026-10-02",
   "last_seen": "2026-10-02",
+  "status": "skipped"
+ },
+ "contemporaneitesdelart.fr/lancement-de-premier-exemplaire-magazine-papier": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
   "status": "skipped"
  },
  "contemporaneitesdelart.fr/laurent-arpinon-nimes": {
@@ -2637,6 +2997,12 @@
   "last_seen": "2026-10-02",
   "status": "skipped"
  },
+ "contemporaneitesdelart.fr/mapie-des-vignes-la-lande-est-belle-toulouse": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
+  "status": "skipped"
+ },
  "contemporaneitesdelart.fr/matthieu-robin-matiere-brune-toulouse": {
   "first_seen": "2026-09-03",
   "last_seen": "2026-09-03",
@@ -2650,6 +3016,12 @@
  "contemporaneitesdelart.fr/metamorphose-collective-collioure": {
   "first_seen": "2026-09-02",
   "last_seen": "2026-09-02",
+  "status": "skipped"
+ },
+ "contemporaneitesdelart.fr/mythologies-collective-toulouse": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
   "status": "skipped"
  },
  "contemporaneitesdelart.fr/nous-debordons-doptimisme-dans-un-total-deni-du-reel": {
@@ -2687,6 +3059,12 @@
   "last_seen": "2026-08-28",
   "status": "skipped"
  },
+ "contemporaneitesdelart.fr/nouvelle-aquitaine/landes/maison-de-la-photographie-des-landes": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
+  "status": "skipped"
+ },
  "contemporaneitesdelart.fr/nouvelle-aquitaine/landes/parcc-centre-dart-labenne": {
   "first_seen": "2026-09-10",
   "last_seen": "2026-09-10",
@@ -2722,6 +3100,12 @@
  "contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/herault/sete/la-chapelle-du-quartier-haut": {
   "first_seen": "2026-09-01",
   "last_seen": "2026-09-01",
+  "status": "skipped"
+ },
+ "contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/montpellier/frac-occitanie-montpellier": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
   "status": "skipped"
  },
  "contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/nimes/4-barbier-vitrine-dart": {
@@ -2764,9 +3148,21 @@
   "last_seen": "2026-09-11",
   "status": "skipped"
  },
+ "contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/toulouse/la-palette-des-possibles": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
+  "status": "skipped"
+ },
  "contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/toulouse/librairie-ombres-blanches": {
   "first_seen": "2026-08-28",
   "last_seen": "2026-08-28",
+  "status": "skipped"
+ },
+ "contemporaneitesdelart.fr/occitanie-pyrenees-mediteranee/toulouse/petit-hall-site-arsenal": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
   "status": "skipped"
  },
  "contemporaneitesdelart.fr/oihana-marco-limage-de-ta-nature-bordeaux": {
@@ -2853,6 +3249,12 @@
   "last_seen": "2026-09-10",
   "status": "skipped"
  },
+ "contemporaneitesdelart.fr/salon-de-ledition-photo-2026-toulouse": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
+  "status": "error"
+ },
  "contemporaneitesdelart.fr/septembre-de-la-photographie-la-reole-2026": {
   "first_seen": "2026-08-28",
   "last_seen": "2026-08-28",
@@ -2882,6 +3284,12 @@
   "first_seen": "2026-09-02",
   "last_seen": "2026-09-02",
   "status": "skipped"
+ },
+ "contemporaneitesdelart.fr/telle-est-la-question-ou-quelle-est-la-question": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Contemporanéités de l'art — appels et auteurs (FR)",
+  "status": "error"
  },
  "contemporaneitesdelart.fr/un-fragment-dart-collegiale-notre-dame-de-riberac": {
   "first_seen": "2026-08-28",
@@ -2979,7 +3387,7 @@
  },
  "culture.gouv.fr/catalogue-des-demarches-et-subventions/appels-a-projet-partenaires": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "culture.gouv.fr/catalogue-des-demarches-et-subventions/subvention/aide-individuelle-a-la-creation-aic%20": {
@@ -3101,6 +3509,18 @@
   "last_seen": "2026-11-18",
   "status": "skipped"
  },
+ "culture360.asef.org/opportunities/australiaindia-maitri-grants-programme-202627": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
+ "culture360.asef.org/opportunities/austria-air-insilo-2027-residency": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
  "culture360.asef.org/opportunities/bounce-2027-for-circus-and-outdoor-arts-sectors-in-europe": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
@@ -3125,11 +3545,23 @@
   "source": "culture360 [rebond K]",
   "status": "promoted"
  },
+ "culture360.asef.org/opportunities/croatia-global-dialogue-2027-cultures-of-conflict": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "skipped"
+ },
  "culture360.asef.org/opportunities/earth-night-2027-call-for-event-organisers": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
   "source": "culture360 [rebond K]",
   "status": "skipped"
+ },
+ "culture360.asef.org/opportunities/editor-culture360aseforg": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
  },
  "culture360.asef.org/opportunities/france-curatorial-research-fellowship-2027": {
   "first_seen": "2026-11-18",
@@ -3137,11 +3569,29 @@
   "source": "culture360 [rebond K]",
   "status": "below_threshold"
  },
+ "culture360.asef.org/opportunities/greece-rebuilt-for-flight-residency-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
  "culture360.asef.org/opportunities/in-situ-platform-programme-3rd-call": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
   "source": "culture360 [rebond K]",
   "status": "promoted"
+ },
+ "culture360.asef.org/opportunities/interwoven-residencies-on-textiles-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
+ "culture360.asef.org/opportunities/italy-pinocchio-unlimited-indian-award-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
  },
  "culture360.asef.org/opportunities/japan-foundation-grants": {
   "first_seen": "2026-11-18",
@@ -3163,7 +3613,7 @@
  },
  "culture360.asef.org/opportunities/malaysia-george-town-festival-2027": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "culture360 [rebond K]",
   "status": "below_threshold"
  },
@@ -3173,11 +3623,29 @@
   "source": "culture360 [rebond K]",
   "status": "below_threshold"
  },
+ "culture360.asef.org/opportunities/next-illust-award-2026-for-comic-artists": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
+ "culture360.asef.org/opportunities/norway-art-residency-for-duos-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
  "culture360.asef.org/opportunities/residency-on-ai-and-cultural-memory-2027": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
   "source": "Semences manuelles (discovery/seeds.yml)",
   "status": "below_threshold"
+ },
+ "culture360.asef.org/opportunities/singapore-uk-digital-playwriting-residency-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
  },
  "culture360.asef.org/opportunities/switzerland-2027-site-responsive-residency-for-emerging-artists": {
   "first_seen": "2026-11-18",
@@ -3185,21 +3653,57 @@
   "source": "Semences manuelles (discovery/seeds.yml)",
   "status": "below_threshold"
  },
+ "culture360.asef.org/opportunities/thailand-regional-conference-on-heritage-and-fine-arts-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
+ "culture360.asef.org/opportunities/ties-that-bind-2027-asia-europe-film-co-production-workshop": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "skipped"
+ },
+ "culture360.asef.org/opportunities/uk-china-bookshop-residency-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
+ "culture360.asef.org/opportunities/uk-fine-art-postgraduate-programme-20272029": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "culture360 [rebond K]",
+  "status": "error"
+ },
  "curatorspace.com/members/opportunities/favourites": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "curatorspace.com/members/settings/notifications": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
+ },
+ "curatorspace.com/opportunities/detail/a-matter-of-scale/11341": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
  },
  "curatorspace.com/opportunities/detail/abstract-art/10643": {
   "fiche": "b20e8dcb",
   "first_seen": "2026-05-22",
   "last_seen": "2026-11-18",
   "status": "archived"
+ },
+ "curatorspace.com/opportunities/detail/all-woman--international-group-exhibition/11375": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
  },
  "curatorspace.com/opportunities/detail/architecture-of-thought--jewellery--silversmithing-exhibition/11118": {
   "first_seen": "2026-11-30",
@@ -3218,6 +3722,12 @@
   "first_seen": "2026-05-22",
   "last_seen": "2026-11-18",
   "status": "promoted"
+ },
+ "curatorspace.com/opportunities/detail/available-temporary-studio-space-doncaster/6025": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
  },
  "curatorspace.com/opportunities/detail/boundaries--international-photography-exhibition/11282": {
   "first_seen": "2026-11-18",
@@ -3238,7 +3748,7 @@
  },
  "curatorspace.com/opportunities/detail/call-out-for-performers-and-musicians--sybarite-nights-cabaret-in-the-basement/2732": {
   "first_seen": "2026-08-03",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "curatorspace.com/opportunities/detail/ceramics--pottery-market-at-sunken-studio-leeds/10989": {
@@ -3276,7 +3786,7 @@
  },
  "curatorspace.com/opportunities/detail/exhibition/8735": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Curator Space — opportunities (EN)",
   "status": "below_threshold"
  },
@@ -3320,6 +3830,12 @@
   "source": "Curator Space — opportunities (EN)",
   "status": "promoted"
  },
+ "curatorspace.com/opportunities/detail/means--future-tripping/11303": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
  "curatorspace.com/opportunities/detail/monochrome--international-photography-exhibition/11280": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
@@ -3348,9 +3864,21 @@
   "last_seen": "2026-05-22",
   "status": "below_threshold"
  },
+ "curatorspace.com/opportunities/detail/open-call-for-artists--rd-community-art-exhibition/11366": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
  "curatorspace.com/opportunities/detail/open-call-for-artists--th-community-art-exhibition-in-virtual-reality/11312": {
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/open-call-for-artists/10776": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "Curator Space — opportunities (EN)",
   "status": "error"
  },
@@ -3360,9 +3888,33 @@
   "last_seen": "2026-11-18",
   "status": "archived"
  },
+ "curatorspace.com/opportunities/detail/open-call-nihr-psrc--newcastle-in-july--at-the-xl-gallery-in-newcastle-university/11283": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/open-call-roads--bridges-a-curated-photography-exhibition/11321": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
  "curatorspace.com/opportunities/detail/open-call-the-inner-city--exhibition-in-shanghai-china-december---small-formats/11339": {
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/open-call-unravel/11346": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/pages-artists-book-fair/11203": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "Curator Space — opportunities (EN)",
   "status": "error"
  },
@@ -3377,6 +3929,12 @@
   "first_seen": "2026-05-22",
   "last_seen": "2026-11-18",
   "status": "archived"
+ },
+ "curatorspace.com/opportunities/detail/postcards-exhibition---open-call/11313": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
  },
  "curatorspace.com/opportunities/detail/rise-open-dumfries-and-galloway/10789": {
   "first_seen": "2026-08-31",
@@ -3456,6 +4014,12 @@
   "last_seen": "2026-09-01",
   "status": "skipped"
  },
+ "curatorspace.com/profiles/distantanimals": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "skipped"
+ },
  "curatorspace.com/profiles/glasgalphoto": {
   "first_seen": "2026-05-22",
   "last_seen": "2026-11-18",
@@ -3475,7 +4039,7 @@
  },
  "curatorspace.com/report": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "dca-art.com": {
@@ -3497,6 +4061,12 @@
  "devenir.art/agenda/evenement/artchipel-2026": {
   "first_seen": "2026-10-02",
   "last_seen": "2026-10-02",
+  "status": "skipped"
+ },
+ "devenir.art/agenda/evenement/association-ceramique-la-borne-2": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Devenir.art — appels à candidature (agrégateur FR)",
   "status": "skipped"
  },
  "devenir.art/agenda/evenement/atelier-briquette-par-muemosa-2": {
@@ -3559,7 +4129,7 @@
  },
  "devenir.art/agenda/evenement/conference-deleonore-cheneau": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Devenir.art — appels à candidature (agrégateur FR)",
   "status": "skipped"
  },
@@ -3586,7 +4156,7 @@
  },
  "devenir.art/agenda/evenement/eugene-dodeigne-dessinateur": {
   "first_seen": "2026-09-10",
-  "last_seen": "2026-09-10",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "devenir.art/agenda/evenement/exposition-%c2%b7-jaja": {
@@ -3603,6 +4173,12 @@
  "devenir.art/agenda/evenement/exposition-julie-matlosz-a-ne-pas-manquer": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
+  "status": "skipped"
+ },
+ "devenir.art/agenda/evenement/exposition-same-same-_-and-different-ou-comment-relier-des-lieux-sans-les-traverser-meme-meme-_-et-differente": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Devenir.art — appels à candidature (agrégateur FR)",
   "status": "skipped"
  },
  "devenir.art/agenda/evenement/festival-intercantonal-de-la-chute-2": {
@@ -3681,6 +4257,12 @@
   "last_seen": "2026-09-01",
   "status": "skipped"
  },
+ "devenir.art/agenda/evenement/leonor-fini-regarde-on-dirait-des-humains": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Devenir.art — appels à candidature (agrégateur FR)",
+  "status": "skipped"
+ },
  "devenir.art/agenda/evenement/les-sillons-%c2%b7-jeremy-bruand-et-marilou-turmeau": {
   "first_seen": "2026-09-05",
   "last_seen": "2026-09-05",
@@ -3700,6 +4282,18 @@
  "devenir.art/agenda/evenement/memories": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "source": "Devenir.art — appels à candidature (agrégateur FR)",
+  "status": "skipped"
+ },
+ "devenir.art/agenda/evenement/merry-fluxus-micro-visite": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Devenir.art — appels à candidature (agrégateur FR)",
+  "status": "skipped"
+ },
+ "devenir.art/agenda/evenement/merry-fluxus-visite-atelier-en-famille": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "Devenir.art — appels à candidature (agrégateur FR)",
   "status": "skipped"
  },
@@ -3731,7 +4325,7 @@
  },
  "devenir.art/agenda/evenement/projection-%c2%b7-rever-de-bric-de-broc": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Devenir.art — appels à candidature (agrégateur FR)",
   "status": "skipped"
  },
@@ -3743,6 +4337,12 @@
  "devenir.art/agenda/evenement/rencontre-a-lartsenal-avec-juliette-fontaine": {
   "first_seen": "2026-08-04",
   "last_seen": "2026-08-04",
+  "status": "skipped"
+ },
+ "devenir.art/agenda/evenement/rencontre-avec-yves-marchand-et-romain-meffre": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Devenir.art — appels à candidature (agrégateur FR)",
   "status": "skipped"
  },
  "devenir.art/agenda/evenement/rencontre-clement-courgeon-marine-nedelec": {
@@ -3757,7 +4357,7 @@
  },
  "devenir.art/agenda/evenement/ruines-reecritures-oscar-a": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "devenir.art/agenda/evenement/soiree-de-lancement-les-cahiers-de-lecole-de-blois": {
@@ -3781,6 +4381,12 @@
   "source": "Devenir.art — appels à candidature (agrégateur FR)",
   "status": "skipped"
  },
+ "devenir.art/agenda/evenement/territoire-exutoire-%c2%b7-thibault-brunet": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Devenir.art — appels à candidature (agrégateur FR)",
+  "status": "skipped"
+ },
  "devenir.art/agenda/evenement/the-party-3": {
   "first_seen": "2026-09-04",
   "last_seen": "2026-09-04",
@@ -3789,6 +4395,12 @@
  "devenir.art/agenda/evenement/tous-au-musee-visage-paysage": {
   "first_seen": "2026-09-01",
   "last_seen": "2026-09-01",
+  "status": "skipped"
+ },
+ "devenir.art/agenda/evenement/vernissage-lile-o-zone-muemosa": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Devenir.art — appels à candidature (agrégateur FR)",
   "status": "skipped"
  },
  "devenir.art/agenda/evenement/visite-atelier-pour-les-petit%c2%b7es-babilony": {
@@ -3846,12 +4458,12 @@
  },
  "devenir.art/chroniques-%c2%b7-helene-soumare": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "devenir.art/inauguration-de-la-revue-laura-n38": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "devenir.art/portrait-%c2%b7-emmanuel-ygouf": {
@@ -3862,62 +4474,62 @@
  },
  "devenir.art/portrait-%c2%b7-la-commission-deontologie-et-remuneration": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/1pc.php": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/credits.php": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/documentation.php": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/equipe.php": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/evenements.php": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/meetup.php": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/mission.php": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/partenaires.php": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/prod-video.php": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/reseau.php": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "documentsdartistes.org/workshop.php": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "draaf.centre-val-de-loire.agriculture.gouv.fr/enseignement-agricole-m74.html": {
@@ -3927,7 +4539,7 @@
  },
  "e-flux.com/announcements": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "estellecreativearts.com/artist-in-residency-program": {
@@ -3956,109 +4568,127 @@
  },
  "etn-net.org/berichte/open-call-24th-textile-miniature-empathygal%c3%a9ria-umelka-bratislava-skdeadline-28-02-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-artist-residency-2027watermill-center-new-york-usdeadline-14-01-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-artist-residency-art-n-fiber-2026quilt-academy-of-sweden-uppsala-sedeadline-12-04-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-artist-residency-at-the-textile-centre-haslach-in-cooperation-with-etn05-08-15-08-2026deadline-15-03-2026-2069.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-bien-2026-2027-tunnelsthe-tr%c5%bei%c4%8d-museum-tr%c5%bei%c4%8d-sideadline-30-04-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-bien-2027textile-art-biennial-sideadline-21-12-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-call-for-participation-skb-artes-kunst-in-der-kartausebolzano-karthaus-schnals-itdeadline-20-11-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Semences manuelles (discovery/seeds.yml)",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-cliff-edge-textile-art-on-the-brinkcromer-artspace-on-the-prom-cromer-ukdeadline-24-08-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-forssa-textile-residencyforssa-museum-forrsa-fideadline-17-05-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-identifying-showcasing-supporting-the-next-generation-of-sustainable-textile-materialsimasus-onlinedeadline-28-02-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-igreen-exhibition-projectmuseo-del-fiume-nazzano-rome-itdeadline-31-01-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
+ "etn-net.org/berichte/open-call-international-triennial-of-textile-artscultural-foundation-for-the-textile-arts-budapest-hudeadline-08-02-2027.html": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "European Textile Network (ETN) [rebond K]",
+  "status": "error"
+ },
  "etn-net.org/berichte/open-call-iv-bulgaria-mini-textiles-triennialgallery-of-the-union-of-bulgarian-artists-sofiapress-sofia-bgdeadline-05-09-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-on-site-artist-residencyhypertextile-2027-alentejo-ptdeadline-31-01-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-reimagined-resourcesthreads-interreg-npa-se-fin-nor-isl-irldeadline-13-04-2026brdeadline.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-rings-in-water%c3%ba%c4%beuv-bratislava-skdeadline-30-06-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
+ "etn-net.org/berichte/open-call-scythia-micro-textile-fibre-art-ivano-frankivsk-uadeadline-01-02-2027.html": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "European Textile Network (ETN) [rebond K]",
+  "status": "skipped"
+ },
+ "etn-net.org/berichte/open-call-scythia-mini-textile-fibre-artivano-frankivsk-uadeadline-01-02-2027.html": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "European Textile Network (ETN) [rebond K]",
+  "status": "skipped"
+ },
  "etn-net.org/berichte/open-call-texpoart-international-textile-art-triennial-2026art-galleries-of-the-union-of-visual-artists-iasi-rodeadline-01-04-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "etn-net.org/berichte/open-call-voyage-2026-international-mini-textile-art-triennialfinnish-association-of-new-textile-art-uute-fideadline-01-03-2026.html": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "European Textile Network (ETN) [rebond K]",
   "status": "below_threshold"
  },
  "fiberartfever.com/en/adhesion-tarifs-fonctionnalites": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/appel/iv-bulgarian-minitextiles-triennal-with-international-participation-2026": {
@@ -4068,12 +4698,12 @@
  },
  "fiberartfever.com/en/artiste/andrea-ellis": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artiste/arna-gna-gunnarsdottir": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artiste/aurelia-cerulei": {
@@ -4083,42 +4713,48 @@
  },
  "fiberartfever.com/en/artiste/barbara-dantuono": {
   "first_seen": "2026-09-03",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artiste/carine-vernon": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artiste/christelle-balbinot": {
   "first_seen": "2026-09-03",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artiste/christelle-lacombe": {
   "first_seen": "2026-09-05",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artiste/laura-sanchez-filomeno": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artiste/les-ventes-de-fiber": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artiste/marie-noelle-deverre": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fiberartfever.com/en/artistes-textiles-contemporains": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
+  "status": "skipped"
+ },
+ "fiberartfever.com/en/news/evenement/10-2": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Fiber Art Fever — agrégateur d'appels textile/fibre",
   "status": "skipped"
  },
  "fiberartfever.com/en/news/evenement/des-corps-celestes": {
@@ -4179,12 +4815,12 @@
  },
  "fondationdesartistes.fr/donation-legs": {
   "first_seen": "2026-08-28",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fondationdesartistes.fr/evenement/maba/walter-et-billy-sur-les-traces-de-lenfer": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "fondationdesartistes.fr/evenement/mna/collage-poesie-et-revolte-cozette-de-charmoy": {
@@ -4194,49 +4830,49 @@
  },
  "fondationdesartistes.fr/evenement/mna/jeanne-smith-traversees-photographiques-paysages": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "fondationdesartistes.fr/missions/accompagner-le-grand-age": {
   "fiche": "c9d9dbea",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "fondationdesartistes.fr/missions/aider-a-la-production-doeuvres-dart": {
   "fiche": "dd09fac5",
   "first_seen": "2026-08-04",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "archived"
  },
  "fondationdesartistes.fr/missions/attribuer-un-atelier": {
   "fiche": "a2b6bce5",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "fondationdesartistes.fr/missions/diffuser-dans-son-centre-dart": {
   "fiche": "ae67ef8e",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "quarantined"
  },
  "fondationdesartistes.fr/missions/produire-dans-la-residence-de-moly-sabata": {
   "fiche": "8c656564",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "fondationdesartistes.fr/missions/promouvoir-la-scene-francaise": {
   "fiche": "0c311ef8",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "fondationdesartistes.fr/missions/soutenir-les-ecoles-dart": {
   "fiche": "86e99f36",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "fondationdesartistes.fr/wp-content/uploads/2019/01/règlement-intérieur-du-site-du-hameau-2017.pdf": {
@@ -4257,12 +4893,12 @@
  },
  "fraciledefrance.com": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "hangar.org/en/avis-legal": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Hangar Barcelona — convocatòries",
   "status": "error"
  },
@@ -4273,43 +4909,49 @@
  },
  "hiap.fi/after-hours-cliodhna-timoney-on-landscape-bodies-and-collective-potential": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
+  "source": "HIAP [rebond K]",
+  "status": "skipped"
+ },
+ "hiap.fi/aiste-gaidilionyte-kamile-vasiliauskaite-we-utilize-100-of-the-tree": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/artists-selected-for-learning-materials-residency-2026": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/arts-on-the-edge-spaces-ares-artist-announcement": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "promoted"
  },
  "hiap.fi/follow-the-plants-book-features-hiap-residents-staff-and-partners": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/hiap-alumni-konul-rafiyeva-exhibition-curator-for-threads-of-remembrance-in-azerbaijan": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/hiap-has-a-new-strategy-2026-2030": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/hiap-hosts-emma-saastamoinen-curatorial-fellow-pauline-koffi-vandet": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "promoted"
  },
@@ -4327,55 +4969,67 @@
  },
  "hiap.fi/hiap-is-hiring-residency-assistant-part-time-fixed-term-2": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "below_threshold"
  },
  "hiap.fi/hiap-suomenlinna-hosts-emma-saastamoinen-new-curatorial-fellow-shohreh-shakoory": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "below_threshold"
  },
  "hiap.fi/hiap-welcomes-a-new-board-member-taina-maret-pieski": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
+  "source": "HIAP [rebond K]",
+  "status": "skipped"
+ },
+ "hiap.fi/krisjanis-elviks-the-same-air-notes-from-the-learning-materials-residency": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/laura-fitzgerald-selected-for-2027-temple-bar-gallery-and-studios-hiap-international-residency-exchange": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/learning-materials-new-residency-programme-coming-soon": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "below_threshold"
  },
  "hiap.fi/noor-bhangu-and-kholisile-dhliwayo-selected-for-the-helsinki-international-curatorial-programme": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "below_threshold"
  },
+ "hiap.fi/paula-zvane-skin-as-shelter-material-and-mythological-research-during-the-hiap-residency": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "HIAP [rebond K]",
+  "status": "skipped"
+ },
  "hiap.fi/threads-of-remembrance-konul-r%c9%99fiyevas-reflections-on-textile-and-hiap-suomenlinna": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/villa-elaintarha-reopens-in-june-2025": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
  "hiap.fi/welcome-hiaps-new-residency-assistant-dua-rizvi": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "skipped"
  },
@@ -4387,13 +5041,13 @@
  },
  "hiap.fi/yana-foque-and-toni-lewis-selected-for-the-helsinki-international-curatorial-programme-in-2025": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "HIAP [rebond K]",
   "status": "below_threshold"
  },
  "institutfrancais.com/fr/programme/aide-projet/connect-create-renforcer-liens-culturels-afrique-europe": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "institutfrancais.com/fr/programme/aide-projet/fabrique-cinema": {
@@ -4404,44 +5058,44 @@
  "institutfrancais.com/fr/programme/aide-projet/fonds-culturel-franco-allemand": {
   "fiche": "8030ae41",
   "first_seen": "2026-08-06",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "archived"
  },
  "institutfrancais.com/fr/programme/aide-projet/fonds-expertise-mediatheques": {
   "first_seen": "2026-08-04",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "institutfrancais.com/fr/programme/aide-projet/fonds-langue-francaise": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "institutfrancais.com/fr/programme/aide-projet/iqlaa-accompagner-lessor-industries-culturelles-creatives-maroc": {
   "first_seen": "2026-09-05",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "institutfrancais.com/fr/programme/aide-projet/pida-programme-international-diffusion-artistique": {
   "fiche": "a5664345",
   "first_seen": "2026-08-06",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "archived"
  },
  "institutfrancais.com/fr/programme/aide-projet/programme-daide-publication-pap-cession-droits": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "institutfrancais.com/fr/programme/aide-projet/saison-mediterranee-2026": {
   "fiche": "966f8ed7",
   "first_seen": "2026-08-06",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "institutfrancais.com/fr/programme/conseil-expertise/ateliers-fabrique-cinema-amazonie-caraibes": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "institutfrancais.com/fr/programme/conseil-expertise/expertise-mediatheques": {
@@ -4451,17 +5105,17 @@
  },
  "institutfrancais.com/fr/programme/conseil-expertise/promotion-langue-francaise-22-conseils-renforcer-sa-strategie-marketing": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "institutfrancais.com/fr/programme/formation/formation-agents-du-reseau-culturel-francais-plan-dappui-formation-paf": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "institutfrancais.com/fr/programme/offre-contenus/guide-lessentiel-transformation-numerique": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "institutfrancais.com/fr/programme/offre-contenus/offres-creation-numerique-cle-main-reseau-culturel": {
@@ -4472,13 +5126,13 @@
  },
  "institutfrancais.com/fr/programme/offre-contenus/ressources-jeu-video-esport": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "institutfrancais.com/fr/programme/residence-mobilite-professionnelle/residences-institut-francais-x-cite-internationale": {
   "fiche": "762972f7",
   "first_seen": "2026-08-06",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "archived"
  },
  "institutfrancais.com/fr/programme/residence-mobilite-professionnelle/residences-villa-kujoyama": {
@@ -4490,7 +5144,7 @@
  "institutfrancais.com/fr/programme/saison-pologne-france-2027-sezon-francja-polska-2027": {
   "fiche": "889a88cf",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "archived"
  },
  "kalanirvana.com/textile-india-residency": {
@@ -4501,12 +5155,12 @@
  },
  "lainamac.fr/promotion/residence-dartistes": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/%f0%9f%93%a2-facturation-electronique-la-maison-des-artistes-vous-accompagne": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/145762-2": {
@@ -4516,22 +5170,28 @@
  },
  "lamaisondesartistes.fr/site/aide-sociale": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/artistes-contemporains": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/avantages-culturels": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
+ },
+ "lamaisondesartistes.fr/site/catalogue-de-formations": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Maison des Artistes — petites annonces (appels FR)",
+  "status": "error"
  },
  "lamaisondesartistes.fr/site/consultations-dexperts": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/fermeture-estivale-ete-2026": {
@@ -4541,12 +5201,12 @@
  },
  "lamaisondesartistes.fr/site/formationmda": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/identification-fiscale-sociale": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/inscription-webinar-la-mediation-de-la-consommation-pour-les-artistes-auteur%c2%b7ices": {
@@ -4560,19 +5220,25 @@
   "last_seen": "2026-09-10",
   "status": "skipped"
  },
+ "lamaisondesartistes.fr/site/la-minute-pro-5-revenus-principaux-ou-accessoires": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Maison des Artistes — petites annonces (appels FR)",
+  "status": "error"
+ },
  "lamaisondesartistes.fr/site/le-fonds-de-dotation": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/les-commissions": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/les-fiches-pratiques": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/les-petites-annonces-de-la-maison-des-artistes": {
@@ -4582,34 +5248,40 @@
  },
  "lamaisondesartistes.fr/site/les-webinars": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "La Maison des Artistes — petites annonces (appels FR)",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/lhistorique": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/lorganisation": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/mda-data-lancrage-blockchain-de-la-maison-des-artistes": {
   "first_seen": "2026-08-06",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/outils-professionnels": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lamaisondesartistes.fr/site/partenaires": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
+ },
+ "lamaisondesartistes.fr/site/precomptes-prescrits-la-maison-des-artistes-et-le-smda-cfdt-appellent-a-lunion-pour-le-vote-dune-loi-pour-la-creation-dun-fonds-solidaire-de-retablissement-des-droits": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Maison des Artistes — petites annonces (appels FR)",
+  "status": "error"
  },
  "lamaisondesartistes.fr/site/replay-webinar-jna-2026-%f0%9f%92%bb-tout-comprendre-pour-participer-aux-jna": {
   "first_seen": "2026-08-02",
@@ -4618,7 +5290,7 @@
  },
  "lamaisondesartistes.fr/site/restauration-et-restitution-des-oeuvres-du-patrimoine": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "La Maison des Artistes — petites annonces (appels FR)",
   "status": "skipped"
  },
@@ -4652,6 +5324,18 @@
   "last_seen": "2026-10-02",
   "status": "skipped"
  },
+ "lametive.fr/events/marche-dhiver-de-la-metive": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Métive — résidence pluridisciplinaire (Moutier-d'Ahun)",
+  "status": "skipped"
+ },
+ "lametive.fr/events/sortie-de-residence-de-rene-e-et-nedjma-benchaib-le-coeur": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Métive — résidence pluridisciplinaire (Moutier-d'Ahun)",
+  "status": "skipped"
+ },
  "lametive.fr/events/sortie-de-residence-hajra-khan-exposition-et-atelier-pratique": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
@@ -4671,12 +5355,12 @@
  },
  "lametive.fr/project-category/a-venir": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-08-02",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lametive.fr/project-category/en-residence": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "lametive.fr/project/cyrielle-naval-ecriture-cinema": {
@@ -4721,9 +5405,27 @@
   "last_seen": "2026-10-02",
   "status": "skipped"
  },
+ "lametive.fr/project/marine-lombard-poesie": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Métive — résidence pluridisciplinaire (Moutier-d'Ahun)",
+  "status": "skipped"
+ },
  "lametive.fr/project/maymouna-baradji-mosaique-dessin-ecriture-art-sonore-performance": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
+  "status": "skipped"
+ },
+ "lametive.fr/project/meryem-alqamar-ecriture": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Métive — résidence pluridisciplinaire (Moutier-d'Ahun)",
+  "status": "skipped"
+ },
+ "lametive.fr/project/nedjma-benchaib-le-coeur-et-rene-e-chant-musique-et-dessin-en-live": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Métive — résidence pluridisciplinaire (Moutier-d'Ahun)",
   "status": "skipped"
  },
  "lametive.fr/project/omar-aljbaai-metteur-en-scene": {
@@ -4734,6 +5436,12 @@
  "lametive.fr/project/solveig-rocher-et-remy-clair-danse-musique": {
   "first_seen": "2026-08-28",
   "last_seen": "2026-08-28",
+  "status": "skipped"
+ },
+ "lametive.fr/project/stellaecho-creations-musique": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "La Métive — résidence pluridisciplinaire (Moutier-d'Ahun)",
   "status": "skipped"
  },
  "lametive.fr/project/valerie-blaize-dessin-ecriture": {
@@ -4793,7 +5501,7 @@
  "lawayakacurrent.com/apply": {
   "fiche": "235efcae",
   "first_seen": "2026-08-01",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "quarantined"
  },
  "lawayakacurrent.com/pdf2026": {
@@ -4819,29 +5527,29 @@
  },
  "mataderomadrid.org/convocatorias/cinezeta-jovenes-programando-10a-edicion": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "mataderomadrid.org/convocatorias/competicion-internacional-de-cortometrajes-animario-2026": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "mataderomadrid.org/convocatorias/convocatoria-de-proyectos-de-investigacion-situada-2027": {
   "fiche": "c0d35a23",
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "quarantined"
  },
  "mataderomadrid.org/convocatorias/convocatoria-intermediae-distribuido-2026-2027": {
   "first_seen": "2026-08-03",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "mataderomadrid.org/convocatorias/convocatoria-lab-5-la-mecanica-de-la-verdad": {
   "fiche": "eac66ba5",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "archived"
  },
  "mataderomadrid.org/convocatorias/documenta-madrid-2026": {
@@ -4851,7 +5559,7 @@
  },
  "mataderomadrid.org/convocatorias/ix-premio-animario-la-produccion-de-animacion": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "mataderomadrid.org/convocatorias/residencia-en-torno-al-arte-y-la-educacion-2026": {
@@ -4877,12 +5585,12 @@
  },
  "mataderomadrid.org/convocatorias/residencia-semestral-de-produccion-musical-para-bandas-y-solistas-emergentes-2027": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "mataderomadrid.org/convocatorias/residencias-para-artistas-visuales-2027": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "MATADERO Madrid — convocatorias",
   "status": "below_threshold"
  },
@@ -5001,7 +5709,7 @@
  },
  "moly-sabata.com": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "moly-sabata.com/productions/fromage-et-dessert": {
@@ -5032,7 +5740,7 @@
  },
  "ocastroartvillage.com/about-us": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "ocastroartvillage.com/creative-residency-at-o-castro-art-village": {
@@ -5043,63 +5751,63 @@
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-africa": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-arab-region": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-armenia": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-asia": {
   "fiche": "18e2d639",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-azerbaijan": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-bangladesh": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-brazil": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-brunei-darussalam": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-cambodia": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-caribbean": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-china": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-georgia": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-india": {
@@ -5115,17 +5823,17 @@
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-latin-america-and-caribbean": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-south-mediterranean-region": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/resources/funding/mobility-funding-guide-united-states-america": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "on-the-move.org/sites/default/files/2024-03/yearbook%202024_exec%20sum_fr.pdf": {
@@ -5307,7 +6015,7 @@
  "pollen-monflanquin.com/residences": {
   "fiche": "dd63bde1",
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "projetcoal.org/wp-content/uploads/2017/02/artcop21-rapport-ressources-fr.pdf": {
@@ -5315,9 +6023,21 @@
   "last_seen": "2026-05-20",
   "status": "skipped"
  },
+ "proyectoace.org/en/available-dates": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Proyecto'ACE — résidences de production (Buenos Aires)",
+  "status": "error"
+ },
+ "proyectoace.org/en/residencies/micro-residencies": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Proyecto'ACE — résidences de production (Buenos Aires)",
+  "status": "error"
+ },
  "proyectoace.org/en/residencies/mural-painting": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Proyecto'ACE — résidences de production (Buenos Aires)",
   "status": "promoted"
  },
@@ -5329,12 +6049,12 @@
  },
  "proyectoace.org/en/who-we-are/our-house/polyglot-room": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "proyectoace.org/en/who-we-are/our-house/printmaking-workshop": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Proyecto'ACE — résidences de production (Buenos Aires)",
   "status": "promoted"
  },
@@ -5504,7 +6224,7 @@
  },
  "reseau-astre.org/la-rencontre-regionale": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "source": "Réseau Astre — appels Nouvelle-Aquitaine (agrégateur régional)",
   "status": "skipped"
  },
@@ -5566,19 +6286,25 @@
  },
  "residencyunlimited.org/2026/10/29": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Residency Unlimited — Open Calls (international)",
   "status": "skipped"
  },
  "residencyunlimited.org/2026/11/05": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Residency Unlimited — Open Calls (international)",
   "status": "skipped"
  },
  "residencyunlimited.org/2026/11/11": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
+  "source": "Residency Unlimited — Open Calls (international)",
+  "status": "skipped"
+ },
+ "residencyunlimited.org/2026/12/03": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "Residency Unlimited — Open Calls (international)",
   "status": "skipped"
  },
@@ -5600,6 +6326,12 @@
  "residencyunlimited.org/ru-e-blast-august-27-2026": {
   "first_seen": "2026-08-28",
   "last_seen": "2026-08-28",
+  "status": "skipped"
+ },
+ "residencyunlimited.org/ru-e-blast-december-3-2026": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Residency Unlimited — Open Calls (international)",
   "status": "skipped"
  },
  "residencyunlimited.org/ru-e-blast-july-13-2026": {
@@ -5624,19 +6356,19 @@
  },
  "residencyunlimited.org/ru-e-blast-november-11-2026": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Residency Unlimited — Open Calls (international)",
   "status": "skipped"
  },
  "residencyunlimited.org/ru-e-blast-november-5-2026": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Residency Unlimited — Open Calls (international)",
   "status": "skipped"
  },
  "residencyunlimited.org/ru-e-blast-october-29-2026": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Residency Unlimited — Open Calls (international)",
   "status": "skipped"
  },
@@ -5657,22 +6389,22 @@
  },
  "rurart.org/archives-exposition-dans-les-sols-lavenir-peut-etre-jeremy-gobe": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/archives-jorn-de-fiera-nicolas-tubery": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/archives-l-enracinement-makeda-giron-sybille-de-hays-anais-marion-princia-itoua": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/archivesexposition-peuple-sauvage-iv-julien-salaud": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/evenement": {
@@ -5682,33 +6414,33 @@
  },
  "rurart.org/exposition-air-glaciere": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/exposition-avec-la-conscience-quelle-ne-peut-poursuivre-le-chemin-des-vivants-elle-prend-la-decision-de-le-quitter": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/exposition-cest-arrive-demain-le-retour": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/exposition-et-vous-les-arbres": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Rurart — centre d'art / programmation",
   "status": "skipped"
  },
  "rurart.org/exposition-eternal-september": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/exposition-la-revanche-des-oiseaux": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/exposition-medecine-castor-suzanne-husky": {
@@ -5720,34 +6452,34 @@
  "rurart.org/exposition-qui-nous-a-donne-leponge-pour-effacer-lhorizon": {
   "fiche": "27167a71",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "quarantined"
  },
  "rurart.org/exposition-sans-memoire-edi-dubien": {
   "fiche": "8e002b81",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "quarantined"
  },
  "rurart.org/exposition-sans-titre-le-refuge-stephane-thidet": {
   "fiche": "4894b873",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "quarantined"
  },
  "rurart.org/exposition-tete-corps-coeur": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/exposition-usted-esta-aqui": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "rurart.org/https-www-rurart-org-exposition-balai-masque-florian-de-la-salle": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "salondemontrouge.com/actualite/291/2-decouvrez-le-dossier-de-presse-du-68e-salon-de-montrouge.htm": {
@@ -5856,27 +6588,27 @@
  },
  "textileartinsider.com/artist-about": {
   "first_seen": "2026-08-05",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "textileartinsider.com/artist-contact": {
   "first_seen": "2026-08-05",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "textileartinsider.com/artist-news": {
   "first_seen": "2026-08-05",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "textileartinsider.com/subscribe": {
   "first_seen": "2026-08-05",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "textileartinsider.com/support-our-work": {
   "first_seen": "2026-08-05",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "skipped"
  },
  "textileartstriennialhungary.com/2025/08/25/felhivas-call-for-entries-2027": {
@@ -5887,7 +6619,7 @@
  },
  "textilesocietyofamerica.org/community": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Textile Society of America – Opportunities [rebond K]",
   "status": "skipped"
  },
@@ -5899,21 +6631,45 @@
  },
  "textilesocietyofamerica.org/opportunities/arthurdale-weaving-residency": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Textile Society of America – Opportunities [rebond K]",
   "status": "below_threshold"
  },
+ "textilesocietyofamerica.org/opportunities/artist-in-residency-air-opportunity": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Textile Society of America – Opportunities [rebond K]",
+  "status": "error"
+ },
  "textilesocietyofamerica.org/opportunities/assistant-professor-tenure-track-fiber": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Textile Society of America – Opportunities [rebond K]",
   "status": "skipped"
  },
  "textilesocietyofamerica.org/opportunities/call-for-chapters-one-stitch-at-a-time-telling-stories-archiving-histories-and-threading-narratives-of-resistance-and-rebellion-through-embroidered-art-and-needlecraft": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Textile Society of America – Opportunities [rebond K]",
   "status": "promoted"
+ },
+ "textilesocietyofamerica.org/opportunities/cobbler-luxury-footwear-restoration-job-in-san-diego": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Textile Society of America – Opportunities [rebond K]",
+  "status": "skipped"
+ },
+ "textilesocietyofamerica.org/opportunities/decorative-arts-trust-spring-2027-symposium-in-houston-april-15-18-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Textile Society of America – Opportunities [rebond K]",
+  "status": "skipped"
+ },
+ "textilesocietyofamerica.org/opportunities/decorative-arts-trust-study-trip-abroad-to-barcelona-and-valencia-spain-may-8-16-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Textile Society of America – Opportunities [rebond K]",
+  "status": "error"
  },
  "textilesocietyofamerica.org/opportunities/executive-director-craft-and-creative-economy-nonprofit": {
   "first_seen": "2026-11-18",
@@ -5927,9 +6683,15 @@
   "source": "Textile Society of America – Opportunities [rebond K]",
   "status": "below_threshold"
  },
+ "textilesocietyofamerica.org/opportunities/farm-studio-international-artist-residency-2027-2": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Textile Society of America – Opportunities [rebond K]",
+  "status": "error"
+ },
  "textilesocietyofamerica.org/opportunities/international-textile-and-fibre-art-exhibitions-scythia": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Semences manuelles (discovery/seeds.yml)",
   "status": "promoted"
  },
@@ -5941,7 +6703,7 @@
  },
  "textilesocietyofamerica.org/opportunities/textile-india-residency": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Textile Society of America – Opportunities [rebond K]",
   "status": "below_threshold"
  },
@@ -5950,6 +6712,18 @@
   "last_seen": "2026-11-18",
   "source": "Textile Society of America – Opportunities [rebond K]",
   "status": "below_threshold"
+ },
+ "textilesocietyofamerica.org/submit-an-opportunity": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Textile Society of America – Opportunities [rebond K]",
+  "status": "error"
+ },
+ "themesh.art/convocatorias/aion-labo-premio-aion-de-arte-digital": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
  },
  "themesh.art/convocatorias/alt-film-festival-alt-4a-edicion-festival-de-documentales-lgbt-de-america-latina": {
   "first_seen": "2026-11-18",
@@ -5981,6 +6755,36 @@
   "source": "Semences manuelles (discovery/seeds.yml)",
   "status": "below_threshold"
  },
+ "themesh.art/convocatorias/berlin-biennale-14-berlin-biennale": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/cac-palma-centre-de-creacio-residencia-artistica-cac-palma-a-piramidon-convocatoria-oberta": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/camino-al-arte-a-c-camino-al-arte-open-residency-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/casa-del-mar-residencia-convocatoria-residencia-dragon-azul-casa-del-mar-edicion-7": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/creactiva-1er-creactivafest": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
  "themesh.art/convocatorias/dancehouse-lefkosia-on-bodies-festival": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
@@ -5993,11 +6797,29 @@
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
+ "themesh.art/convocatorias/encuesta-para-artistas-jovenes": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
  "themesh.art/convocatorias/fabrica-2-interwoven-artist-residencies": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
   "source": "Semences manuelles (discovery/seeds.yml)",
   "status": "below_threshold"
+ },
+ "themesh.art/convocatorias/ficxilitla-2026": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/fundacion-de-la-vega-convocatoria-buscamos-profesionales-para-dictar-seminarios": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
  },
  "themesh.art/convocatorias/fundacion-mar-adentro-docente-activo": {
   "first_seen": "2026-11-18",
@@ -6017,9 +6839,27 @@
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
+ "themesh.art/convocatorias/highpoint-center-for-printmaking-grants-and-development-associate": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/limadocs-limadocs": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
  "themesh.art/convocatorias/maquinas-simples-convocatoria-abierta-artes-escenicas-y-vivas-2027": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/mora-grynblat-estudio-ii-residencia-en-escultura-textil": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
@@ -6029,9 +6869,33 @@
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
+ "themesh.art/convocatorias/mutex-museo-textil-de-antigua-comunicacion-digital-museo-textil-de-antigua": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/node-center-%f0%9f%93%a3-call-for-applications-exhibition-design-program-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "error"
+ },
  "themesh.art/convocatorias/patio-collective-convocatoria-nuevas-formas-de-habitar-el-espacio-cultural-el-deseo-disidente": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/peru-bienal-peru-biennial-project-exhibitions": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/plataforma-estudio-convocatoria-abierta-para-realizadores-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
@@ -6053,9 +6917,21 @@
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
+ "themesh.art/convocatorias/rijksakademie-van-beeldende-kunsten-rijksakademie-residency-2028": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
  "themesh.art/convocatorias/teatro-claretiano-se-abre-el-telon-proyecto-2027-se-abre-el-telon": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
+ "themesh.art/convocatorias/textielmuseum-open-call-experiment-with-digital-weaving-on-the-tc2": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
@@ -6065,15 +6941,27 @@
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
+ "themesh.art/convocatorias/the-clay-studio-the-2027-resident-artist-application-is-now-open": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
  "themesh.art/convocatorias/theblanc-the-blanc-artist-residency": {
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
   "source": "mesh (themesh.art) [rebond K]",
   "status": "skipped"
  },
+ "themesh.art/convocatorias/zk-u-center-for-art-and-urbanistics-our-narratives-open-call": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "mesh (themesh.art) [rebond K]",
+  "status": "skipped"
+ },
  "transartists.org/cdn-cgi/l/email-protection": {
   "first_seen": "2026-08-03",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "transartists.org/en/air": {
@@ -6083,17 +6971,17 @@
  },
  "transartists.org/node/14456": {
   "first_seen": "2026-08-03",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "transartists.org/node/168968": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "transartists.org/node/168970": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "villa-albertine.org/frenchculture": {
@@ -6108,7 +6996,7 @@
  },
  "villa-albertine.org/va/fr/professionals/albertine-cinematheque": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "villa-albertine.org/va/fr/professionals/announcing-the-2026-museums-next-generation-us-laureates": {
@@ -6118,12 +7006,12 @@
  },
  "villa-albertine.org/va/fr/professionals/appel-a-candidatures-etant-donnes-2026": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "villa-albertine.org/va/fr/professionals/appel-a-candidatures-icc-immersion-etats-unis": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "villa-albertine.org/va/fr/professionals/appel-a-candidatures-prix-litteraire-french-press-2026": {
@@ -6144,7 +7032,7 @@
  },
  "villa-albertine.org/va/fr/professionals/call-for-applications-the-2025-albertine-translation-fund-acquisition-of-rights": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "villa-albertine.org/va/fr/professionals/decouvrez-le-jury-de-selection-des-residences-2027-de-la-villa-albertine": {
@@ -6160,22 +7048,28 @@
  "villa-albertine.org/va/fr/professionals/etant-donnes-pour-lart-contemporain": {
   "fiche": "dbe5b36f",
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "promoted"
  },
  "villa-albertine.org/va/fr/professionals/french-authors-tour": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "villa-albertine.org/va/fr/professionals/fused-french-us-exchange-dance": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
+ },
+ "villa-albertine.org/va/fr/professionals/immersive-media-arts-in-the-united-states-un-guide-pour-naviguer-dans-lecosysteme-americain": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Villa Albertine — appels résidences (USA)",
+  "status": "skipped"
  },
  "villa-albertine.org/va/fr/professionals/jazz-new-music": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "villa-albertine.org/va/fr/professionals/le-prix-french-press-2026-est-decerne-a-sylvie-kande": {
@@ -6184,98 +7078,110 @@
   "source": "Villa Albertine — appels résidences (USA)",
   "status": "skipped"
  },
+ "villa-albertine.org/va/fr/professionals/presentation-des-residences-2028-de-villa-albertine": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Villa Albertine — appels résidences (USA)",
+  "status": "error"
+ },
+ "villa-albertine.org/va/fr/professionals/programme-dimmersion-et-lexposition-oui-design-2027": {
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "source": "Villa Albertine — appels résidences (USA)",
+  "status": "skipped"
+ },
  "villa-albertine.org/va/fr/professionals/young-french-cinema-2": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "status": "below_threshold"
  },
  "villamedici.it/la-recherche": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/concours-des-pensionnaires": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "below_threshold"
  },
  "villamedici.it/programme_residence/residence-medicis": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicis-andre-chastel": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicis-daniel-arasse": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicis-lagardere": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicis-mode": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicis-occitanie": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicis-pratiques-culinaires": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicis-prix-intelligence-de-la-main": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "below_threshold"
  },
  "villamedici.it/programme_residence/residence-medicis-recherche-arts-et-creation": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicis-toutes-disciplines": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "below_threshold"
  },
  "villamedici.it/programme_residence/residence-medicis-xr-farnese": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-medicisavec-la-menagerie-de-verre": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "skipped"
  },
  "villamedici.it/programme_residence/residence-metiers-art": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "source": "Villa Médicis [rebond K]",
   "status": "below_threshold"
  },

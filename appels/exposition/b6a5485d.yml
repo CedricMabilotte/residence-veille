@@ -10,9 +10,11 @@ opportunite:
   lieu:
     ville: Ivano-Frankivs'k
     pays: Ukraine
-  nom_fr: Exposition internationale d'art textile et de fibres « Scythia » (micro-textile et fibre)
-  affichage_titre: International Textile and Fibre Art Exhibition « Scythia » (micro-textile et fibre) [Exposition internationale
-    d'art textile et de fibres « Scythia » (micro-textile et fibre)]
+  nom_fr: Exposition internationale d'art textile et de fibres « Scythia » (micro-textile
+    et fibre)
+  affichage_titre: International Textile and Fibre Art Exhibition « Scythia » (micro-textile
+    et fibre) [Exposition internationale d'art textile et de fibres « Scythia » (micro-textile
+    et fibre)]
 candidature:
   date_limite: '2027-02-01'
   langue_dossier:
@@ -45,27 +47,33 @@ conditions_exposition:
 partenaires: []
 _meta:
   extracted_confidence: 0.75
-  extracted_notes: Limited information available. No details on selection criteria, jury, response timeline, or any financial
-    support. No dedicated submission platform URL provided.
+  extracted_notes: Limited information available. No details on selection criteria,
+    jury, response timeline, or any financial support. No dedicated submission platform
+    URL provided.
   extracted_by: claude-haiku-4-5
   extracted_at: '2026-11-18T20:15:42+00:00'
   source_lang: en
-  resume_fr: 'La 5e édition de l''exposition internationale de micro-textile et d''art de fibre « Scythia » se tiendra du
-    2 au 16 juin 2027 à Ivano-Frankivs''k, Ukraine. La date limite de candidature est le 1er février 2027. Les artistes du
-    monde entier sont invités à soumettre jusqu''à 2 œuvres, en 2 ou 3 dimensions, ne dépassant pas 5x5x5 cm. Les techniques
-    et matériaux textile et de fibre variés sont acceptés. Pour plus d''informations : https://www.scythiatextile.com ; contact
-    : scythiatextile@gmail.com.'
+  resume_fr: 'La 5e édition de l''exposition internationale de micro-textile et d''art
+    de fibre « Scythia » se tiendra du 2 au 16 juin 2027 à Ivano-Frankivs''k, Ukraine.
+    La date limite de candidature est le 1er février 2027. Les artistes du monde entier
+    sont invités à soumettre jusqu''à 2 œuvres, en 2 ou 3 dimensions, ne dépassant
+    pas 5x5x5 cm. Les techniques et matériaux textile et de fibre variés sont acceptés.
+    Pour plus d''informations : https://www.scythiatextile.com ; contact : scythiatextile@gmail.com.'
   detection_confidence: 0.95
   detection_method: heuristic
   source_label: Semences manuelles (discovery/seeds.yml)
-  last_status_check: '2026-11-30'
+  last_status_check: '2026-12-07'
 analyse:
-  synthese: 'La 5e édition de l''exposition internationale de micro-textile et fibre art « Scythia » se tiendra du 2 au 16
-    juin 2027 à Ivano-Frankivs''k en Ukraine. Les artistes de tous pays peuvent soumettre 2 œuvres en 2D ou 3D, dimensions
-    maximales 5×5×5 cm. Date limite : 1er février 2027. Pas d''information sur les frais, l''hébergement, ou la rémunération.'
-  pour_qui: Artistes travaillant avec différentes techniques de textile et fibre art du monde entier.
-  accroche: 'Exposition de Textile Society of America pour artistes en textile et fibre art, offre : présentation à Ivano-Frankivs''k
-    (Ukraine) du 2 au 16 juin 2027.'
+  synthese: 'La 5e édition de l''exposition internationale de micro-textile et fibre
+    art « Scythia » se tiendra du 2 au 16 juin 2027 à Ivano-Frankivs''k en Ukraine.
+    Les artistes de tous pays peuvent soumettre 2 œuvres en 2D ou 3D, dimensions maximales
+    5×5×5 cm. Date limite : 1er février 2027. Pas d''information sur les frais, l''hébergement,
+    ou la rémunération.'
+  pour_qui: Artistes travaillant avec différentes techniques de textile et fibre art
+    du monde entier.
+  accroche: 'Exposition de Textile Society of America pour artistes en textile et
+    fibre art, offre : présentation à Ivano-Frankivs''k (Ukraine) du 2 au 16 juin
+    2027.'
 a_savoir:
 - 'Dimensions très réduites imposées : maximum 5×5×5 cm'
 - Aucune information sur les frais de participation
@@ -96,7 +104,8 @@ criteres_programme:
   famille: conditions_materielles
 - id: frais_pris_en_charge
   rempli: non
-  justification: 'production: false, transport: {pris_en_charge: false}, per_diem: false'
+  justification: 'production: false, transport: {pris_en_charge: false}, per_diem:
+    false'
   poids: 2
   famille: conditions_materielles
 - id: ratio_dotation_cout_vie
@@ -121,8 +130,8 @@ criteres_programme:
   famille: transparence_administrative
 - id: visibilite_restitution
   rempli: partiel
-  justification: 'format: ''collective'', organisme: ''Textile Society of America'' mais lieu (Ivano-Frankivs''k) et rayonnement
-    non précisés'
+  justification: 'format: ''collective'', organisme: ''Textile Society of America''
+    mais lieu (Ivano-Frankivs''k) et rayonnement non précisés'
   poids: 2
   famille: debouche
 - id: suivi_apres_programme

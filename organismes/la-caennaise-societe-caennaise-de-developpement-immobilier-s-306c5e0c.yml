@@ -13,12 +13,17 @@ opportunites_liees:
 - uid: 57868eb1
   type: prix
   nom: Commande artistique 2027 – Création d'une œuvre pour deux résidences du Science Park EPOPEA à Caen
-track_record: {}
+track_record:
+  prix:
+    editions:
+    - '2027'
+    fiabilite_cycle: 0.5
+    fenetre_annuelle: 2027-10-01 → 2028-01-29
 partenaires_mentionnes: []
 pages_surveillees: []
 _meta:
   first_seen: '2026-11-18'
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-07'
   status: actif
   nouveaux_entrants: true
   enrich_attempted_at: '2026-11-18'
