@@ -2,9 +2,25 @@
   {
     "path": "appels/residence/23509e2e.yml",
     "status": "bientot-fermee",
-    "days_to_deadline": 24,
+    "days_to_deadline": 17,
     "type": "residence",
     "uid": "23509e2e",
     "nom": "Résidence Tiny Spaces"
+  },
+  {
+    "path": "appels/prix/95c03a7f.yml",
+    "status": "bientot-fermee",
+    "days_to_deadline": 27,
+    "type": "prix",
+    "uid": "95c03a7f",
+    "nom": "International Visual Arts Prize IDEA – Vila d'Amer"
+  },
+  {
+    "path": "appels/prix/f7e1688b.yml",
+    "status": "bientot-fermee",
+    "days_to_deadline": 24,
+    "type": "prix",
+    "uid": "f7e1688b",
+    "nom": "Prix Utrillo 2027 - Exposition collective « Mémoire(s) et territoire »"
   }
 ]

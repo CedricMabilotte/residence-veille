@@ -197,3 +197,21 @@ cycles:
   prochain_estimee: '2027-11-30'
   fenetre_surveillance: 2027-10-01 → 2028-01-29
   url_a_surveiller: https://www.alternatif-art.com/appel-a-candidature/commande-artistique-2027-creation-dune-oeuvre-pour-deux-residences-du-science-park-epopea-a-caen
+- organisme_uid: ville-de-vannes-77a13431
+  type: residence
+  millesime_archive: 2027
+  prochain_estimee: '2027-12-13'
+  fenetre_surveillance: 2027-10-14 → 2028-02-11
+  url_a_surveiller: https://www.alternatif-art.com/appel-a-candidature/residence-de-creation-artistique-2027-si-nos-murs-pouvaient-parler-ville-de-vannes
+- organisme_uid: ville-de-questembert-9e4c5ef2
+  type: residence
+  millesime_archive: 2027
+  prochain_estimee: '2027-12-13'
+  fenetre_surveillance: 2027-10-14 → 2028-02-11
+  url_a_surveiller: https://www.alternatif-art.com/appel-a-candidature/creation-artistique-participative-dans-lespace-public-2027-ville-de-questembert
+- organisme_uid: cove-park-9f3bc219
+  type: prix
+  millesime_archive: 2027
+  prochain_estimee: '2027-12-11'
+  fenetre_surveillance: 2027-10-12 → 2028-02-09
+  url_a_surveiller: https://artquest.org.uk/opportunity/cove-park-awarded-residencies-2027-2028/

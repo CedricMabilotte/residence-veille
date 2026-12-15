@@ -3,7 +3,7 @@ type: bourse
 source_url: https://textilesocietyofamerica.org/opportunities/call-for-chapters-one-stitch-at-a-time-telling-stories-archiving-histories-and-threading-narratives-of-resistance-and-rebellion-through-embroidered-art-and-needlecraft
 fetched_at: '2026-11-18T20:55:01+00:00'
 score: 6
-status: bientot-fermee
+status: expiree
 opportunite:
   nom: 'Call for Chapters: One Stitch at a Time: Telling Stories, Archiving Histories,
     and Threading Narratives of Resistance and Rebellion through Embroidered Art and
@@ -87,7 +87,7 @@ _meta:
   detection_confidence: 0.95
   detection_method: heuristic
   source_label: Textile Society of America – Opportunities [rebond K]
-  last_status_check: '2026-12-07'
+  last_status_check: '2026-12-14'
 analyse:
   synthese: The Textile Society of America invites abstracts for an edited anthology
     titled 'One Stitch at a Time,' exploring embroidery and needlecraft as narrative

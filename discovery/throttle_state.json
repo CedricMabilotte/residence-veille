@@ -228,11 +228,11 @@
     "Curator Space — opportunities (EN)": {
       "url": "https://www.curatorspace.com/opportunities",
       "domain": "www.curatorspace.com",
-      "last_fetch": "2026-12-07T17:54:35Z",
-      "last_fetch_attempts": 3,
+      "last_fetch": "2026-12-14T23:52:57Z",
+      "last_fetch_attempts": 4,
       "last_doc_count": 0,
-      "consecutive_low_yield": 2,
-      "current_interval_days": 7,
+      "consecutive_low_yield": 3,
+      "current_interval_days": 14,
       "last_status_code": 200,
       "last_http_error": null,
       "last_html_fingerprint": null,
@@ -573,10 +573,10 @@
     "FRAC-Artothèque Nouvelle-Aquitaine": {
       "url": "https://www.fracartothequenouvelleaquitaine.fr/",
       "domain": "www.fracartothequenouvelleaquitaine.fr",
-      "last_fetch": "2026-11-18T17:15:30Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:53:21Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -603,10 +603,10 @@
     "Cité internationale de la tapisserie — Aubusson": {
       "url": "https://www.cite-tapisserie.fr/",
       "domain": "www.cite-tapisserie.fr",
-      "last_fetch": "2026-11-18T17:15:34Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:53:24Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -618,10 +618,10 @@
     "Ateliers d'Art de France — prix & concours (jeune création métiers d'art)": {
       "url": "https://ateliersdart.com/action-economique/nos-prix-concours/",
       "domain": "ateliersdart.com",
-      "last_fetch": "2026-11-18T17:15:37Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:53:28Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -633,10 +633,10 @@
     "TextielLab / TextielMuseum — Advanced Textile Program (NL)": {
       "url": "https://textiellab.nl/en/advanced-textile-program",
       "domain": "textiellab.nl",
-      "last_fetch": "2026-11-18T17:17:42Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:53:59Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -648,10 +648,10 @@
     "Contextile — Biennale d'art textile contemporain (PT)": {
       "url": "https://contextile.pt/en/",
       "domain": "contextile.pt",
-      "last_fetch": "2026-11-18T17:21:19Z",
-      "last_fetch_attempts": 1,
-      "last_doc_count": 1,
-      "consecutive_low_yield": 1,
+      "last_fetch": "2026-12-14T23:54:02Z",
+      "last_fetch_attempts": 2,
+      "last_doc_count": 0,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -768,10 +768,10 @@
     "REC.ON Project — résidence écovillage (Andalousie)": {
       "url": "https://www.rec-on.es/artist-residency/",
       "domain": "www.rec-on.es",
-      "last_fetch": "2026-11-18T17:26:50Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:54:11Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -828,11 +828,11 @@
     "Alternatif-Art — appels à candidature (FR)": {
       "url": "https://www.alternatif-art.com/les-appels-a-candidature",
       "domain": "www.alternatif-art.com",
-      "last_fetch": "2026-12-07T17:58:33Z",
-      "last_fetch_attempts": 3,
+      "last_fetch": "2026-12-14T23:54:44Z",
+      "last_fetch_attempts": 4,
       "last_doc_count": 0,
-      "consecutive_low_yield": 2,
-      "current_interval_days": 7,
+      "consecutive_low_yield": 3,
+      "current_interval_days": 14,
       "last_status_code": 200,
       "last_http_error": null,
       "last_html_fingerprint": null,
@@ -963,10 +963,10 @@
     "DRAC Auvergne-Rhône-Alpes — arts plastiques (AIC/AIA)": {
       "url": "https://www.culture.gouv.fr/Regions/Drac-Auvergne-Rhone-Alpes/Demarches-aides/Demande-de-subvention/Aides-arts-plastiques",
       "domain": "www.culture.gouv.fr",
-      "last_fetch": "2026-11-18T18:49:53Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:54:53Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -978,10 +978,10 @@
     "DRAC Occitanie — arts plastiques (AIC/AIA)": {
       "url": "https://culture.gouv.fr/Regions/Drac-Occitanie/Aides-et-demarches/Subventions/Aides-Arts-plastiques",
       "domain": "culture.gouv.fr",
-      "last_fetch": "2026-11-18T18:49:57Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:54:57Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -993,10 +993,10 @@
     "DRAC Île-de-France — arts plastiques (AIC/AIA)": {
       "url": "https://www.culture.gouv.fr/Regions/Drac-Ile-de-France/Aides-et-demarches/Arts-plastiques",
       "domain": "www.culture.gouv.fr",
-      "last_fetch": "2026-11-18T18:51:32Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:55:03Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -1008,10 +1008,10 @@
     "DRAC Hauts-de-France — arts plastiques (AIC/AIA)": {
       "url": "https://www.culture.gouv.fr/Regions/Drac-Hauts-de-France/Aides-et-demarches/Arts-plastiques",
       "domain": "www.culture.gouv.fr",
-      "last_fetch": "2026-11-18T18:51:33Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:55:04Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -1023,10 +1023,10 @@
     "DRAC Normandie — arts plastiques (AIC/AIA)": {
       "url": "https://www.culture.gouv.fr/regions/drac-normandie/aides-et-demarches/aides-et-demarches-pour-la-creation-artistique-et-le-developpement-des-publics/aides-concernant-le-secteur-des-arts-plastiques2",
       "domain": "www.culture.gouv.fr",
-      "last_fetch": "2026-11-18T18:51:34Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:55:05Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -1038,10 +1038,10 @@
     "DRAC Bretagne — arts visuels (AIC/AIA)": {
       "url": "https://www.culture.gouv.fr/Regions/Drac-Bretagne/Aides-et-demarches/Arts-plastiques-cinema-livre-et-lecture-spectacle-vivant/Arts-visuels",
       "domain": "www.culture.gouv.fr",
-      "last_fetch": "2026-11-18T18:51:36Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:55:07Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -1053,10 +1053,10 @@
     "DRAC Grand Est — arts visuels (AIC/AIA)": {
       "url": "https://www.culture.gouv.fr/regions/drac-grand-est/services/creation/arts-visuels",
       "domain": "www.culture.gouv.fr",
-      "last_fetch": "2026-11-18T18:51:37Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:55:08Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -1068,10 +1068,10 @@
     "DRAC PACA — aides aux artistes plasticiens (AIC/AIA)": {
       "url": "https://www.culture.gouv.fr/regions/Drac-Provence-Alpes-Cote-d-Azur/aides-demarches/aides-financieres/aides-aux-artistes-plasticiens",
       "domain": "www.culture.gouv.fr",
-      "last_fetch": "2026-11-18T18:52:58Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-14T23:55:09Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 0,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 21,
       "last_status_code": 200,
       "last_http_error": null,
@@ -1235,7 +1235,7 @@
     "www.transartists.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:50:53Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:17Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1276,14 +1276,14 @@
     "resartis.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:50:53Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:17Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "on-the-move.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:50:55Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:17Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1315,7 +1315,7 @@
     "www.e-flux.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:50:56Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:18Z",
       "robots_disallow": [
         "/search",
         "/account",
@@ -1328,21 +1328,21 @@
     "www.cnap.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:51:03Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:18Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.fondationdesartistes.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:52:22Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:27Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.institutfrancais.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:52:24Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:28Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1399,7 +1399,7 @@
     "salondemontrouge.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:52:26Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:29Z",
       "robots_disallow": [
         "/cms/"
       ],
@@ -1408,7 +1408,7 @@
     "www.citeinternationaledesarts.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:52:52Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:30Z",
       "robots_disallow": [
         "/wp/wp-admin/"
       ],
@@ -1417,28 +1417,28 @@
     "www.pollen-monflanquin.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:52:54Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:30Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.rurart.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:53:08Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:38Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "hangar.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:53:11Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:39Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.mataderomadrid.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:53:13Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:40Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1477,35 +1477,35 @@
     "www.curatorspace.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:53:14Z",
+      "robots_txt_cached_at": "2026-12-14T23:51:41Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.casadevelazquez.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:54:35Z",
+      "robots_txt_cached_at": "2026-12-14T23:52:57Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.adagp.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:55:14Z",
+      "robots_txt_cached_at": "2026-12-14T23:52:58Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.documentsdartistes.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:55:32Z",
+      "robots_txt_cached_at": "2026-12-14T23:52:59Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.fraciledefrance.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:55:33Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:00Z",
       "robots_disallow": [
         "/kirby/",
         "/site/",
@@ -1516,7 +1516,7 @@
     "villa-albertine.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:55:36Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:01Z",
       "robots_disallow": [
         "/wp-admin"
       ],
@@ -1525,14 +1525,14 @@
     "www.moly-sabata.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:55:49Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:01Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "ocastroartvillage.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:55:51Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:02Z",
       "robots_disallow": [
         "/wp-admin/"
       ],
@@ -1541,14 +1541,14 @@
     "www.culture.gouv.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:55:54Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:04Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.dca-art.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:55:57Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:05Z",
       "robots_disallow": [
         "/panel"
       ],
@@ -1557,7 +1557,7 @@
     "devenir.art": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:00Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:06Z",
       "robots_disallow": [
         "/chroniques-·-francoise-lonardoni",
         "/professionnel/morgan-bodart",
@@ -1581,7 +1581,7 @@
     "candidats.salondemontrouge.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:23Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:07Z",
       "robots_disallow": [
         "/administrator/",
         "/cache/",
@@ -1604,21 +1604,21 @@
     "triangle-asterides.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:24Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:08Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "camargofoundation.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:25Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:08Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.aicafrance.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:27Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:09Z",
       "robots_disallow": [
         "/wp-admin/"
       ],
@@ -1627,7 +1627,7 @@
     "awarewomenartists.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:28Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:11Z",
       "robots_disallow": [
         "/wp-admin/",
         "/wp-login.php",
@@ -1638,7 +1638,7 @@
     "www.lainamac.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:28Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:11Z",
       "robots_disallow": [
         "/wp-admin/"
       ],
@@ -1647,7 +1647,7 @@
     "lametive.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:31Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:14Z",
       "robots_disallow": [
         "/wp-content/uploads/wc-logs/",
         "/wp-content/uploads/woocommerce_transient_files/",
@@ -1659,14 +1659,14 @@
     "www.magcp.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:49Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:16Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "reseau-astre.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:50Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:16Z",
       "robots_disallow": [
         "/search.json",
         "/s/",
@@ -1677,14 +1677,14 @@
     "projetcoal.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:51Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:17Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.fracartothequenouvelleaquitaine.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:53Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:18Z",
       "robots_disallow": [
         "/new_website/wp-admin/"
       ],
@@ -1693,7 +1693,7 @@
     "draaf.centre-val-de-loire.agriculture.gouv.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:56Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:21Z",
       "robots_disallow": [
         "/ecrire/",
         "/lib/",
@@ -1704,7 +1704,7 @@
     "www.cite-tapisserie.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:56Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:22Z",
       "robots_disallow": [
         "/rz-admin",
         "/en/rz-admin",
@@ -1723,7 +1723,7 @@
     "ateliersdart.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:57Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:24Z",
       "robots_disallow": [
         "/wp-admin/"
       ],
@@ -1732,14 +1732,14 @@
     "textiellab.nl": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:56:59Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:28Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "contextile.pt": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:00Z",
+      "robots_txt_cached_at": "2026-12-14T23:53:59Z",
       "robots_disallow": [
         "/wp-admin/",
         "/wp-content/uploads/wpo/wpo-plugins-tables-list.json"
@@ -1749,42 +1749,42 @@
     "www.fiberartfever.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:01Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:02Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "fondationdentreprisemartell.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:11Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:03Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "westwerk.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:12Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:03Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "tada-residency.ch": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:12Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:04Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.nocefresca.it": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:14Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:05Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.proyectoace.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:22Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:06Z",
       "robots_disallow": [
         "/admin/",
         "/includes/",
@@ -1800,7 +1800,7 @@
     "www.lawayakacurrent.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:43Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:06Z",
       "robots_disallow": [
         "/config",
         "/search",
@@ -1814,7 +1814,7 @@
     "www.rec-on.es": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:43Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:07Z",
       "robots_disallow": [
         "/wp-admin/"
       ],
@@ -1823,36 +1823,30 @@
     "talentscontemporains-terre.fondationfrancoisschneider.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:45Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:11Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "p-a-c.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:46Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:12Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.cholet.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:47Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:13Z",
       "robots_disallow": [
-        "/associations/documents/",
-        "/emploi/candi/",
-        "/emploi_ville_agglo/candi/",
-        "/emploi_ville_agglo/sib/",
-        "/emploi_ville_agglo/sib_admin/",
-        "/news/",
-        "/galeries/"
+        "/associations/documents/"
       ],
       "robots_crawl_delay": null
     },
     "www.alternatif-art.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:57:47Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:14Z",
       "robots_disallow": [
         "/wp-content/uploads/wc-logs/",
         "/wp-content/uploads/woocommerce_transient_files/",
@@ -1866,21 +1860,21 @@
     "www.cipac.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:58:33Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:44Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.reseau-dda.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:58:36Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:47Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.artistcommunities.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T17:58:38Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:48Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1921,28 +1915,28 @@
     "residencyunlimited.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:00:46Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:49Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "textileartinsider.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:00:57Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:49Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "artenda.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:00:58Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:50Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "contemporaneitesdelart.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:01:11Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:51Z",
       "robots_disallow": [
         "/secupress-ddec2c3e/"
       ],
@@ -1951,7 +1945,7 @@
     "www.lamaisondesartistes.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:02:02Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:51Z",
       "robots_disallow": [
         "/administrator/",
         "/cache/",
@@ -1973,21 +1967,21 @@
     "culture.gouv.fr": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:02:16Z",
+      "robots_txt_cached_at": "2026-12-14T23:54:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.recursosculturales.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:02:17Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:09Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "artquest.org.uk": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:02:17Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:09Z",
       "robots_disallow": [
         "?s=",
         "/?s=",
@@ -1999,7 +1993,7 @@
     "themesh.art": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:02:18Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:10Z",
       "robots_disallow": [
         "/wp-admin/",
         "/wp-json/",
@@ -2014,7 +2008,7 @@
     "www.lavillette.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:04:05Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:10Z",
       "robots_disallow": [
         "/programmation/?",
         "/en/programming/?",
@@ -2026,7 +2020,7 @@
     "culture360.asef.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:04:05Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:11Z",
       "robots_disallow": [
         "/admin/",
         "/search/"
@@ -2036,7 +2030,7 @@
     "textilesocietyofamerica.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:05:45Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:11Z",
       "robots_disallow": [
         "/wp-admin/"
       ],
@@ -2045,7 +2039,7 @@
     "villamedici.it": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:06:25Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:12Z",
       "robots_disallow": [
         "/admin/",
         "/api/",
@@ -2058,21 +2052,21 @@
     "etn-net.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:06:26Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:12Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "biennialfoundation.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:06:50Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:13Z",
       "robots_disallow": [],
       "robots_crawl_delay": null
     },
     "www.hiap.fi": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T18:07:35Z",
+      "robots_txt_cached_at": "2026-12-14T23:55:13Z",
       "robots_disallow": [
         "/wp-admin/"
       ],

@@ -1,0 +1,319 @@
+{
+  "started_at": "2026-12-14T23:51:17.204566+00:00",
+  "ended_at": "2026-12-14T23:55:13.793783+00:00",
+  "duration_sec": 236.589217,
+  "dry_run": false,
+  "claude_session_limit_hit": false,
+  "n_sources": 82,
+  "n_items_total": 94,
+  "n_promoted_total": 0,
+  "n_new_items": 19,
+  "n_seen_skipped": 75,
+  "budget_minutes": 60,
+  "budget_hit": false,
+  "sources_not_reached": [],
+  "sources_stats": [
+    {
+      "label": "Curator Space — opportunities (EN)",
+      "items": 20,
+      "new_items": 11,
+      "promoted": 0
+    },
+    {
+      "label": "FRAC-Artothèque Nouvelle-Aquitaine",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Cité internationale de la tapisserie — Aubusson",
+      "items": 10,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Ateliers d'Art de France — prix & concours (jeune création métiers d'art)",
+      "items": 4,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "TextielLab / TextielMuseum — Advanced Textile Program (NL)",
+      "items": 6,
+      "new_items": 4,
+      "promoted": 0
+    },
+    {
+      "label": "Contextile — Biennale d'art textile contemporain (PT)",
+      "items": 8,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "REC.ON Project — résidence écovillage (Andalousie)",
+      "items": 1,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "Alternatif-Art — appels à candidature (FR)",
+      "items": 20,
+      "new_items": 4,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC Auvergne-Rhône-Alpes — arts plastiques (AIC/AIA)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC Occitanie — arts plastiques (AIC/AIA)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC Île-de-France — arts plastiques (AIC/AIA)",
+      "items": 10,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC Hauts-de-France — arts plastiques (AIC/AIA)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC Normandie — arts plastiques (AIC/AIA)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC Bretagne — arts visuels (AIC/AIA)",
+      "items": 0,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC Grand Est — arts visuels (AIC/AIA)",
+      "items": 10,
+      "new_items": 0,
+      "promoted": 0
+    },
+    {
+      "label": "DRAC PACA — aides aux artistes plasticiens (AIC/AIA)",
+      "items": 5,
+      "new_items": 0,
+      "promoted": 0
+    }
+  ],
+  "logs": [
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/full-magazine-feature--collage-artists/11251",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-for-digital-works-monart/8457",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/call-for-curators-or-curatorartists-to-create-a-short-group-show-as-part-of-our--programme/11275",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/the-horton-epsom--february--marketplace/11348",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "prix",
+        "confidence": 0.4,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.2,
+          "prix": 0.4,
+          "exposition": 0.4
+        },
+        "open_call_signal": {
+          "score": 0.5,
+          "has_verb": false,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/photography-open-call--independent-luxury-house/11394",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/the-kiln-room---artizan-collective-x-delamore-arts/11218",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/contemporary-british-printmakers---artizan-collective-x-delamore-arts/11220",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/artist-voices-international-open-call/11343",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/opportunities/detail/festive-season/11393",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/profiles/TheHorton",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.curatorspace.com/profiles/fb10163748050591171",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://textiellab.nl/en/news/internship-vacancy-product-development-knitting",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.6666666666666666,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.3333333333333333,
+          "exposition": 0.6666666666666666
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://textiellab.nl/en/news/residency-vacancy-product-development-knitting",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://textiellab.nl/en/news/internship-vacancy-product-development-weaving",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.6666666666666666,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.0,
+          "prix": 0.3333333333333333,
+          "exposition": 0.6666666666666666
+        },
+        "open_call_signal": {
+          "score": 1.0,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://textiellab.nl/en/news/project-space-what-lies-behind-the-artists-work",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.5,
+        "method": "heuristic_fallback",
+        "reasoning": "Claude indisponible (claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr=); heuristique conservée.",
+        "scores": {
+          "residence": 0.0,
+          "bourse": 0.25,
+          "prix": 0.25,
+          "exposition": 0.5
+        },
+        "open_call_signal": {
+          "score": 0.67,
+          "has_verb": true,
+          "has_deadline_marker": false,
+          "has_future_date": true,
+          "retrospective_hits": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/chambre-noire-2027-residence-photographique-de-territoire-a-saint-benoit-du-sault",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/regart-en-territoire-2027-les-traces-du-passe",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/tarascon-remix-2027-appel-a-candidatures-pour-une-exposition-photographique-collective-a-la-galerie-bokeh",
+      "status": "error",
+      "step": "extract",
+      "error": "claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.\n stderr="
+    },
+    {
+      "url": "https://www.alternatif-art.com/appel-a-candidature/jeune-creation-2027-exposition-collective-remuneree-pour-artistes-emergents-a-la-galerie-net-plus",
+      "status": "skipped",
+      "reason": "confidence type < 0.7",
+      "detection": {
+        "type": "exposition",
+        "confidence": 0.65,
+        "method": "heuristic",
+        "reasoning": "Mots-clés 'exposition' dominants (0.80, marge 0.67). | garde-fou candidature ouverte : confidence 0.80→0.65 (signal=0.30, verbe=True, rétro_hits=3)",
+        "scores": {
+          "residence": 0.06666666666666667,
+          "bourse": 0.0,
+          "prix": 0.13333333333333333,
+          "exposition": 0.8
+        },
+        "open_call_signal": {
+          "score": 0.3,
+          "has_verb": true,
+          "has_deadline_marker": true,
+          "has_future_date": true,
+          "retrospective_hits": 3
+        }
+      }
+    }
+  ]
+}

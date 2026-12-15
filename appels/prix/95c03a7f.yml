@@ -3,7 +3,7 @@ type: prix
 source_url: https://artquest.org.uk/opportunity/international-visual-arts-prize-idea-vila-damer/
 fetched_at: '2026-11-18T20:13:41+00:00'
 score: 6
-status: ouverte
+status: bientot-fermee
 opportunite:
   nom: International Visual Arts Prize IDEA – Vila d'Amer
   organisme: IDEA Associació Cultural
@@ -63,7 +63,7 @@ _meta:
   detection_confidence: 0.8888888888888888
   detection_method: heuristic
   source_label: Semences manuelles (discovery/seeds.yml)
-  last_status_check: '2026-12-07'
+  last_status_check: '2026-12-14'
 analyse:
   synthese: 'International visual arts prize presented by IDEA Associació Cultural,
     offering two acquisition prizes of €3,500 and €1,500. Open to artists 18+ of any

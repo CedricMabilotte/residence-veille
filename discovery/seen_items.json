@@ -313,9 +313,15 @@
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "below_threshold"
  },
+ "alternatif-art.com/appel-a-candidature/chambre-noire-2027-residence-photographique-de-territoire-a-saint-benoit-du-sault": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "error"
+ },
  "alternatif-art.com/appel-a-candidature/cinq-residences-mission-artistiques-2027-2028-dans-lagglomeration-de-lens-lievin-clea": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -333,7 +339,7 @@
  },
  "alternatif-art.com/appel-a-candidature/commande-artistique-pour-la-realisation-dune-fresque-murale-au-campus-brabois-sante-de-nancy": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -351,7 +357,7 @@
  },
  "alternatif-art.com/appel-a-candidature/exposition-collective-2027-2028-folklore-la-memoire-ancestrale-a-loeuvre-aujourdhui-a-draguignan": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "skipped"
  },
@@ -378,9 +384,15 @@
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "skipped"
  },
+ "alternatif-art.com/appel-a-candidature/jeune-creation-2027-exposition-collective-remuneree-pour-artistes-emergents-a-la-galerie-net-plus": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "skipped"
+ },
  "alternatif-art.com/appel-a-candidature/laine-et-creation-2027-residence-de-recherche-et-de-production-artistique-a-madrid": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -391,7 +403,7 @@
  },
  "alternatif-art.com/appel-a-candidature/les-ulis-2027-2077-commande-artistique-pour-une-oeuvre-perenne-dans-lespace-public": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "skipped"
  },
@@ -407,6 +419,12 @@
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "promoted"
  },
+ "alternatif-art.com/appel-a-candidature/regart-en-territoire-2027-les-traces-du-passe": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "error"
+ },
  "alternatif-art.com/appel-a-candidature/residence-artistique-2027-arts-technologies-et-ecologies-a-nantes-bourse-de-7-000-e": {
   "first_seen": "2026-11-30",
   "last_seen": "2026-12-07",
@@ -415,7 +433,7 @@
  },
  "alternatif-art.com/appel-a-candidature/residence-artistique-fan-2027-a-nantes-3-000-e-dallocation-et-atelier-au-lieu-unique": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -438,7 +456,7 @@
  },
  "alternatif-art.com/appel-a-candidature/residence-de-creation-2027-pour-illustrateurs-de-litterature-jeunesse-a-digne-les-bains": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -456,7 +474,7 @@
  },
  "alternatif-art.com/appel-a-candidature/residence-de-recherche-et-de-creation-2027-la-menuiserie-2-dans-loise": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -468,7 +486,7 @@
  },
  "alternatif-art.com/appel-a-candidature/residence-de-recherche-et-de-creation-ceramique-2027-ieac": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "skipped"
  },
@@ -479,7 +497,7 @@
  },
  "alternatif-art.com/appel-a-candidature/residence-mission-photographique-2027-a-amiens-transformation-urbaine-et-sociale-du-quartier-pierre-rollin": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
@@ -510,6 +528,12 @@
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "promoted"
  },
+ "alternatif-art.com/appel-a-candidature/tarascon-remix-2027-appel-a-candidatures-pour-une-exposition-photographique-collective-a-la-galerie-bokeh": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Alternatif-Art — appels à candidature (FR)",
+  "status": "error"
+ },
  "alternatif-art.com/appel-a-candidature/villa-albertine-residences-dexploration-2028-aux-etats-unis-arts-visuels-litterature-et-creation-contemporaine": {
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
@@ -518,23 +542,23 @@
  },
  "alternatif-art.com/appel-a-candidature/workshop-2027-exploration-artistique-du-verre-et-de-la-lumiere-avec-pauline-kuntz-dans-loise": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Alternatif-Art — appels à candidature (FR)",
   "status": "error"
  },
  "alternatif-art.com/listing-category/1": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "alternatif-art.com/listing-category/bourse-financement": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "alternatif-art.com/listing-category/concours-prix": {
   "first_seen": "2026-08-06",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "alternatif-art.com/listing-category/direction-artistiques": {
@@ -544,7 +568,7 @@
  },
  "alternatif-art.com/listing-category/festival-salon": {
   "first_seen": "2026-08-06",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "alternatif-art.com/listing-category/toutes-pratiques-artistiques": {
@@ -554,7 +578,7 @@
  },
  "alternatif-art.com/void(0)": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "anca.net.au/callout": {
@@ -1319,12 +1343,12 @@
  },
  "ateliersdart.com/action-economique/nos-prix-concours/concours-ateliers-dart-de-france": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "ateliersdart.com/action-economique/nos-prix-concours/prix-associes": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "ateliersdart.com/action-economique/nos-prix-concours/prix-de-la-jeune-creation-metiers-dart": {
@@ -1334,12 +1358,12 @@
  },
  "ateliersdart.com/action-economique/nos-prix-concours/prix-jeune-telents-metiers-dart-creation-et-patrimoine": {
   "first_seen": "2026-10-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "ateliersdart.com/prix-associes": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "biennaledulin.com/releve": {
@@ -1985,52 +2009,52 @@
  },
  "cite-tapisserie.fr/cite-et-territoire/le-syndicat-mixte-de-la-cite-internationale-de-la-tapisserie": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/cite-et-territoire/vivre-le-territoire": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/le-musee": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-08-02",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/le-musee/les-aventures-tissees": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/le-musee/nos-collections": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/les-missions/promouvoir-la-creation-contemporaine": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/les-missions/transmettre-les-savoir-faire": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/les-savoir-faire/l-ecosysteme-art-tisse": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/les-savoir-faire/les-savoir-faire-de-la-tapisserie-d-aubusson": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "cite-tapisserie.fr/preparer-votre-visite": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "citeinternationaledesarts.fr/appels-a-candidature/association-francoise-pour-loeuvre-contemporaine-x-cite-internationale-des-arts": {
@@ -3329,40 +3353,40 @@
  },
  "contextile.pt/en/2026-textile-talks": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "source": "Contextile — Biennale d'art textile contemporain (PT)",
   "status": "below_threshold"
  },
  "contextile.pt/en/ai_weiwei_invited_artist": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "contextile.pt/en/awards_2026": {
   "first_seen": "2026-09-07",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "contextile.pt/en/contextile-2026-open-call-international-exhibition": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "source": "Contextile — Biennale d'art textile contemporain (PT)",
   "status": "below_threshold"
  },
  "contextile.pt/en/contextile-2026-programme": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "contextile.pt/en/contextile-2026-selected-artists": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "source": "Contextile — Biennale d'art textile contemporain (PT)",
   "status": "promoted"
  },
  "contextile.pt/en/josep-grau-garriga": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "contextile.pt/en/partners": {
@@ -3372,17 +3396,17 @@
  },
  "contextile.pt/en/pass_2026": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/aides-demarches": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/aides-demarches/aides-demarches-et-subventions": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/catalogue-des-demarches-et-subventions/appels-a-projet-partenaires": {
@@ -3392,121 +3416,121 @@
  },
  "culture.gouv.fr/catalogue-des-demarches-et-subventions/subvention/aide-individuelle-a-la-creation-aic%20": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "source": "DRAC PACA — aides aux artistes plasticiens (AIC/AIA)",
   "status": "below_threshold"
  },
  "culture.gouv.fr/catalogue-des-demarches-et-subventions/subvention/allocation-d-installation-d-atelier-et-d-achat-de-materiel-aia": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "source": "DRAC PACA — aides aux artistes plasticiens (AIC/AIA)",
   "status": "below_threshold"
  },
  "culture.gouv.fr/fr/demarches-en-ligne/par-type-de-demarche/subvention/aide-individuelle-a-la-creation-aic": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "source": "DRAC Île-de-France — arts plastiques (AIC/AIA)",
   "status": "below_threshold"
  },
  "culture.gouv.fr/fr/demarches-en-ligne/par-type-de-demarche/subvention/allocation-d-installation-d-atelier-et-d-achat-de-materiel-aia": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "source": "DRAC Île-de-France — arts plastiques (AIC/AIA)",
   "status": "below_threshold"
  },
  "culture.gouv.fr/media/medias-creation-rapide/aide-individuelle-a-la-creation.pdf2": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/media/medias-creation-rapide/allocation-d-installation-d-atelier-et-d-acquisition-de-materiel.pdf5": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/media/regions/drac-paca/files/aides-demarches/aides-financieres/arts-plastiques/arrete-prefectoral-du-10-fevrier-2023-portant-nomination-des-membres-de-la-commission-consultative-pour-l-attribution-des-aides-a-la-creation-et-de": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-grand-est": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-grand-est/aides/subventions": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-grand-est/services/creation/arts-visuels/enseignement-superieur-des-arts-plastiques": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-grand-est/services/creation/arts-visuels/soutien-a-la-creation-contemporaine": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-grand-est/services/creation/arts-visuels/soutien-a-la-creation-contemporaine/1-artistique": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-grand-est/services/creation/arts-visuels/soutien-a-la-creation-contemporaine/la-commande-publique-d-aeuvre-d-art": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-grand-est/services/creation/arts-visuels/soutien-a-la-diffusion-des-aeuvres-contemporaines": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-ile-de-france/arts-visuels/laureats-de-l-aide-individuelle-a-la-creation-session-2020": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-ile-de-france/arts-visuels/presentation-des-projets-des-artistes-laureats-aia-2021": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-ile-de-france/arts-visuels/presentation-des-projets-des-artistes-laureats-de-l-aide-individuelle-a-la-creation-aic-2021": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-ile-de-france/arts-visuels/profil-des-aeuvres-des-artistes-plasticiens-distingues-pour-l-aide-a-la-creation-2019": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-ile-de-france/arts-visuels/regard-sur-les-aeuvres-des-artistes-plasticiens-nommes-pour-l-aide-a-la-creation-2020-aia": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/actualites/residence-en-entreprise-des-artistes-berdaguer-pejus": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/thematiques/arts-plastiques/commande-artistique/1-immeuble-1-aeuvre": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture.gouv.fr/thematiques/arts-plastiques/les-arts-plastiques-en-france": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "culture360.asef.org/opportunities/australiaindia-maitri-grants-programme-202627": {
@@ -3679,12 +3703,12 @@
  },
  "curatorspace.com/members/opportunities/favourites": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "curatorspace.com/members/settings/notifications": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "curatorspace.com/opportunities/detail/a-matter-of-scale/11341": {
@@ -3708,6 +3732,12 @@
  "curatorspace.com/opportunities/detail/architecture-of-thought--jewellery--silversmithing-exhibition/11118": {
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/artist-voices-international-open-call/11343": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
   "source": "Curator Space — opportunities (EN)",
   "status": "error"
  },
@@ -3741,6 +3771,12 @@
   "source": "Curator Space — opportunities (EN)",
   "status": "promoted"
  },
+ "curatorspace.com/opportunities/detail/call-for-curators-or-curatorartists-to-create-a-short-group-show-as-part-of-our--programme/11275": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
  "curatorspace.com/opportunities/detail/call-for-poetry-fiction--essays-for-palestine/10891": {
   "first_seen": "2026-08-03",
   "last_seen": "2026-08-03",
@@ -3748,7 +3784,7 @@
  },
  "curatorspace.com/opportunities/detail/call-out-for-performers-and-musicians--sybarite-nights-cabaret-in-the-basement/2732": {
   "first_seen": "2026-08-03",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "curatorspace.com/opportunities/detail/ceramics--pottery-market-at-sunken-studio-leeds/10989": {
@@ -3765,6 +3801,12 @@
  "curatorspace.com/opportunities/detail/childrens-and-young-peoples-art-opportunity/10238": {
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/contemporary-british-printmakers---artizan-collective-x-delamore-arts/11220": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
   "source": "Curator Space — opportunities (EN)",
   "status": "error"
  },
@@ -3794,6 +3836,18 @@
   "first_seen": "2026-09-01",
   "last_seen": "2026-09-01",
   "status": "skipped"
+ },
+ "curatorspace.com/opportunities/detail/festive-season/11393": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/full-magazine-feature--collage-artists/11251": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
  },
  "curatorspace.com/opportunities/detail/international-photography-open-call-lumen/11149": {
   "first_seen": "2026-11-30",
@@ -3878,7 +3932,13 @@
  },
  "curatorspace.com/opportunities/detail/open-call-for-artists/10776": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/open-call-for-digital-works-monart/8457": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
   "source": "Curator Space — opportunities (EN)",
   "status": "error"
  },
@@ -3914,7 +3974,13 @@
  },
  "curatorspace.com/opportunities/detail/pages-artists-book-fair/11203": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
+ "curatorspace.com/opportunities/detail/photography-open-call--independent-luxury-house/11394": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
   "source": "Curator Space — opportunities (EN)",
   "status": "error"
  },
@@ -3932,7 +3998,7 @@
  },
  "curatorspace.com/opportunities/detail/postcards-exhibition---open-call/11313": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "source": "Curator Space — opportunities (EN)",
   "status": "error"
  },
@@ -3968,6 +4034,18 @@
   "first_seen": "2026-05-22",
   "last_seen": "2026-05-22",
   "status": "below_threshold"
+ },
+ "curatorspace.com/opportunities/detail/the-horton-epsom--february--marketplace/11348": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "skipped"
+ },
+ "curatorspace.com/opportunities/detail/the-kiln-room---artizan-collective-x-delamore-arts/11218": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
  },
  "curatorspace.com/opportunities/detail/urban--international-photography-exhibition/10552": {
   "first_seen": "2026-05-22",
@@ -4020,6 +4098,12 @@
   "source": "Curator Space — opportunities (EN)",
   "status": "skipped"
  },
+ "curatorspace.com/profiles/fb10163748050591171": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
  "curatorspace.com/profiles/glasgalphoto": {
   "first_seen": "2026-05-22",
   "last_seen": "2026-11-18",
@@ -4031,6 +4115,12 @@
   "last_seen": "2026-11-18",
   "status": "archived"
  },
+ "curatorspace.com/profiles/thehorton": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "Curator Space — opportunities (EN)",
+  "status": "error"
+ },
  "curatorspace.com/profiles/zhenyi": {
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
@@ -4039,7 +4129,7 @@
  },
  "curatorspace.com/report": {
   "first_seen": "2026-05-22",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "dca-art.com": {
@@ -6061,7 +6151,7 @@
  "rec-on.es/artist-residency": {
   "fiche": "0e6799bf",
   "first_seen": "2026-08-01",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "quarantined"
  },
  "recursosculturales.com/aion-digital-art-prize": {
@@ -6535,13 +6625,25 @@
  },
  "textiellab.nl/en/news": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "source": "TextielLab / TextielMuseum — Advanced Textile Program (NL)",
   "status": "below_threshold"
  },
  "textiellab.nl/en/news/advanced-textile-program-takes-a-sabbatical-in-2026-and-will-return-in-a-renewed-form-in-2027": {
   "first_seen": "2026-08-02",
   "last_seen": "2026-08-02",
+  "status": "skipped"
+ },
+ "textiellab.nl/en/news/internship-vacancy-product-development-knitting": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "TextielLab / TextielMuseum — Advanced Textile Program (NL)",
+  "status": "skipped"
+ },
+ "textiellab.nl/en/news/internship-vacancy-product-development-weaving": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "TextielLab / TextielMuseum — Advanced Textile Program (NL)",
   "status": "skipped"
  },
  "textiellab.nl/en/news/lisa-konno-honours-textile-workers-through-new-work": {
@@ -6570,10 +6672,22 @@
   "last_seen": "2026-08-02",
   "status": "skipped"
  },
+ "textiellab.nl/en/news/project-space-what-lies-behind-the-artists-work": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "TextielLab / TextielMuseum — Advanced Textile Program (NL)",
+  "status": "skipped"
+ },
  "textiellab.nl/en/news/pushing-artistic-boundaries-through-knitting": {
   "first_seen": "2026-08-28",
   "last_seen": "2026-08-28",
   "status": "skipped"
+ },
+ "textiellab.nl/en/news/residency-vacancy-product-development-knitting": {
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "source": "TextielLab / TextielMuseum — Advanced Textile Program (NL)",
+  "status": "error"
  },
  "textiellab.nl/en/news/threads-of-innovation-symposium-a-celebration-of-innovation": {
   "first_seen": "2026-11-18",
@@ -6583,7 +6697,7 @@
  },
  "textiellab.nl/en/students": {
   "first_seen": "2026-08-02",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
   "status": "skipped"
  },
  "textileartinsider.com/artist-about": {

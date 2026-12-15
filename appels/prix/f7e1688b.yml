@@ -3,7 +3,7 @@ type: prix
 source_url: https://www.alternatif-art.com/appel-a-candidature/prix-utrillo-2027-exposition-collective-memoires-et-territoire-a-pierrefitte-sur-seine
 fetched_at: '2026-11-18T17:57:51+00:00'
 score: 7
-status: ouverte
+status: bientot-fermee
 opportunite:
   nom: Prix Utrillo 2027 - Exposition collective « Mémoire(s) et territoire »
   organisme: Espace culturel Maurice Utrillo - Ville de Saint-Denis
@@ -69,7 +69,7 @@ _meta:
   detection_confidence: 0.8
   detection_method: claude
   source_label: Alternatif-Art — appels à candidature (FR)
-  last_status_check: '2026-12-07'
+  last_status_check: '2026-12-14'
 analyse:
   synthese: Appel annuel pour une exposition collective de 8 à 12 artistes en arts
     visuels autour de la thématique « Mémoire(s) et territoire ». Chaque participant

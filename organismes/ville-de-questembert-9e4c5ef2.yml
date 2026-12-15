@@ -13,12 +13,17 @@ opportunites_liees:
 - uid: bac8ec7d
   type: residence
   nom: Création artistique participative dans l'espace public 2027 – Ville de Questembert
-track_record: {}
+track_record:
+  residence:
+    editions:
+    - '2027'
+    fiabilite_cycle: 0.5
+    fenetre_annuelle: 2027-10-14 → 2028-02-11
 partenaires_mentionnes: []
 pages_surveillees: []
 _meta:
   first_seen: '2026-11-18'
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-14'
   status: actif
   nouveaux_entrants: true
 ville: Questembert (56230)
